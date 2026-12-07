@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+root=Path(__file__).resolve().parents[1]
 Q=[]
 def q(l,text,opts,a,why,nl,nopts,major=False,image=None):
  Q.append(dict(id=f'q{len(Q)+1:03}',lesson=l,text=text,options=opts,answer=a,explanation=why,nl=nl,nlOptions=nopts,major=major,image=image))
@@ -109,6 +110,16 @@ q(15,'In a built-up area, what minimum lateral clearance should you leave when p
 q(13,'Which factor increases reaction distance at the same speed?',['A longer reaction time','A brighter paint colour','A lower vehicle roof'],0,'Distraction, fatigue or alcohol can delay your response and increase distance travelled before braking.','Welke factor vergroot de reactieafstand bij dezelfde snelheid?',['Een langere reactietijd','Een fellere lakkleur','Een lager autodak'])
 q(20,'You emerge from a private driveway on another driver’s right. Do you automatically have priority?',['Yes','No, leaving a driveway is a manoeuvre','Only if your car is larger'],1,'Leaving a driveway is a manoeuvre. Give way to other road users, rather than claiming priority from the right.','Je komt uit een privé-oprit rechts van een andere bestuurder. Heb je automatisch voorrang?',['Ja','Nee, een oprit verlaten is een manoeuvre','Alleen als je auto groter is'])
 q(22,'A queue beyond a railway crossing leaves no room for your car. The signals permit passage. What should you do?',['Enter the tracks and wait','Wait before the crossing until you can clear it','Follow the car ahead closely'],1,'Do not enter unless you can clear the railway crossing completely.','Achter een overweg laat een file geen plaats voor je auto. De signalen laten doorgang toe. Wat doe je?',['Op de sporen rijden en wachten','Voor de overweg wachten tot je er volledig voorbij kunt','Dicht achter de vorige auto rijden'])
+# Keep editorial revisions separate from the original bank so stable IDs and
+# correct-answer indices survive every rebuild and existing progress imports.
+revisions=json.loads((root/'scripts/question-revisions.json').read_text(encoding='utf-8'))
+by_id={item['id']:item for item in Q}
+allowed_revision_fields={'text','nl','options','nlOptions','explanation'}
+for question_id,revision in revisions.items():
+ if question_id not in by_id or not set(revision)<=allowed_revision_fields:
+  raise ValueError(f'Invalid question revision: {question_id}')
+ by_id[question_id].update(revision)
+
 # Question-level weighting from the current 30 September 2005 offence-degree decree.
 # A question about a maximum permitted speed also costs five points in Flanders.
 major_articles = {
@@ -143,5 +154,38 @@ for item in Q:
   item['severityReason']='Maximum permitted speed: five-point question under Flemish exam rules'
  else:
   item['severityReason']='Ordinary one-point practice question'
-(Path(__file__).resolve().parents[1]/'dist/questions.json').write_text(json.dumps(Q,ensure_ascii=False,indent=2))
+scenarios=[]
+for filename in ('scenario-questions.json','scenario-questions-extra.json',
+                 'visual-gap-questions.json','visual-sign-questions.json','visual-photo-questions.json'):
+ additions=json.loads((root/'scripts'/filename).read_text(encoding='utf-8'))
+ if filename.startswith('visual-') and any(not item.get('image') for item in additions):
+  raise ValueError(f'Every visual question must have an image: {filename}')
+ scenarios.extend(additions)
+for item in scenarios:
+ if item.get('kind')!='scenario' or item['id'] in by_id:
+  raise ValueError(f'Invalid scenario question: {item.get("id")}')
+ Q.append(item)
+ by_id[item['id']]=item
+visual_revisions=json.loads((root/'scripts/visual-question-revisions.json').read_text(encoding='utf-8'))
+for question_id,revision in visual_revisions.items():
+ if question_id not in by_id or not set(revision)<=allowed_revision_fields|{'image'}:
+  raise ValueError(f'Invalid visual question revision: {question_id}')
+ by_id[question_id].update(revision)
+# Original scene-dependent exam preparation. Keep the scene specification in its
+# editorial source file; only question fields are shipped to the application.
+for source_item in json.loads((root/'scripts/exam-readiness-questions.json').read_text(encoding='utf-8')):
+ item={key:value for key,value in source_item.items() if key!='scene'}
+ if item['id'] in by_id or not item.get('image') or not item.get('examReadiness'):
+  raise ValueError(f'Invalid exam-readiness question: {item.get("id")}')
+ if not item.get('visualCue') or len(item.get('optionExplanations',[]))!=3:
+  raise ValueError(f'Missing visual evidence or option rationale: {item["id"]}')
+ Q.append(item)
+ by_id[item['id']]=item
+for item in Q:
+ if (len(item['options'])!=3 or len(item['nlOptions'])!=3
+     or len(set(item['options']))!=3 or len(set(item['nlOptions']))!=3
+     or type(item['answer']) is not int or not 0<=item['answer']<3
+     or type(item['major']) is not bool or not item.get('severityReason')):
+  raise ValueError(f'Invalid question data: {item["id"]}')
+(root/'dist/questions.json').write_text(json.dumps(Q,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Authored',len(Q),'bilingual questions,',sum(bool(q['image']) for q in Q),'with images')

@@ -1,0 +1,752 @@
+[
+  {
+    "id": "q166",
+    "lesson": 21,
+    "text": "You are on a one-way carriageway and intend to turn left at the next junction. There are no lane arrows or cyclists to affect your position. Where should you prepare for the turn?",
+    "options": [
+      "Near the left edge of the carriageway",
+      "Near the right edge, then turn across the full width",
+      "In the centre, because the left edge is reserved for overtaking"
+    ],
+    "answer": 0,
+    "explanation": "For a left turn on a one-way carriageway, position as close as possible to the left edge. Signal in time and perform the turn at a moderate speed.",
+    "nl": "Je rijdt op een eenrichtingsrijbaan en wilt op het volgende kruispunt links afslaan. Er zijn geen voorsorteringspijlen of fietsers die je positie beïnvloeden. Waar stel je je op?",
+    "nlOptions": [
+      "Dicht bij de linkerrand van de rijbaan",
+      "Dicht bij de rechterrand en dan over de volledige breedte afslaan",
+      "In het midden, omdat de linkerrand voor inhalen is voorbehouden"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 19.3.2(b): left-turn positioning on a one-way carriageway",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q167",
+    "lesson": 21,
+    "text": "You signal to turn right from the road into a driveway. A pedestrian walking along the pavement will reach the driveway at the same time. What must you do?",
+    "options": [
+      "Turn first because the pedestrian is not on a zebra crossing",
+      "Wait and let the pedestrian continue",
+      "Turn first because you indicated before the pedestrian arrived"
+    ],
+    "answer": 1,
+    "explanation": "When changing direction, give way to pedestrians following another part of the same public road. Turning into a driveway does not give you priority over the pavement.",
+    "nl": "Je geeft richting aan om vanaf de weg rechts een oprit in te draaien. Een voetganger op het trottoir bereikt de oprit tegelijk met jou. Wat moet je doen?",
+    "nlOptions": [
+      "Eerst indraaien omdat de voetganger niet op een zebrapad staat",
+      "Wachten en de voetganger laten doorgaan",
+      "Eerst indraaien omdat je al richting aangaf voordat de voetganger aankwam"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 19.4: users of other parts of the same public road when turning",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Turning across pavement users: Article 19.4, third degree under the 2005 degree decree"
+  },
+  {
+    "id": "q168",
+    "lesson": 21,
+    "text": "Because of your vehicle's length, a tight right turn requires you to move left first. You see a car behind that has already started overtaking. What is the correct action?",
+    "options": [
+      "Move left now because your right indicator gives warning",
+      "Move left now because the turn needs extra space",
+      "Let the overtaker pass before moving left for the turn"
+    ],
+    "answer": 2,
+    "explanation": "The exception allowing a wider approach to a right turn requires checking that nobody has already started overtaking. You must not endanger traffic following the road normally.",
+    "nl": "Door de lengte van je voertuig moet je voor een scherpe rechterbocht eerst wat naar links uitwijken. Een auto achter je is al begonnen je in te halen. Wat doe je?",
+    "nlOptions": [
+      "Nu naar links uitwijken omdat je rechterrichtingaanwijzer waarschuwt",
+      "Nu naar links uitwijken omdat de bocht extra ruimte vereist",
+      "De inhalende auto laten passeren voordat je voor de bocht naar links uitwijkt"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 19.2.2, third paragraph: wide right turn and overtaking traffic",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Wide right turn without checking an overtaker: Article 19.2.2, paragraph 3, third degree"
+  },
+  {
+    "id": "q169",
+    "lesson": 22,
+    "text": "You approach a railway crossing. Its warning bell is sounding, but the barriers have not yet moved. There is room for your car beyond the tracks. What must you do?",
+    "options": [
+      "Wait before the crossing",
+      "Cross while the barriers remain fully raised",
+      "Cross if you can finish before the barriers descend"
+    ],
+    "answer": 0,
+    "explanation": "The operating acoustic warning alone already prohibits entering a railway crossing. You do not wait for the barriers to move or for a train to become visible.",
+    "nl": "Je nadert een overweg. De waarschuwingsbel klinkt, maar de slagbomen bewegen nog niet. Achter de sporen is plaats voor je auto. Wat moet je doen?",
+    "nlOptions": [
+      "Vóór de overweg wachten",
+      "Oversteken zolang de slagbomen helemaal omhoog staan",
+      "Oversteken als je klaar bent voordat de slagbomen dalen"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 20.3.3: an operating railway acoustic signal prohibits entry",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Entering a crossing with its acoustic warning operating: Article 20.3, fourth degree"
+  },
+  {
+    "id": "q170",
+    "lesson": 22,
+    "text": "The signal lamps at a railway crossing are not working, and a hedge blocks your view of the tracks. No warning is sounding. What must happen before you cross?",
+    "options": [
+      "You may enter immediately because there is no red signal",
+      "You must establish that no rail vehicle is approaching",
+      "You may follow another car without checking the tracks yourself"
+    ],
+    "answer": 1,
+    "explanation": "With missing or non-working crossing lights, enter only after making sure that no rail vehicle is approaching. Absence of a red warning is not proof that the tracks are clear.",
+    "nl": "De lichten van een overweg werken niet en een haag belemmert je zicht op de sporen. Er klinkt geen waarschuwing. Wat moet er gebeuren voordat je oversteekt?",
+    "nlOptions": [
+      "Je mag meteen oprijden omdat er geen rood signaal is",
+      "Je moet vaststellen dat er geen spoorvoertuig nadert",
+      "Je mag een andere auto volgen zonder zelf de sporen te controleren"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 20.2: extra caution and checking for trains when crossing signals do not work",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; Article 20.2 is distinct from fourth-degree Article 20.3"
+  },
+  {
+    "id": "q171",
+    "lesson": 22,
+    "text": "A tram stops and opens its doors. There is no refuge island, and passengers must cross your side of the carriageway between the tram and pavement. How should you pass?",
+    "options": [
+      "Pass at walking pace while passengers wait",
+      "Pass normally if there is no zebra crossing",
+      "Stop for boarding and alighting; restart at moderate speed when safe"
+    ],
+    "answer": 2,
+    "explanation": "On the boarding side of public transport without a refuge island, stop to allow passengers to reach the vehicle or pavement safely. Only restart at a moderate speed.",
+    "nl": "Een tram stopt en opent zijn deuren. Er is geen vluchtheuvel en reizigers moeten jouw kant van de rijbaan oversteken tussen de tram en het trottoir. Hoe rijd je voorbij?",
+    "nlOptions": [
+      "Stapvoets voorbijrijden terwijl de reizigers wachten",
+      "Normaal voorbijrijden als er geen zebrapad is",
+      "Stoppen voor het in- en uitstappen en veilig met matige snelheid vertrekken"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 40.3.2: boarding and alighting without a refuge island",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Failing to stop for public-transport passengers without a refuge: Article 40.3.2, third degree"
+  },
+  {
+    "id": "q172",
+    "lesson": 22,
+    "text": "On a country road, a stopped vehicle displays the official school-transport sign and flashes all its indicators as children prepare to get out. How must you approach?",
+    "options": [
+      "Slow considerably, use extra caution and stop if necessary",
+      "Keep your speed because the school is outside the built-up area",
+      "Slow only after a child steps onto your lane"
+    ],
+    "answer": 0,
+    "explanation": "The official school-transport sign requires extra caution. When all indicators warn that children are boarding or alighting, reduce speed considerably and stop if necessary.",
+    "nl": "Op een landelijke weg staat een voertuig met het officiële schoolvervoerbord. Alle richtingaanwijzers knipperen terwijl kinderen gaan uitstappen. Hoe moet je naderen?",
+    "nlOptions": [
+      "Sterk vertragen, dubbel voorzichtig zijn en zo nodig stoppen",
+      "Je snelheid behouden omdat de school buiten de bebouwde kom ligt",
+      "Pas vertragen nadat een kind op jouw rijstrook stapt"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 39bis.2: warning indicators on officially signed school transport",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "School-transport precautions: Article 39bis.2, third degree"
+  },
+  {
+    "id": "q173",
+    "lesson": 23,
+    "text": "Your navigation suggests a shortcut through a street signed 'no traffic in either direction, except local traffic'. You have no address, delivery or other permitted purpose there. May you use it to reach the next main road?",
+    "options": [
+      "Yes, because you live in the same municipality",
+      "No, a through shortcut is not local traffic",
+      "Yes, if you do not stop in the street"
+    ],
+    "answer": 1,
+    "explanation": "The local-traffic exception covers specified users such as residents, their visitors and deliveries. Simply travelling through to another road does not make your car local traffic.",
+    "nl": "Je navigatie stelt een kortere route voor door een straat met 'verboden verkeer in beide richtingen, uitgezonderd plaatselijk verkeer'. Je hebt daar geen adres, levering of andere toegelaten reden. Mag je erdoor naar de volgende hoofdweg?",
+    "nlOptions": [
+      "Ja, omdat je in dezelfde gemeente woont",
+      "Nee, een doorgaande sluiproute is geen plaatselijk verkeer",
+      "Ja, als je niet in de straat stopt"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.47 and 68.3, sign C3 with a local-traffic exception",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q174",
+    "lesson": 23,
+    "text": "A bridge has a round red-bordered sign containing only '3 t' (C21). Your van's maximum authorised mass is 3.5 tonnes, but its actual mass including everyone and everything aboard is 2.8 tonnes. Does this sign itself forbid entry?",
+    "options": [
+      "Yes, because the maximum authorised mass exceeds 3 tonnes",
+      "Yes, because every van is covered regardless of its mass",
+      "No, this sign uses the actual laden mass"
+    ],
+    "answer": 2,
+    "explanation": "C21 concerns mass in laden condition. Here the actual 2.8-tonne mass is below 3 tonnes. A goods-vehicle sign with a mass plate can instead use maximum authorised mass.",
+    "nl": "Een brug heeft een rond bord met rode rand en alleen 'drie ton' erin, bord C21. De MTM van je bestelwagen is drie komma vijf ton, maar de werkelijke massa met alle inzittenden en lading is twee komma acht ton. Verbiedt dit bord op zichzelf het inrijden?",
+    "nlOptions": [
+      "Ja, omdat de maximaal toegelaten massa meer dan drie ton is",
+      "Ja, omdat elke bestelwagen eronder valt ongeacht zijn massa",
+      "Nee, dit bord gebruikt de werkelijke massa in beladen toestand"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 68.3, sign C21: mass in laden condition; contrast with C23 mass plate",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "C21 laden-mass access restriction under Articles 5 and 68.3: third-degree topic under Article 3, 39/1 of the 2005 offence-degree decree"
+  },
+  {
+    "id": "q175",
+    "lesson": 24,
+    "text": "At a junction, a blue circular sign shows two arrows: one left and one right. Your navigation asks you to continue straight. Which choice complies with the sign?",
+    "options": [
+      "Choose left or right and then find another route",
+      "Go straight if the road ahead is clear",
+      "Go straight after yielding to traffic from both sides"
+    ],
+    "answer": 0,
+    "explanation": "Sign D3 requires following one of its indicated directions. Navigation instructions do not permit a direction absent from the sign.",
+    "nl": "Op een kruispunt toont een blauw rond bord twee pijlen: één naar links en één naar rechts. Je navigatie vraagt rechtdoor te rijden. Welke keuze volgt het bord?",
+    "nlOptions": [
+      "Links of rechts kiezen en daarna een andere route zoeken",
+      "Rechtdoor rijden als de weg voor je vrij is",
+      "Rechtdoor rijden nadat je verkeer van beide kanten voorrang hebt verleend"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 69.3, sign D3: one of the indicated directions is mandatory",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q176",
+    "lesson": 24,
+    "text": "A traffic island carries a blue circular arrow requiring you to pass on its right. A delivery vehicle temporarily blocks that side. No officer directs traffic. What must you do?",
+    "options": [
+      "Pass left if there is no oncoming traffic",
+      "Wait until you can lawfully pass on the right",
+      "Pass left because a temporary obstruction cancels the arrow"
+    ],
+    "answer": 1,
+    "explanation": "A straight arrow on an obstacle specifies the side on which you must pass. An obstruction does not itself cancel the mandatory sign.",
+    "nl": "Op een verkeersgeleider staat een blauw rond bord dat je verplicht rechts voorbij te rijden. Een bestelwagen blokkeert die kant tijdelijk. Er regelt geen agent het verkeer. Wat moet je doen?",
+    "nlOptions": [
+      "Links voorbijrijden als er geen tegenligger is",
+      "Wachten totdat je wettig rechts voorbij kunt rijden",
+      "Links voorbijrijden omdat een tijdelijke hindernis de pijl opheft"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 69.3, sign D1 on an obstacle: mandatory passing side",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q177",
+    "lesson": 25,
+    "text": "You have parked beside the kerb. A cyclist is approaching from behind on the side where you want to open your door. What must you do before getting out?",
+    "options": [
+      "Open the door a little so the cyclist moves around it",
+      "Open the door because a parked vehicle has priority",
+      "Check and wait until opening it will not endanger or hinder the cyclist"
+    ],
+    "answer": 2,
+    "explanation": "Before opening a door or getting out, make sure this cannot endanger or hinder other road users, especially cyclists and pedestrians.",
+    "nl": "Je hebt naast de boordsteen geparkeerd. Achter je nadert een fietser aan de kant waar je je deur wilt openen. Wat moet je doen voordat je uitstapt?",
+    "nlOptions": [
+      "De deur een beetje openen zodat de fietser eromheen rijdt",
+      "De deur openen omdat een geparkeerd voertuig voorrang heeft",
+      "Controleren en wachten totdat je de deur zonder gevaar of hinder voor de fietser kunt openen"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 28: opening doors and entering or leaving a vehicle",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q178",
+    "lesson": 25,
+    "text": "You want to leave your car for ten minutes on the carriageway, 12 metres after a bus-stop sign. No bus is currently visible and no local rule changes the normal restriction. Is this allowed?",
+    "options": [
+      "No, parking is prohibited within 15 metres on either side of the stop sign",
+      "Yes, the restriction applies only before the sign",
+      "Yes, provided you return before the next bus"
+    ],
+    "answer": 0,
+    "explanation": "Parking is prohibited within 15 metres on both sides of a bus, trolleybus or tram stop sign. The restriction does not depend on a bus being present.",
+    "nl": "Je wilt je auto tien minuten op de rijbaan achterlaten, twaalf meter na een bushaltebord. Er is geen bus zichtbaar en er geldt geen afwijkende plaatselijke regel. Mag dit?",
+    "nlOptions": [
+      "Nee, parkeren is verboden binnen vijftien meter aan beide kanten van het haltebord",
+      "Ja, de beperking geldt alleen vóór het bord",
+      "Ja, als je vóór de volgende bus terugkomt"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 25.1.2: parking clearance on both sides of a public-transport stop sign",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q179",
+    "lesson": 25,
+    "text": "An unsigned street has a space beside the kerb. If you park there, only 2.7 metres of carriageway will remain free. Your car fits in the space. What should you do?",
+    "options": [
+      "Park because there is no prohibition sign",
+      "Find another place because less than 3 metres would remain free",
+      "Park if you fold in the mirrors"
+    ],
+    "answer": 1,
+    "explanation": "You may not park where the remaining free passage on the carriageway would be less than 3 metres. Fitting beside the kerb does not remove that restriction.",
+    "nl": "In een straat zonder parkeerverbodsbord is ruimte naast de boordsteen. Als je daar parkeert, blijft maar twee komma zeven meter rijbaan vrij. Je auto past in de ruimte. Wat doe je?",
+    "nlOptions": [
+      "Parkeren omdat er geen verbodsbord staat",
+      "Een andere plaats zoeken omdat er minder dan drie meter vrij zou blijven",
+      "Parkeren als je de spiegels inklapt"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 25.1.7: at least 3 metres of free carriageway for parking",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Parking leaving less than 3 metres free: Article 25.1.7, second degree; one-point exam question"
+  },
+  {
+    "id": "q180",
+    "lesson": 26,
+    "text": "A blue-and-red sign with one diagonal red bar prohibits parking. You stop only for the time needed to unload a heavy item already in your car. There is no other stopping restriction and you create no danger or obstruction. Is this prohibited by that sign?",
+    "options": [
+      "Yes, unloading is always classed as parking",
+      "Yes, the single-bar sign prohibits all stopping",
+      "No, genuine immediate unloading is stopping rather than parking"
+    ],
+    "answer": 2,
+    "explanation": "The single-bar E1 sign prohibits parking. Staying only for the necessary time to actually unload is stopping, provided no other restriction, danger or unnecessary hindrance applies.",
+    "nl": "Een blauw-rood bord met één rode schuine streep verbiedt parkeren. Je stopt alleen zo lang als nodig om een zwaar voorwerp uit je auto te lossen. Er geldt geen ander stilstandverbod en je veroorzaakt geen gevaar of hinder. Verbiedt dat bord dit?",
+    "nlOptions": [
+      "Ja, lossen wordt altijd als parkeren beschouwd",
+      "Ja, het bord met één streep verbiedt elk stilstaan",
+      "Nee, daadwerkelijk meteen lossen is stilstaan en geen parkeren"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.22, 2.23 and 70.2.1.1, sign E1: immediate loading or unloading",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q181",
+    "lesson": 26,
+    "text": "Outside a shop, an active red-and-blue cross sign prohibits stopping and parking. You want to stop for just 30 seconds to let a passenger out. What should you do?",
+    "options": [
+      "Find a lawful place where stopping is allowed",
+      "Stop because letting someone out is not parking",
+      "Stop if you keep the engine running"
+    ],
+    "answer": 0,
+    "explanation": "E3 prohibits both stopping and parking. The short time necessary for a passenger to get out is still stopping and is covered by this prohibition.",
+    "nl": "Voor een winkel geldt een rood-blauw bord met een kruis dat stilstaan en parkeren verbiedt. Je wilt maar dertig seconden stoppen om een passagier te laten uitstappen. Wat doe je?",
+    "nlOptions": [
+      "Een wettige plaats zoeken waar stilstaan is toegestaan",
+      "Stoppen omdat iemand laten uitstappen geen parkeren is",
+      "Stoppen als je de motor laat draaien"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.22 and 70.2.1.1, sign E3: stopping and parking prohibition",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q182",
+    "lesson": 26,
+    "text": "You have your mother's valid disability parking card in the car. She is at home and this trip is solely for your own shopping. Can you use the card to park in a reserved disability space?",
+    "options": [
+      "Yes, because the card is valid and belongs to a relative",
+      "No, the card holder must herself be travelling in the vehicle",
+      "Yes, if you display it clearly and stay less than an hour"
+    ],
+    "answer": 1,
+    "explanation": "A disability parking card is personal. It may be used only when its holder drives the vehicle or travels in it as a passenger. Carrying the card on a trip while its holder stays at home does not authorise use of a reserved space, even for errands on the holder's behalf.",
+    "nl": "De geldige parkeerkaart voor personen met een handicap van je moeder ligt in je auto. Zij is thuis en je rijdt uitsluitend om voor jezelf te winkelen. Mag je met die kaart op een voorbehouden plaats parkeren?",
+    "nlOptions": [
+      "Ja, omdat de kaart geldig is en van een familielid is",
+      "Nee, de kaarthouder moet zelf als bestuurder of passagier met het voertuig reizen",
+      "Ja, als je de kaart duidelijk toont en minder dan een uur blijft"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 27bis; DG HAN personal parking-card guidance: use by the holder as driver or passenger",
+    "sourceUrl": "https://handicap.belgium.be/nl/andere-hulp/parkeerkaart",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q183",
+    "lesson": 27,
+    "text": "At 14:40 on a working day, you park in a blue zone whose signs specify a one-hour maximum. No exemption applies. Which disc setting and latest departure time are correct?",
+    "options": [
+      "Set 14:30 and leave by 15:30",
+      "Set 15:00 and leave by 17:00",
+      "Set 15:00 and leave by 16:00"
+    ],
+    "answer": 2,
+    "explanation": "Set the next half-hour mark after arrival, here 15:00. The posted one-hour maximum replaces the normal two-hour period, so leave by 16:00.",
+    "nl": "Je parkeert op een werkdag om veertien uur veertig in een blauwe zone waar de borden maximaal één uur toestaan. Je hebt geen vrijstelling. Welke schijfinstelling en uiterste vertrektijd zijn juist?",
+    "nlOptions": [
+      "Instellen op veertien uur dertig en uiterlijk vijftien uur dertig vertrekken",
+      "Instellen op vijftien uur en uiterlijk zeventien uur vertrekken",
+      "Instellen op vijftien uur en uiterlijk zestien uur vertrekken"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 27.1.2: disc setting and a different posted maximum duration",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q184",
+    "lesson": 27,
+    "text": "You arrive at 11:05 at a paid parking space. Its parking meter is out of order. There is no alternative payment instruction or exemption. What must you use under the normal rule?",
+    "options": [
+      "A parking disc set to 11:30, respecting the disc rules",
+      "No disc or payment, because the space is now unlimited",
+      "A handwritten note showing 11:05 instead of a disc"
+    ],
+    "answer": 0,
+    "explanation": "When the parking meter or machine is out of order, the road code requires a parking disc according to the blue-zone rules. A broken meter does not create unlimited parking.",
+    "nl": "Je komt om elf uur vijf aan op een betalende parkeerplaats. De parkeermeter is defect. Er is geen andere betalingsinstructie en je hebt geen vrijstelling. Wat moet je volgens de gewone regel gebruiken?",
+    "nlOptions": [
+      "Een parkeerschijf op elf uur dertig, volgens de schijfregels",
+      "Geen schijf of betaling, omdat je nu onbeperkt mag parkeren",
+      "Een handgeschreven briefje met elf uur vijf in plaats van een schijf"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 27.3.1.2: parking disc when a meter or machine is out of order",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q185",
+    "lesson": 27,
+    "text": "You park at 11:00 on Sunday in a standard blue zone. The signs add no special days or hours, and no other restriction applies. Is a disc required at that time?",
+    "options": [
+      "Yes, every day between 09:00 and 18:00",
+      "No, the standard disc requirement applies on working days",
+      "Only if you stay for more than two hours"
+    ],
+    "answer": 1,
+    "explanation": "The standard disc requirement is 09:00–18:00 on working days, unless signs specify otherwise. Sunday is outside that default period; other parking rules still apply.",
+    "nl": "Je parkeert op zondag om elf uur in een gewone blauwe zone. De borden vermelden geen bijzondere dagen of uren en er geldt geen andere beperking. Is op dat moment een schijf verplicht?",
+    "nlOptions": [
+      "Ja, elke dag tussen negen en achttien uur",
+      "Nee, de gewone schijfplicht geldt op werkdagen",
+      "Alleen als je langer dan twee uur blijft"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 27.1.2: standard working-day blue-zone hours",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q186",
+    "lesson": 28,
+    "text": "An ordinary car driver's alcohol reading is below the usual legal threshold, but the driver is dizzy and cannot concentrate or control the car reliably. A friend says the reading makes the trip safe. What is correct?",
+    "options": [
+      "The driver may drive if the trip is short",
+      "The driver may drive below the posted speed limit",
+      "The driver must not drive while unfit to control the vehicle"
+    ],
+    "answer": 2,
+    "explanation": "A reading below the ordinary alcohol threshold is not proof of fitness. Every driver must be capable of driving and performing the necessary driving actions while maintaining control.",
+    "nl": "De alcoholwaarde van een gewone autobestuurder ligt onder de gebruikelijke strafbare grens. Toch is die duizelig en kan die zich niet concentreren of de auto betrouwbaar beheersen. Een vriend zegt dat de waarde de rit veilig maakt. Wat is juist?",
+    "nlOptions": [
+      "De bestuurder mag rijden als de rit kort is",
+      "De bestuurder mag onder de aangegeven maximumsnelheid rijden",
+      "De bestuurder mag niet rijden zolang die het voertuig niet goed kan beheersen"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 8.3: continuing fitness and control, separate from the alcohol threshold",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Driving while unable to control the vehicle: Article 8.3, third degree under the 2005 degree decree"
+  },
+  {
+    "id": "q187",
+    "lesson": 28,
+    "text": "During a night journey you repeatedly yawn, struggle to keep your eyes open and realise you cannot remember passing the last road signs. What is the best response?",
+    "options": [
+      "Stop at the next safe place and rest or change to a rested driver",
+      "Open a window and continue until the planned destination",
+      "Increase the music volume and drive more slowly"
+    ],
+    "answer": 0,
+    "explanation": "These are signs of dangerous drowsiness. Stop safely and rest or use a rested driver. Fresh air and loud music do not reliably restore alertness.",
+    "nl": "Tijdens een nachtelijke rit gaap je herhaaldelijk, kun je je ogen moeilijk openhouden en herinner je je de laatste verkeersborden niet. Wat doe je het best?",
+    "nlOptions": [
+      "Op de eerstvolgende veilige plaats stoppen en rusten of een uitgeruste bestuurder laten rijden",
+      "Een raam openen en tot de geplande bestemming doorrijden",
+      "De muziek harder zetten en langzamer rijden"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Vias fatigue research and advice: drowsiness requires a safe stop and rest",
+    "sourceUrl": "https://www.vias.be/nl/newsroom/1-bestuurder-op-20-in-belgie-rijdt-slaperig-rond/",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point safety-practice question"
+  },
+  {
+    "id": "q188",
+    "lesson": 29,
+    "text": "Two adult drivers are involved in a collision with material damage only. You have exchanged phone numbers, but the other driver asks to see your identity card. What is your duty?",
+    "options": [
+      "Show only your insurance certificate",
+      "Show your identity card or equivalent proof",
+      "Refuse because contact details have already been exchanged"
+    ],
+    "answer": 1,
+    "explanation": "In a collision with material damage only, an involved person over 15 must show their identity card or equivalent proof to another involved person who requests it.",
+    "nl": "Twee volwassen bestuurders hebben een ongeval met alleen stoffelijke schade. Jullie hebben telefoonnummers uitgewisseld, maar de andere bestuurder vraagt je identiteitskaart te zien. Wat is je plicht?",
+    "nlOptions": [
+      "Alleen je verzekeringsbewijs tonen",
+      "Je identiteitskaart of gelijkwaardig bewijs tonen",
+      "Weigeren omdat de contactgegevens al zijn uitgewisseld"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 52.2.1: identity evidence after a material-damage collision",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q189",
+    "lesson": 29,
+    "text": "Part of your load falls onto an ordinary road. It blocks a lane and cannot immediately be removed safely. What must you do while arranging removal?",
+    "options": [
+      "Leave it unmarked until the recovery vehicle arrives",
+      "Continue the journey after informing your insurer",
+      "Safeguard traffic and signal the obstruction from a safe position"
+    ],
+    "answer": 2,
+    "explanation": "If a fallen load cannot immediately be removed, take measures to keep traffic safe and signal the obstacle as required for a defective vehicle. Do not expose yourself to moving traffic.",
+    "nl": "Een deel van je lading valt op een gewone weg. Het blokkeert een rijstrook en kan niet meteen veilig worden verwijderd. Wat moet je doen terwijl je de verwijdering regelt?",
+    "nlOptions": [
+      "Het ongemarkeerd laten totdat het bergingsvoertuig aankomt",
+      "De rit voortzetten nadat je je verzekeraar hebt ingelicht",
+      "Het verkeer beveiligen en de hindernis vanaf een veilige plaats signaleren"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 51.3: fallen load that cannot immediately be removed",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q190",
+    "lesson": 29,
+    "text": "Your car breaks down in a built-up area. You can safely place the warning triangle, but the street layout makes a 30-metre distance impossible. Which option is permitted?",
+    "options": [
+      "Place it closer, or if necessary on the vehicle, so it warns approaching traffic",
+      "Omit it because 30 metres is impossible",
+      "Put it around a blind corner where approaching drivers cannot see it"
+    ],
+    "answer": 0,
+    "explanation": "Within built-up areas, when the normal 30-metre distance cannot be respected, a shorter distance and if necessary placement on the vehicle are allowed. Its purpose remains warning approaching drivers.",
+    "nl": "Je auto krijgt pech binnen de bebouwde kom. Je kunt de gevarendriehoek veilig plaatsen, maar door de straatindeling is dertig meter afstand onmogelijk. Welke oplossing is toegestaan?",
+    "nlOptions": [
+      "Hem dichterbij of zo nodig op het voertuig plaatsen om naderend verkeer te waarschuwen",
+      "Hem weglaten omdat dertig meter onmogelijk is",
+      "Hem achter een onoverzichtelijke hoek zetten waar naderende bestuurders hem niet zien"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Road code Article 51.2: built-up-area exception to the warning-triangle distance",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question"
+  },
+  {
+    "id": "q191",
+    "lesson": 30,
+    "text": "You see a stationary queue well ahead. There is ample room to slow gradually without surprising the driver behind. Which response best combines economical driving with anticipation?",
+    "options": [
+      "Keep accelerating until you reach the queue, then brake firmly",
+      "Ease off early and approach smoothly, keeping a safe gap",
+      "Accelerate to close the gap before easing off"
+    ],
+    "answer": 1,
+    "explanation": "Reading traffic ahead lets you avoid unnecessary acceleration and hard braking. Follow the traffic flow with enough distance and make smooth, predictable speed changes.",
+    "nl": "Ver voor je zie je een stilstaande file. Er is genoeg ruimte om geleidelijk te vertragen zonder de bestuurder achter je te verrassen. Welke reactie combineert zuinig rijden het best met vooruitkijken?",
+    "nlOptions": [
+      "Blijven versnellen totdat je de file bereikt en dan stevig remmen",
+      "Tijdig gas lossen en rustig naderen met een veilige volgafstand",
+      "Versnellen om de opening te verkleinen voordat je gas lost"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Flemish Environment Agency eco-driving guidance: follow the flow, keep distance and anticipate",
+    "sourceUrl": "https://vmm.vlaanderen.be/tips/lucht/mobiliteit",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point safety-practice question"
+  },
+  {
+    "id": "q192",
+    "lesson": 30,
+    "text": "On a level road, your manual car is running smoothly at a steady legal speed, but the engine is at unnecessarily high revs. A higher gear would still let it run smoothly without labouring. What is the economical choice?",
+    "options": [
+      "Stay in the lower gear so the engine always runs faster",
+      "Select neutral and coast along the road",
+      "Change to the suitable higher gear"
+    ],
+    "answer": 2,
+    "explanation": "Use an appropriate higher gear without forcing the engine to labour. Unnecessarily high engine speeds increase consumption; the choice depends on the vehicle and driving conditions.",
+    "nl": "Op een vlakke weg rijdt je handgeschakelde auto soepel met een constante toegelaten snelheid, maar met onnodig veel toeren. In een hogere versnelling zou de motor ook soepel draaien zonder te zwoegen. Wat is de zuinige keuze?",
+    "nlOptions": [
+      "In de lagere versnelling blijven zodat de motor altijd sneller draait",
+      "Neutraal kiezen en over de weg uitrollen",
+      "Naar de geschikte hogere versnelling schakelen"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Flemish Environment Agency eco-driving guidance: shift early to an appropriate higher gear",
+    "sourceUrl": "https://vmm.vlaanderen.be/tips/lucht/mobiliteit",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point safety-practice question"
+  },
+  {
+    "id": "q193",
+    "lesson": 31,
+    "text": "Your ordinary car passed inspection two months ago. Today a reliable tread gauge shows only 1.4 mm in the main tread grooves of one tyre. What should you do before continuing routine road use?",
+    "options": [
+      "Replace the worn tyre; its current tread is below the legal minimum",
+      "Keep using it until the next scheduled inspection",
+      "Keep using it on dry roads because it has no visible cracks"
+    ],
+    "answer": 0,
+    "explanation": "A current tread depth of 1.4 mm is below the 1.6 mm requirement. A previous inspection pass does not exempt the vehicle from remaining roadworthy.",
+    "nl": "Je gewone auto is twee maanden geleden goedgekeurd. Vandaag meet een betrouwbare profielmeter slechts één komma vier millimeter in de hoofdgroeven van één band. Wat doe je voordat je de auto weer normaal op de weg gebruikt?",
+    "nlOptions": [
+      "De versleten band vervangen; het huidige profiel ligt onder het wettelijke minimum",
+      "Hem blijven gebruiken tot de volgende geplande keuring",
+      "Hem op droge wegen blijven gebruiken omdat er geen zichtbare scheuren zijn"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Technical vehicle regulation of 15 March 1968, Article 34, section 3.2: tread depth",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1968031501~fhniyzocos",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point vehicle-practice question"
+  },
+  {
+    "id": "q194",
+    "lesson": 31,
+    "text": "After a long drive, you measure warm tyre pressures slightly above the vehicle's specified cold pressures. The tyres show no leak or damage. What is the best way to compare them with the cold specification?",
+    "options": [
+      "Let air out now until they exactly match the cold figures",
+      "Let the tyres cool, then measure and adjust to the specified cold pressures",
+      "Inflate them to the maximum pressure printed on the tyre sidewalls"
+    ],
+    "answer": 1,
+    "explanation": "Pressure rises as tyres warm up. Prefer checking cold tyres against the vehicle manufacturer's specification, and do not deflate warm tyres merely to match a cold figure.",
+    "nl": "Na een lange rit meet je bij warme banden iets meer spanning dan de voorgeschreven koude spanning van de auto. De banden hebben geen lek of schade. Hoe vergelijk je ze het best met de koude voorschriften?",
+    "nlOptions": [
+      "Nu lucht aflaten totdat de spanning precies met de koude waarden overeenkomt",
+      "De banden laten afkoelen en dan meten en aanpassen aan de voorgeschreven koude spanning",
+      "Oppompen tot de maximumspanning op de zijwanden van de banden"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Michelin tyre-inflation guidance: cold checks and pressure increase in warm tyres",
+    "sourceUrl": "https://www.michelin.be/nl/auto/advies/bandenspanning/banden-oppompen",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point vehicle-practice question"
+  },
+  {
+    "id": "q195",
+    "lesson": 31,
+    "text": "Before a motorway trip you find a new bulge in a tyre's sidewall after hitting a kerb. The tyre still holds pressure and has plenty of tread. What is the safest action?",
+    "options": [
+      "Make the trip if the pressure remains correct",
+      "Make the trip at a lower speed and check it next month",
+      "Have the damaged tyre replaced before the trip"
+    ],
+    "answer": 2,
+    "explanation": "A sidewall bulge indicates damage to the tyre structure and can lead to sudden failure. Adequate tread and retained pressure do not make it safe; a bulged tyre needs replacement.",
+    "nl": "Vóór een rit op de autosnelweg ontdek je na een botsing tegen een boordsteen een nieuwe bult in de zijwand van een band. De band houdt spanning en heeft nog veel profiel. Wat is de veiligste actie?",
+    "nlOptions": [
+      "De rit maken als de spanning goed blijft",
+      "De rit met lagere snelheid maken en de band volgende maand controleren",
+      "De beschadigde band vóór de rit laten vervangen"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Michelin sidewall-damage guidance: a bulged tyre cannot be repaired and must be replaced",
+    "sourceUrl": "https://www.michelin.fr/auto/conseils/changer-pneus/dommages-aux-flancs-des-pneus",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point vehicle-practice question"
+  }
+]

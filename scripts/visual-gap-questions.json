@@ -1,0 +1,302 @@
+[
+  {
+    "id": "q196",
+    "lesson": 10,
+    "text": "Before driving a borrowed car, you adjust the separate padded part at the top of the front seat shown. Where should its top edge ideally be?",
+    "options": [
+      "Level with the crown of your head",
+      "Level with the base of your neck",
+      "Level with the top of your shoulders"
+    ],
+    "answer": 0,
+    "explanation": "This is the head restraint. Set its top approximately level with the crown of your head and keep it close behind your head. Vlaanderen recommends a gap of no more than 5 cm.",
+    "nl": "Voordat je met een geleende auto vertrekt, stel je het aparte gevoerde deel bovenaan de afgebeelde voorstoel af. Op welke hoogte staat de bovenrand idealiter?",
+    "nlOptions": [
+      "Ter hoogte van je kruin",
+      "Ter hoogte van de onderkant van je nek",
+      "Ter hoogte van de bovenkant van je schouders"
+    ],
+    "major": false,
+    "image": "internet-car-headrest.webp",
+    "kind": "scenario",
+    "ruleReference": "Vlaanderen: Ergonomie in de wagen, head-restraint height and distance",
+    "sourceUrl": "https://www.vlaanderen.be/intern/welzijn-en-gezondheid/ergonomisch-werken/ergonomie-in-de-wagen",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Head-restraint safety knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q197",
+    "lesson": 31,
+    "text": "This symbol lights up red while the engine is running. Your manual identifies it as a pressure warning, and the car still seems to drive normally. What should you do?",
+    "options": [
+      "Keep the engine idling until assistance arrives",
+      "Stop safely, switch off the engine and seek assistance",
+      "Drive gently to the nearest garage before stopping"
+    ],
+    "answer": 1,
+    "explanation": "The oil-can symbol warns about the engine oil system. A red low-oil-pressure warning requires a safe stop and switching off the engine; continuing to run it can quickly cause serious damage.",
+    "nl": "Dit symbool licht rood op terwijl de motor draait. Volgens de handleiding is het een drukwaarschuwing, maar de auto lijkt nog normaal te rijden. Wat doe je?",
+    "nlOptions": [
+      "De motor stationair laten draaien totdat hulp aankomt",
+      "Veilig stoppen, de motor afzetten en hulp vragen",
+      "Rustig naar de dichtstbijzijnde garage rijden voordat je stopt"
+    ],
+    "major": false,
+    "image": "internet-oil-warning.png",
+    "kind": "scenario",
+    "ruleReference": "Lokale Politie Vlaamse Ardennen: Symbolen op je dashbord, low engine-oil pressure",
+    "sourceUrl": "https://www.politie.be/5915/vragen/verkeer/symbolen-op-je-dashbord",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Vehicle-warning safety knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q198",
+    "lesson": 31,
+    "text": "The warning with this symbol remains red after you have fully released the parking brake. What is the safest response?",
+    "options": [
+      "Continue if the pedal still feels normal and mention it at the next service",
+      "Add brake fluid yourself and continue as soon as the lamp goes out",
+      "Stop safely and have the braking system checked before continuing"
+    ],
+    "answer": 2,
+    "explanation": "This is a braking-system warning. Once the parking brake is released, a persistent red warning may signal a serious brake fault. Stop safely and obtain assistance; adding fluid is not a reliable repair.",
+    "nl": "Het waarschuwingslampje met dit symbool blijft rood nadat je de parkeerrem volledig hebt vrijgezet. Wat is de veiligste reactie?",
+    "nlOptions": [
+      "Doorrijden als het pedaal normaal aanvoelt en het bij het volgende onderhoud melden",
+      "Zelf remvloeistof bijvullen en verder rijden zodra het lampje uitgaat",
+      "Veilig stoppen en het remsysteem laten controleren voordat je verder rijdt"
+    ],
+    "major": false,
+    "image": "internet-brake-warning.png",
+    "kind": "scenario",
+    "ruleReference": "Lokale Politie Vlaamse Ardennen: Symbolen op je dashbord, braking-system fault",
+    "sourceUrl": "https://www.politie.be/5915/vragen/verkeer/symbolen-op-je-dashbord",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Brake-warning safety knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q199",
+    "lesson": 31,
+    "text": "This symbol lights up red while the engine is running. You have stopped safely and switched off the engine. Which interpretation and response fit this symbol?",
+    "options": [
+      "Engine coolant temperature; let it cool before opening the coolant reservoir",
+      "Engine oil pressure; have the oil system checked before restarting",
+      "Battery charging; avoid unnecessary electrical use and contact assistance"
+    ],
+    "answer": 0,
+    "explanation": "The thermometer-and-waves symbol concerns engine coolant temperature. Hot coolant can be pressurised and cause burns when the cap is opened. Let it cool before checking, and follow the vehicle manual or assistance advice.",
+    "nl": "Dit symbool licht rood op terwijl de motor draait. Je bent veilig gestopt en hebt de motor afgezet. Welke betekenis en reactie passen bij dit symbool?",
+    "nlOptions": [
+      "De temperatuur van de motorkoelvloeistof; laten afkoelen voordat je het koelvloeistofreservoir opent",
+      "De motoroliedruk; het oliesysteem laten controleren voordat je opnieuw start",
+      "Het opladen van de accu; onnodig elektrisch verbruik vermijden en pechhulp contacteren"
+    ],
+    "major": false,
+    "image": "internet-coolant-warning.png",
+    "kind": "scenario",
+    "ruleReference": "Volvo Support NL: Motorkoelvloeistof bijvullen, warning about heat and pressure",
+    "sourceUrl": "https://www.volvocars.com/nl/support/car/v60/21w46/article/1f2a2f75c7fab5e2c0a81f6f0da34d7b/f40a54afc7fb5bf5c0a81f6f74c5b3b7/40dc9e577027f1e6c0a801510cbfb05a/",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Coolant and burn-prevention knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q200",
+    "lesson": 31,
+    "text": "The symbol shown lights up red after you have started driving. Which response best fits the system it warns about?",
+    "options": [
+      "Increase engine speed until the battery recharges and the warning disappears",
+      "Park safely, avoid unnecessary electrical use and contact assistance",
+      "Continue to your destination as long as the headlamps still work"
+    ],
+    "answer": 1,
+    "explanation": "The battery symbol indicates a charging-system warning. Find a safe place to stop, avoid unnecessary electrical demand and arrange a check. Do not assume faster driving will restore charging.",
+    "nl": "Het afgebeelde symbool licht rood op nadat je bent beginnen rijden. Welke reactie past het best bij het systeem waarvoor het waarschuwt?",
+    "nlOptions": [
+      "Het motortoerental verhogen totdat de accu is bijgeladen en de waarschuwing verdwijnt",
+      "Veilig parkeren, onnodig elektrisch verbruik vermijden en pechhulp contacteren",
+      "Naar je bestemming doorrijden zolang de koplampen nog werken"
+    ],
+    "major": false,
+    "image": "internet-battery-warning.png",
+    "kind": "scenario",
+    "ruleReference": "Lokale Politie Vlaamse Ardennen: Symbolen op je dashbord, battery warning",
+    "sourceUrl": "https://www.politie.be/5915/vragen/verkeer/symbolen-op-je-dashbord",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Charging-system safety knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q201",
+    "lesson": 29,
+    "text": "At a safe accident scene, an adult is unresponsive and is not breathing normally. One helper calls 112 while another starts resuscitation. A nearby cabinet carries this symbol. What should a third helper fetch from it?",
+    "options": [
+      "A blood-pressure monitor to check the casualty first",
+      "An oxygen cylinder to use instead of chest compressions",
+      "An automated external defibrillator and follow its instructions"
+    ],
+    "answer": 2,
+    "explanation": "The heart-and-lightning symbol identifies an AED. Have it brought promptly, switch it on and follow its instructions while continuing resuscitation as directed. An AED does not replace calling 112.",
+    "nl": "Op een veilige ongevalsplaats reageert een volwassene niet en ademt die niet normaal. Eén helper belt 112 terwijl een andere begint te reanimeren. Op een kast vlakbij staat dit symbool. Wat haalt een derde helper daar?",
+    "nlOptions": [
+      "Een bloeddrukmeter om het slachtoffer eerst te controleren",
+      "Een zuurstoffles om in plaats van borstcompressies te gebruiken",
+      "Een automatische externe defibrillator en de aanwijzingen ervan volgen"
+    ],
+    "major": false,
+    "image": "internet-aed-sign.png",
+    "kind": "scenario",
+    "ruleReference": "Rode Kruis-Vlaanderen: Reanimeren en defibrilleren, AED use",
+    "sourceUrl": "https://www.rodekruis.be/storage/main/2021-124-affiche-reanimeren-en-defibrilleren-a2-v3.pdf",
+    "checkedOn": "2026-10-11",
+    "severityReason": "First-aid knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q202",
+    "lesson": 29,
+    "text": "112 has been called for an unresponsive adult who is not breathing normally. For the first-aid action pictured, where should a trained rescuer place their hands?",
+    "options": [
+      "In the middle of the chest, over the breastbone",
+      "On the left side of the chest, directly over the heart",
+      "On the upper abdomen, immediately below the ribs"
+    ],
+    "answer": 0,
+    "explanation": "The picture shows chest compressions. Place your hands together in the middle of the chest over the breastbone, keep your elbows straight and your shoulders above your hands. Follow the emergency operator's instructions and use an AED when available.",
+    "nl": "112 is gebeld voor een volwassene die niet reageert en niet normaal ademt. Waar plaatst een opgeleide helper de handen voor de afgebeelde eerstehulphandeling?",
+    "nlOptions": [
+      "Midden op de borstkas, op het borstbeen",
+      "Aan de linkerkant van de borstkas, recht boven het hart",
+      "Op de bovenbuik, net onder de ribben"
+    ],
+    "major": false,
+    "image": "internet-cpr-compression.png",
+    "kind": "scenario",
+    "ruleReference": "Rode Kruis Nederland: Reanimatie, step 4, adult chest-compression hand placement",
+    "sourceUrl": "https://www.rodekruis.nl/ehbo/ehbo-tips/reanimatie/",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Adult resuscitation knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q203",
+    "lesson": 29,
+    "text": "A vehicle is burning ahead in a tunnel. You cannot drive out safely. After stopping near the wall and switching off the engine, you see a door bearing this symbol. What should you do?",
+    "options": [
+      "Stay inside the car with the windows closed until traffic moves",
+      "Leave the car and use the marked exit to reach safety",
+      "Turn the car around and drive against the traffic to the entrance"
+    ],
+    "answer": 1,
+    "explanation": "The running-person symbol marks an emergency exit. AWV advises leaving the vehicle and using the emergency exits during a tunnel fire, continuing to the outdoor assembly point. Do not turn around in the tunnel.",
+    "nl": "Verderop in een tunnel staat een voertuig in brand. Je kunt niet veilig uitrijden. Nadat je dicht bij de wand bent gestopt en de motor hebt afgezet, zie je een deur met dit symbool. Wat doe je?",
+    "nlOptions": [
+      "In de auto blijven met gesloten ramen totdat het verkeer weer rijdt",
+      "De auto verlaten en via de aangeduide uitgang in veiligheid gaan",
+      "De auto keren en tegen het verkeer in naar de ingang rijden"
+    ],
+    "major": false,
+    "image": "internet-emergency-exit.png",
+    "kind": "scenario",
+    "ruleReference": "Agentschap Wegen en Verkeer: Tunnelveiligheid, another vehicle on fire",
+    "sourceUrl": "https://wegenenverkeer.be/veilig-op-weg/tunnelveiligheid",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Tunnel-evacuation safety knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q204",
+    "lesson": 29,
+    "text": "Your car has broken down in a tunnel. You have secured it and reached a safe place beside a cabinet with this symbol. There is no fire or smoke. Which way of requesting help does AWV recommend?",
+    "options": [
+      "Wait beside the car until the next driver offers a telephone",
+      "Walk along the carriageway to the entrance before calling",
+      "Use the marked emergency telephone when safely accessible"
+    ],
+    "answer": 2,
+    "explanation": "This symbol identifies an emergency telephone. For tunnel breakdowns, AWV prefers calling from a help post because it identifies where the call comes from. Reach it safely and follow the instructions received.",
+    "nl": "Je auto heeft pech in een tunnel. Je hebt hem veilig achtergelaten en staat op een veilige plek bij een kast met dit symbool. Er is geen brand of rook. Op welke manier vraag je volgens AWV bij voorkeur hulp?",
+    "nlOptions": [
+      "Bij de auto wachten totdat een volgende bestuurder een telefoon aanbiedt",
+      "Over de rijbaan naar de ingang lopen voordat je belt",
+      "De aangeduide noodtelefoon gebruiken als die veilig bereikbaar is"
+    ],
+    "major": false,
+    "image": "internet-emergency-phone.png",
+    "kind": "scenario",
+    "ruleReference": "Agentschap Wegen en Verkeer: Tunnelveiligheid, breakdowns and help posts",
+    "sourceUrl": "https://wegenenverkeer.be/veilig-op-weg/tunnelveiligheid",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Emergency-telephone safety knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q205",
+    "lesson": 29,
+    "text": "You and your passengers have left a tunnel through an emergency exit after a fire alarm. Outside, the evacuation route leads to an area with this symbol. What is this area for?",
+    "options": [
+      "A place for evacuated people to assemble safely",
+      "A waiting area reserved exclusively for emergency vehicles",
+      "A crossing where pedestrians automatically have priority over vehicles"
+    ],
+    "answer": 0,
+    "explanation": "The people with inward-pointing arrows mark an assembly point. Follow the evacuation route to it, stay clear of emergency access and follow staff or emergency-service instructions.",
+    "nl": "Na een brandalarm hebben jij en je passagiers de tunnel via een nooduitgang verlaten. Buiten leidt de vluchtroute naar een terrein met dit symbool. Waarvoor dient die plaats?",
+    "nlOptions": [
+      "Een plaats waar geëvacueerde personen veilig verzamelen",
+      "Een wachtplaats die uitsluitend voor hulpverleningsvoertuigen is bestemd",
+      "Een oversteekplaats waar voetgangers automatisch voorrang hebben op voertuigen"
+    ],
+    "major": false,
+    "image": "internet-assembly-point.png",
+    "kind": "scenario",
+    "ruleReference": "Agentschap Wegen en Verkeer: Tunnelveiligheid, evacuation to outdoor assembly point; ISO 7010 E007",
+    "sourceUrl": "https://wegenenverkeer.be/veilig-op-weg/tunnelveiligheid",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Evacuation-sign knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q206",
+    "lesson": 10,
+    "text": "A passenger wants to remove the separate padded part shown at the top of their seat to improve the view behind. What is its main safety purpose when correctly adjusted?",
+    "options": [
+      "To keep the shoulder belt at the correct height",
+      "To limit backward head movement and reduce neck injury in a collision",
+      "To keep the torso from moving forward during hard braking"
+    ],
+    "answer": 1,
+    "explanation": "The head restraint supports the head during a collision and reduces the risk of neck injury, including whiplash. Keep it fitted and adjust it correctly for the occupant; it complements the safety belt.",
+    "nl": "Een passagier wil het aparte gevoerde deel bovenaan de afgebeelde stoel verwijderen om beter naar achteren te kunnen kijken. Wat is de belangrijkste veiligheidsfunctie als het correct is afgesteld?",
+    "nlOptions": [
+      "De schoudergordel op de juiste hoogte houden",
+      "De achterwaartse hoofdbeweging beperken en de kans op nekletsel bij een botsing verkleinen",
+      "Voorkomen dat de romp bij hard remmen naar voren beweegt"
+    ],
+    "major": false,
+    "image": "internet-car-headrest.webp",
+    "kind": "scenario",
+    "ruleReference": "Lokale Politie Gent: Doe de klik, head restraints and whiplash",
+    "sourceUrl": "https://www.politie.be/5415/vragen/verkeer/doe-de-klik",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Head-restraint function knowledge: ordinary one-point practice question"
+  },
+  {
+    "id": "q207",
+    "lesson": 6,
+    "text": "On an ordinary road you pass this sign, with no motorway or expressway sign present. Does this sign by itself turn the road into an expressway?",
+    "options": [
+      "Yes, expressway rules begin here even without an F9 sign",
+      "No, motorway rules begin here even without an F5 sign",
+      "No, it announces a tunnel longer than 500 metres"
+    ],
+    "answer": 2,
+    "explanation": "F8 announces a tunnel longer than 500 metres. It does not itself designate a motorway or expressway: those road types are announced by F5 and F9 respectively.",
+    "nl": "Op een gewone weg passeer je dit bord. Er staat geen bord voor een autosnelweg of autoweg. Maakt dit bord op zichzelf van de weg een autoweg?",
+    "nlOptions": [
+      "Ja, de regels voor een autoweg beginnen hier ook zonder bord F9",
+      "Nee, de regels voor een autosnelweg beginnen hier ook zonder bord F5",
+      "Nee, het kondigt een tunnel van meer dan 500 meter aan"
+    ],
+    "major": false,
+    "image": "internet-sign-f8.png",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 71.2 (F8), 2.3 (F5) and 2.4 (F9)",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Road-type sign interpretation: ordinary one-point practice question"
+  }
+]

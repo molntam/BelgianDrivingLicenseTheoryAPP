@@ -1,0 +1,314 @@
+[
+  {
+    "id": "q228",
+    "lesson": 26,
+    "text": "You want to let a passenger out on the right-hand side, just beyond the red-and-blue circular sign above the triangle and before the next junction. May you stop there voluntarily?",
+    "options": [
+      "No, even briefly letting a passenger out is prohibited there",
+      "Yes, provided you stay behind the steering wheel",
+      "Yes, because only leaving the vehicle counts as parking"
+    ],
+    "answer": 0,
+    "explanation": "The circular E3 sign has a red cross: both stopping and parking are prohibited. Letting a passenger out is stopping, even if it lasts only a few seconds. The sign applies on its side of the road from the sign to the next junction.",
+    "nl": "Je wilt rechts een passagier laten uitstappen, net voorbij het ronde rood-blauwe bord boven de driehoek en vóór het volgende kruispunt. Mag je daar vrijwillig stilstaan?",
+    "nlOptions": [
+      "Nee, ook kort een passagier laten uitstappen is daar verboden",
+      "Ja, als je achter het stuur blijft zitten",
+      "Ja, want alleen het voertuig verlaten telt als parkeren"
+    ],
+    "major": false,
+    "image": "internet-photo-antwerp-pelikaanstraat.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.22, 70.2.1.1° (E3) and 70.2.2.1°: stopping prohibition and its extent",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question",
+    "imageEvidence": "Fixed E3 red-cross sign at right edge. The stem identifies its position without naming its legal meaning; the passenger stop is beyond it and before the next junction."
+  },
+  {
+    "id": "q229",
+    "lesson": 3,
+    "text": "Traffic on the carriageway is queued. You drive an ordinary passenger car and want to follow the red surfaced route beside it to get around the queue. Is that allowed?",
+    "options": [
+      "Yes, if you give every cyclist priority",
+      "No, this route is not available as a car lane",
+      "Yes, whenever the route is wide enough for the car"
+    ],
+    "answer": 1,
+    "explanation": "The blue D7 sign identifies a cycle path. It is separate from the carriageway and is not a lane for ordinary cars. Congestion does not permit you to drive along it.",
+    "nl": "Op de rijbaan staat een file. Je rijdt met een gewone personenauto en wilt de rood aangelegde route ernaast volgen om de file voorbij te rijden. Mag dat?",
+    "nlOptions": [
+      "Ja, als je elke fietser voorrang geeft",
+      "Nee, deze route mag je niet als autorijstrook gebruiken",
+      "Ja, zodra de route breed genoeg is voor de auto"
+    ],
+    "major": false,
+    "image": "internet-photo-maaseik-route.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.7, 9.1.1 and 69.1 (D7): cycle path and car position",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question",
+    "imageEvidence": "Prominent D7 blue circular bicycle sign and separated red route. The image establishes that the tempting route is a cycle path; no claim is made that no moped may use it."
+  },
+  {
+    "id": "q230",
+    "lesson": 6,
+    "text": "You drive a passenger car into this street. There is no additional lower speed restriction. What is the legal maximum speed after the signs on the right?",
+    "options": [
+      "30 km/h",
+      "50 km/h",
+      "20 km/h"
+    ],
+    "answer": 2,
+    "explanation": "The blue F12a sign with the walking adult, playing child, car and house marks the start of a residential area or erf. The maximum is 20 km/h. The one-way sign above it does not change that limit.",
+    "nl": "Je rijdt met een personenauto deze straat in. Er geldt geen bijkomende lagere snelheidsbeperking. Wat is de wettelijke maximumsnelheid voorbij de borden rechts?",
+    "nlOptions": [
+      "30 km/u",
+      "50 km/u",
+      "20 km/u"
+    ],
+    "major": true,
+    "image": "internet-photo-antwerp-street.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 22bis.3° and 71.2 (F12a): maximum speed in a woonerf or erf",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum-speed question: five-point practice penalty",
+    "imageEvidence": "F12a below F19 and its bicycle/moped exception. Recognition of F12a supplies the speed rule."
+  },
+  {
+    "id": "q231",
+    "lesson": 18,
+    "text": "You are driving the car at the head of this queue, still before the stop line. No officer is directing traffic and no extra green arrow is lit for your movement. What must you do while the light shown applies to you?",
+    "options": [
+      "Wait behind the stop line",
+      "Enter the junction if cross traffic has already stopped",
+      "Pass the stop line and wait inside the junction"
+    ],
+    "answer": 0,
+    "explanation": "The circular vehicle traffic light is red. You must not pass the stop line, or the light itself if there is no stop line. A gap in cross traffic does not give a car permission to pass a red light.",
+    "nl": "Je bestuurt de auto vooraan in deze file en staat nog vóór de stopstreep. Geen agent regelt het verkeer en er brandt geen extra groene pijl voor jouw beweging. Wat moet je doen zolang het getoonde licht voor jou geldt?",
+    "nlOptions": [
+      "Achter de stopstreep wachten",
+      "Het kruispunt oprijden als het dwarsverkeer al gestopt is",
+      "De stopstreep voorbijrijden en op het kruispunt wachten"
+    ],
+    "major": true,
+    "image": "internet-photo-antwerp-junction.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Article 61.1.1°: red vehicle light; third degree under the 30 September 2005 decree Article 3, 36°",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Third-degree offence: five-point practice penalty",
+    "imageEvidence": "Red circular vehicle signal ahead of car queue. B17 is also present, but the operating light controls the car movement."
+  },
+  {
+    "id": "q232",
+    "lesson": 23,
+    "text": "A navigation app proposes this street as a through route for your car. According to the lower blue sign on the right, which road users have a through connection at the far end?",
+    "options": [
+      "All vehicles, provided they travel at walking pace",
+      "Pedestrians and cyclists, but not your car",
+      "Only local residents driving a car"
+    ],
+    "answer": 1,
+    "explanation": "F45b indicates a dead end except for pedestrians and cyclists. A walking or cycling connection does not make the street a through route for a car. This sign indicates the road layout; it is not a general ban on cars entering the street.",
+    "nl": "Een navigatieapp stelt deze straat voor als doorgaande route voor je auto. Welke weggebruikers hebben volgens het onderste blauwe bord rechts aan het einde een doorgaande verbinding?",
+    "nlOptions": [
+      "Alle voertuigen, als ze stapvoets rijden",
+      "Voetgangers en fietsers, maar niet jouw auto",
+      "Alleen plaatselijke bewoners met een auto"
+    ],
+    "major": false,
+    "image": "internet-photo-antwerp-vleeshuisstraat.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Article 71.2 (F45b): dead end except for pedestrians and cyclists",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question",
+    "imageEvidence": "F45b below F12a on right, showing pedestrians and bicycles beyond dead-end bar. The stem does not name the depicted users."
+  },
+  {
+    "id": "q233",
+    "lesson": 5,
+    "text": "After passing the large sign, you continue in Flanders on an ordinary road with one lane in each direction. You drive a passenger car, and no other speed sign or speed zone applies. What is the default maximum speed?",
+    "options": [
+      "50 km/h",
+      "90 km/h",
+      "70 km/h"
+    ],
+    "answer": 2,
+    "explanation": "The large F3a sign marks the end of the built-up area. On an ordinary Flemish road outside the built-up area, the default maximum for a passenger car is 70 km/h. The 90 km/h general default applies in Wallonia, not here.",
+    "nl": "Voorbij het grote bord rijd je verder in Vlaanderen op een gewone weg met één rijstrook per richting. Je rijdt met een personenauto en er geldt geen ander snelheidsbord of snelheidszone. Wat is de algemene maximumsnelheid?",
+    "nlOptions": [
+      "50 km/u",
+      "90 km/u",
+      "70 km/u"
+    ],
+    "major": true,
+    "image": "internet-photo-erpe-route.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.12, 11.2 (Flemish Region), 3°b and 71.2 (F3a): ordinary-road maximum outside a built-up area",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum-speed question: five-point practice penalty",
+    "imageEvidence": "F3a with built-up-area silhouette crossed by red diagonal. Region and road type are supplied in the stem; the sign's meaning is not."
+  },
+  {
+    "id": "q234",
+    "lesson": 19,
+    "text": "You drive forward towards the triangular road marking. A car is approaching from the left on the road you are about to join. There is no officer or traffic light. May you go first because you arrive from the other driver's right?",
+    "options": [
+      "No, you must give way to traffic on the road you are joining",
+      "Yes, priority from the right always applies here",
+      "Yes, provided you first come to a complete stop"
+    ],
+    "answer": 0,
+    "explanation": "The inverted triangular B1 sign and give-way markings require you to yield. Drivers joining from a road with B1 must give way to drivers on the road they are entering, from either direction. Stopping first does not reverse that priority.",
+    "nl": "Je rijdt naar voren richting de driehoekige wegmarkering. Op de weg die je gaat oprijden, nadert een auto van links. Er is geen agent of verkeerslicht. Mag je eerst rijden omdat je voor die bestuurder van rechts komt?",
+    "nlOptions": [
+      "Nee, je moet voorrang verlenen aan het verkeer op de weg die je oprijdt",
+      "Ja, hier geldt altijd voorrang van rechts",
+      "Ja, als je eerst volledig stilstaat"
+    ],
+    "major": false,
+    "image": "internet-photo-antwerp-pelikaanstraat.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 12.3.1(a), 67.3 (B1) and 76.2: give way when entering from B1; second degree",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Second-degree priority offence: one-point practice penalty",
+    "imageEvidence": "Clear B1 sign under fixed E3, and shark-tooth markings. Question addresses yielding rather than stopping prohibition."
+  },
+  {
+    "id": "q235",
+    "lesson": 19,
+    "text": "You approach from the road beside the signs in the foreground. The traffic lights are out of service. You have a clear view, the junction and crossings are empty, and no other road user requires you to stop. Do these foreground signs require a complete stop before continuing?",
+    "options": [
+      "Yes, the triangular sign always requires a complete stop",
+      "No, you may proceed cautiously after checking that you can safely give way",
+      "Yes, the lower sign makes every approach a compulsory stop"
+    ],
+    "answer": 1,
+    "explanation": "The B1 sign requires yielding, rather than a compulsory complete stop. If the junction is clear and you can give way safely, you may proceed cautiously. B11 below it indicates the end of a priority road; it does not turn B1 into a STOP sign.",
+    "nl": "Je nadert vanaf de weg naast de borden op de voorgrond. De verkeerslichten zijn buiten werking. Je hebt vrij zicht, het kruispunt en de oversteekplaatsen zijn leeg en geen andere weggebruiker verplicht je te stoppen. Verplichten deze borden je volledig stil te staan voordat je verder rijdt?",
+    "nlOptions": [
+      "Ja, het driehoekige bord vereist altijd een volledige stop",
+      "Nee, je mag voorzichtig verder nadat je hebt gecontroleerd dat je veilig voorrang kunt verlenen",
+      "Ja, het onderste bord maakt elke nadering tot een verplichte stop"
+    ],
+    "major": false,
+    "image": "internet-photo-ghent-junction.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 6.3, 12.5 and 67.3 (B1 and B11): yielding versus compulsory stop with lights out of service",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Second-degree priority offence: one-point practice penalty",
+    "imageEvidence": "B1 and B11 foreground right. Image supplies distinction from B5 compulsory STOP, while outage and clear-junction conditions are explicit."
+  },
+  {
+    "id": "q236",
+    "lesson": 3,
+    "text": "You drive a car past the sign on the right and catch up with a cyclist travelling at 15 km/h. The opposite side is clear and you could pass with plenty of lateral space. May you overtake?",
+    "options": [
+      "Yes, if your speed stays below 30 km/h",
+      "Yes, if you leave at least 1.5 metres of space",
+      "No, you must stay behind the cyclist"
+    ],
+    "answer": 2,
+    "explanation": "The F111 sign marks a cycle zone. Motor vehicles may enter but may not overtake cyclists there. An empty opposing side and generous clearance do not remove that prohibition. Signs with the older Fietsstraat wording remain valid under Article 85.32.",
+    "nl": "Je rijdt met een auto voorbij het bord rechts en komt achter een fietser te rijden die 15 km/u rijdt. De tegenoverliggende helft is vrij en je zou met ruim voldoende zijdelingse afstand kunnen passeren. Mag je inhalen?",
+    "nlOptions": [
+      "Ja, als je snelheid onder 30 km/u blijft",
+      "Ja, als je minstens 1,5 meter afstand houdt",
+      "Nee, je moet achter de fietser blijven"
+    ],
+    "major": false,
+    "image": "internet-photo-genk-street.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 22novies and 85.32: no motor-vehicle overtaking of cyclists in a cycle zone; older Fietsstraat signs remain valid",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question",
+    "imageEvidence": "F111 Fietsstraat sign on right and matching carriageway symbol. Recognition supplies the prohibition."
+  },
+  {
+    "id": "q237",
+    "lesson": 26,
+    "text": "Farther along this street, you find a free space beside a building. It is not marked as a parking place and there is no sign allowing parking there. May you park simply because the car would leave enough room for others?",
+    "options": [
+      "No, parking needs a specifically marked or authorised place here",
+      "Yes, if at least three metres remain for other vehicles",
+      "Yes, if the car stays entirely on the cobbled surface"
+    ],
+    "answer": 0,
+    "explanation": "The F12a sign marks a residential area or erf. Parking is only permitted in designated places marked by road markings or a differently coloured surface with a P, or where a sign allows it. Leaving sufficient space alone does not create a permitted parking place.",
+    "nl": "Verder in deze straat vind je een vrije plek naast een gebouw. Die is niet als parkeerplaats aangeduid en er staat geen bord dat parkeren daar toestaat. Mag je parkeren enkel omdat je auto genoeg ruimte voor anderen zou overlaten?",
+    "nlOptions": [
+      "Nee, parkeren vereist hier een specifiek aangeduide of toegestane plaats",
+      "Ja, als minstens drie meter voor andere voertuigen vrij blijft",
+      "Ja, als de auto volledig op het kasseienoppervlak blijft"
+    ],
+    "major": false,
+    "image": "internet-photo-antwerp-vleeshuisstraat.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Article 22bis.4°a: designated parking places in a woonerf or erf",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question",
+    "imageEvidence": "Prominent F12a on upper right supplies area-specific parking rule; the proposed parking space is explicitly hypothetical farther along, not the construction area."
+  },
+  {
+    "id": "q238",
+    "lesson": 22,
+    "text": "At a junction without an officer, traffic lights or priority signs, a vehicle of the type shown on the left of this photo approaches from your left. It would have to brake if you went first. Who must give way?",
+    "options": [
+      "The other driver, because you come from their right",
+      "You must give way to the approaching vehicle",
+      "The other driver, provided you signal before entering"
+    ],
+    "answer": 1,
+    "explanation": "The pictured vehicle is a tram running on rails. Every road user must give way to rail vehicles unless controlling signals or an officer provide otherwise. At the stipulated junction this rule takes precedence over ordinary priority from the right.",
+    "nl": "Op een kruispunt zonder agent, verkeerslichten of voorrangsborden nadert van links een voertuig van het type links op deze foto. Het zou moeten remmen als jij eerst rijdt. Wie moet voorrang verlenen?",
+    "nlOptions": [
+      "De andere bestuurder, want jij komt voor die bestuurder van rechts",
+      "Jij moet voorrang verlenen aan het naderende voertuig",
+      "De andere bestuurder, als je een teken geeft voordat je oprijdt"
+    ],
+    "major": false,
+    "image": "internet-photo-mortsel-street.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 6.1 and 12.1: priority of rail vehicles; Article 12.1 is second degree",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Second-degree rail-vehicle priority offence: one-point practice penalty",
+    "imageEvidence": "Prominent De Lijn tram on rails; the question stipulates a separate uncontrolled junction involving the same vehicle type, and vehicle identity determines priority."
+  },
+  {
+    "id": "q239",
+    "lesson": 7,
+    "text": "You turn into the pictured side street. A pedestrian is about to step onto the white road markings in the foreground. No officer or traffic light regulates this location. What must you do?",
+    "options": [
+      "Continue if the pedestrian has not yet set foot on the road",
+      "Sound the horn and continue because you are turning",
+      "Approach at moderate speed and give the pedestrian priority"
+    ],
+    "answer": 2,
+    "explanation": "The broad white stripes mark a pedestrian crossing. Where traffic is not controlled by an officer or signals, you must approach at moderate speed and give priority to pedestrians on the crossing or about to step onto it. You must not wait for the person to enter your path before yielding.",
+    "nl": "Je slaat de afgebeelde zijstraat in. Een voetganger staat op het punt de witte wegmarkering op de voorgrond te betreden. Geen agent of verkeerslicht regelt het verkeer op die plek. Wat moet je doen?",
+    "nlOptions": [
+      "Doorrijden zolang de voetganger nog geen voet op de rijbaan heeft gezet",
+      "Claxonneren en doorrijden omdat je afslaat",
+      "Met matige snelheid naderen en de voetganger voorrang geven"
+    ],
+    "major": true,
+    "image": "internet-photo-wezembeek-junction.jpg",
+    "kind": "scenario",
+    "ruleReference": "Road code Article 40.4.2: pedestrian crossing priority; third degree under the 30 September 2005 decree Article 3, 27°",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Third-degree offence: five-point practice penalty",
+    "imageEvidence": "Wide pedestrian zebra crossing in foreground. Image distinguishes it from a cyclist crossing or unmarked crossing; pedestrian is an explicit hypothetical addition."
+  }
+]

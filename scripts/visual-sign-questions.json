@@ -1,0 +1,418 @@
+[
+  {
+    "id": "q212",
+    "lesson": 19,
+    "text": "This sign faces you at a junction. A car approaches on the crossing road from your left. There are no traffic lights or police. What must you do?",
+    "options": [
+      "Give way to the car from your left",
+      "Proceed first because the car is not coming from your right",
+      "Always stop for three seconds, even if the crossing road becomes empty"
+    ],
+    "answer": 0,
+    "explanation": "B1 requires you to give way to traffic on the road you are entering, including traffic from the left. A full stop is necessary when needed to give way; unlike B5, B1 does not itself require a stop every time.",
+    "nl": "Dit bord staat voor jou aan een kruispunt. Op de dwarsweg nadert een auto van links. Er zijn geen verkeerslichten of politieagenten. Wat moet je doen?",
+    "nlOptions": [
+      "Voorrang verlenen aan de auto van links",
+      "Eerst doorrijden omdat de auto niet van rechts komt",
+      "Altijd drie seconden stoppen, ook als de dwarsweg leeg wordt"
+    ],
+    "major": false,
+    "image": "internet-sign-b1.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 12.3.1 and 67.3: B1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "Inverted red triangle must be identified to distinguish giving way from universal stopping or priority from the right."
+  },
+  {
+    "id": "q213",
+    "lesson": 19,
+    "text": "You approach this sign with a marked stop line. You can see that the crossing road is completely empty. What is required?",
+    "options": [
+      "Slow to walking speed and continue without stopping",
+      "Come to a complete stop before the stop line, then proceed if safe",
+      "Stop only if a vehicle is approaching from your right"
+    ],
+    "answer": 1,
+    "explanation": "B5 means stop and give way. The stop is compulsory even with no crossing traffic, and the stop line marks where you must stop. There is no prescribed three-second waiting period.",
+    "nl": "Je nadert dit bord met een stopstreep. Je ziet dat de dwarsweg helemaal leeg is. Wat is verplicht?",
+    "nlOptions": [
+      "Vertragen tot stapvoets en zonder te stoppen doorrijden",
+      "Volledig stoppen voor de stopstreep en daarna verder rijden als dat veilig kan",
+      "Alleen stoppen als er een voertuig van rechts nadert"
+    ],
+    "major": false,
+    "image": "internet-sign-b5.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 67.3 and 76.1: B5 and stop line",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "Red STOP octagon must be read to require a complete stop at the described line."
+  },
+  {
+    "id": "q214",
+    "lesson": 19,
+    "text": "You have passed this sign and continue straight at the next ordinary junction. A car comes from the road on your right. No later sign has cancelled this sign; there are no lights or police. Who has priority?",
+    "options": [
+      "The car from your right, because that rule overrides this sign",
+      "Whoever reaches the junction first",
+      "You, because you are travelling on the priority road"
+    ],
+    "answer": 2,
+    "explanation": "B9 identifies a priority road. At this junction, the driver on the side road must yield to you. Still approach cautiously and check that the other driver actually yields.",
+    "nl": "Je bent dit bord voorbijgereden en rijdt rechtdoor aan het volgende gewone kruispunt. Een auto komt uit de weg rechts. Geen later bord heeft dit bord opgeheven; er zijn geen verkeerslichten of politieagenten. Wie heeft voorrang?",
+    "nlOptions": [
+      "De auto van rechts, omdat die regel boven dit bord gaat",
+      "Wie als eerste het kruispunt bereikt",
+      "Jij, omdat je op de voorrangsweg rijdt"
+    ],
+    "major": false,
+    "image": "internet-sign-b9.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 6.2 and 67.3: B9 priority road",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "Yellow diamond identifies a priority road; the stem does not name its meaning."
+  },
+  {
+    "id": "q215",
+    "lesson": 20,
+    "text": "This sign warns you of the next junction. A car comes from the ordinary road on your right, pauses to look, and then intends to continue. There are no other priority signs. What should you do?",
+    "options": [
+      "Give way; briefly stopping does not remove its priority",
+      "Go first because it has paused",
+      "Go first because your road looks wider"
+    ],
+    "answer": 0,
+    "explanation": "B17 announces priority from the right. A driver does not lose that priority simply by stopping briefly. The apparent width of the roads does not change the rule.",
+    "nl": "Dit bord waarschuwt je voor het volgende kruispunt. Een auto komt uit de gewone weg rechts, stopt even om te kijken en wil daarna verder rijden. Er zijn geen andere voorrangsborden. Wat doe je?",
+    "nlOptions": [
+      "Voorrang verlenen; even stoppen neemt zijn voorrang niet weg",
+      "Eerst rijden omdat de auto even heeft gestopt",
+      "Eerst rijden omdat jouw weg breder lijkt"
+    ],
+    "major": false,
+    "image": "internet-sign-b17.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 12.3.1 and 67.3: B17",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "Black X in the triangular sign identifies a junction with priority from the right."
+  },
+  {
+    "id": "q216",
+    "lesson": 23,
+    "text": "Your destination is just inside the street with this sign. You drive an ordinary car and there is no supplementary plate or exemption. May you enter from this end?",
+    "options": [
+      "Yes, if you live in or visit this street",
+      "No, this direction is closed to drivers",
+      "Yes, if you keep below 20 km/h"
+    ],
+    "answer": 1,
+    "explanation": "C1 prohibits entry from the direction facing the sign. A nearby destination or a low speed does not create an exemption. Ignoring C1 is a third-degree offence.",
+    "nl": "Je bestemming ligt net in de straat met dit bord. Je rijdt met een gewone personenauto en er is geen onderbord of uitzondering. Mag je vanaf deze kant inrijden?",
+    "nlOptions": [
+      "Ja, als je in deze straat woont of iemand bezoekt",
+      "Nee, deze richting is verboden voor bestuurders",
+      "Ja, als je minder dan 20 km/u rijdt"
+    ],
+    "major": true,
+    "image": "internet-sign-c1.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 5 and 68.3: C1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Five-point practice question: disregarding this sign prohibition is a third-degree offence.",
+    "imageEvidence": "Red circular sign with a white horizontal bar distinguishes no entry from local-traffic exemptions."
+  },
+  {
+    "id": "q217",
+    "lesson": 23,
+    "text": "This sign has no supplementary plate. You are on foot, pushing a normal bicycle beside you on a street that is open to pedestrians. Does this sign itself prevent you from entering?",
+    "options": [
+      "Yes, because nobody may pass it",
+      "Yes, because pushing a bicycle makes you a driver",
+      "No; while walking and pushing your bicycle, you are treated as a pedestrian"
+    ],
+    "answer": 2,
+    "explanation": "C3 prohibits drivers in both directions. A person walking and pushing a normal bicycle is treated as a pedestrian, so C3 itself does not forbid that person to enter. This does not permit riding the bicycle past the sign.",
+    "nl": "Dit bord heeft geen onderbord. Je gaat te voet en duwt een gewone fiets naast je op een straat die toegankelijk is voor voetgangers. Verbiedt dit bord op zich dat je binnengaat?",
+    "nlOptions": [
+      "Ja, want niemand mag het bord voorbijgaan",
+      "Ja, want wie een fiets duwt is een bestuurder",
+      "Nee; als je te voet je fiets duwt, word je als voetganger beschouwd"
+    ],
+    "major": false,
+    "image": "internet-sign-c3.png",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.46 and 68.3: pedestrian pushing a bicycle; C3",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "Empty red-bordered circle identifies the prohibition applying to drivers, not pedestrians."
+  },
+  {
+    "id": "q218",
+    "lesson": 9,
+    "text": "A goods vehicle has a maximum authorised mass of 7 tonnes but currently weighs 5.2 tonnes including its load. Looking only at this sign, is its entry prohibited?",
+    "options": [
+      "No; its current loaded mass is below the limit shown",
+      "Yes; its maximum authorised mass is above the limit shown",
+      "Yes; this sign excludes all goods vehicles"
+    ],
+    "answer": 0,
+    "explanation": "The pictured C21 shows 5.5 tonnes. It compares the vehicle's actual mass including its current load with that value, not its maximum authorised mass. A vehicle weighing 5.2 tonnes does not exceed this sign's threshold. Other vehicle, licence and route requirements still apply.",
+    "nl": "Een goederenvoertuig heeft een maximaal toegelaten massa van 7 ton maar weegt nu 5,2 ton met zijn lading. Als je alleen dit bord beoordeelt, is het inrijden verboden?",
+    "nlOptions": [
+      "Nee; de huidige massa met lading ligt onder de aangegeven grens",
+      "Ja; de maximaal toegelaten massa ligt boven de aangegeven grens",
+      "Ja; dit bord sluit alle goederenvoertuigen uit"
+    ],
+    "major": true,
+    "image": "internet-sign-c21.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 5 and 68.3: C21 actual loaded mass",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Five-point practice question: disregarding this sign prohibition is a third-degree offence.",
+    "imageEvidence": "The visible 5.5 t threshold and C21 sign shape distinguish actual loaded mass from MAM."
+  },
+  {
+    "id": "q219",
+    "lesson": 23,
+    "text": "You are driving an empty delivery van designed and built to carry goods. Its maximum authorised mass is 3,200 kg. This sign has no supplementary plate. May you enter?",
+    "options": [
+      "Yes, because the van is empty",
+      "No, because the sign applies to this goods vehicle without a mass exemption",
+      "Yes, because it applies only above 3,500 kg"
+    ],
+    "answer": 1,
+    "explanation": "C23 without a mass plate prohibits motor vehicles and combinations designed and built for goods transport. That includes the empty delivery van here. The 3.5-tonne threshold belongs to other rules and is not an automatic exemption from C23.",
+    "nl": "Je rijdt met een lege bestelwagen die ontworpen en gebouwd is voor goederenvervoer. De maximaal toegelaten massa is 3.200 kg. Dit bord heeft geen onderbord. Mag je inrijden?",
+    "nlOptions": [
+      "Ja, omdat de bestelwagen leeg is",
+      "Nee, omdat het bord zonder massa-uitzondering op dit goederenvoertuig van toepassing is",
+      "Ja, omdat het alleen boven 3.500 kg geldt"
+    ],
+    "major": true,
+    "image": "internet-sign-c23.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 5 and 68.3: C23 goods vehicles",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Five-point practice question: disregarding this sign prohibition is a third-degree offence.",
+    "imageEvidence": "Goods-vehicle pictogram without a supplementary mass plate identifies C23."
+  },
+  {
+    "id": "q220",
+    "lesson": 16,
+    "text": "You pass this sign and catch a slow-moving car before the next junction. Visibility is clear and the centre line is broken. May you overtake that car on the left here?",
+    "options": [
+      "Yes, because the centre line is broken",
+      "Yes, if the car ahead is travelling below 30 km/h",
+      "No, the sign prohibits overtaking this car on the left"
+    ],
+    "answer": 2,
+    "explanation": "C35 prohibits left overtaking of a carriage or a vehicle with more than two wheels, from the sign through the next junction. A broken line and clear visibility do not cancel that sign.",
+    "nl": "Je rijdt dit bord voorbij en haalt vóór het volgende kruispunt een langzaam rijdende personenauto in. Het zicht is vrij en de middenstreep is onderbroken. Mag je deze auto hier links inhalen?",
+    "nlOptions": [
+      "Ja, omdat de middenstreep onderbroken is",
+      "Ja, als de auto voor je minder dan 30 km/u rijdt",
+      "Nee, het bord verbiedt deze auto links in te halen"
+    ],
+    "major": true,
+    "image": "internet-sign-c35.png",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 5 and 68.3: C35",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Five-point practice question: disregarding this sign prohibition is a third-degree offence.",
+    "imageEvidence": "The two car pictograms identify C35 despite a permissive broken centre line."
+  },
+  {
+    "id": "q221",
+    "lesson": 16,
+    "text": "You are carrying goods in a van with a trailer. The combination has a maximum authorised mass of 4,000 kg, but its actual loaded mass is 3,000 kg. Before the next junction, does this sign allow you to overtake a car on the left?",
+    "options": [
+      "No; the goods combination’s maximum authorised mass exceeds 3,500 kg",
+      "Yes; only the actual loaded mass matters for this sign",
+      "Yes; only trucks without a trailer are affected"
+    ],
+    "answer": 0,
+    "explanation": "C39 prohibits the left overtaking of a carriage or a vehicle with more than two wheels by goods vehicles or combinations with a maximum authorised mass above 3,500 kg. Here the combination’s 4,000 kg MAM matters, even though its actual loaded mass is lower.",
+    "nl": "Je vervoert goederen met een bestelwagen en een aanhangwagen. De sleep heeft een maximaal toegelaten massa van 4.000 kg, maar de werkelijke massa met lading is 3.000 kg. Mag je vóór het volgende kruispunt volgens dit bord een auto links inhalen?",
+    "nlOptions": [
+      "Nee; de maximaal toegelaten massa van de goederensleep is hoger dan 3.500 kg",
+      "Ja; alleen de werkelijke massa met lading telt bij dit bord",
+      "Ja; alleen vrachtwagens zonder aanhangwagen vallen eronder"
+    ],
+    "major": true,
+    "image": "internet-sign-c39.png",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 5 and 68.3: C39 goods vehicles or combinations above 3,500 kg MAM",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Five-point practice question: disregarding this sign prohibition is a third-degree offence.",
+    "imageEvidence": "Red lorry and black car pictograms identify C39 and its goods-vehicle MAM rule."
+  },
+  {
+    "id": "q222",
+    "lesson": 24,
+    "text": "This sign is fixed to a traffic island in your path. There is enough space on either side. On which side must you pass the island?",
+    "options": [
+      "Either side, provided you signal",
+      "On the right of the island, as the arrow indicates",
+      "On the left of the island, to face possible oncoming traffic"
+    ],
+    "answer": 1,
+    "explanation": "A D1 sign with a straight arrow placed on an obstacle specifies the side on which you must pass it. This arrow points right, so pass to the right of the island.",
+    "nl": "Dit bord is bevestigd op een verkeerseiland op je route. Aan beide kanten is er voldoende ruimte. Langs welke kant moet je het eiland voorbijrijden?",
+    "nlOptions": [
+      "Langs om het even welke kant, als je je richtingaanwijzer gebruikt",
+      "Rechts van het eiland, zoals de pijl aangeeft",
+      "Links van het eiland, om eventueel tegemoetkomend verkeer te zien"
+    ],
+    "major": false,
+    "image": "internet-sign-d1b.png",
+    "kind": "scenario",
+    "ruleReference": "Road code Article 69.3: D1 on an obstacle",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "The white arrow points right and fixes the passing side of the described obstacle."
+  },
+  {
+    "id": "q223",
+    "lesson": 24,
+    "text": "You want to continue straight at a junction with this sign. A car approaches from your right. There are no priority signs, lights or police. What should you do?",
+    "options": [
+      "Go straight first because a mandatory arrow gives you priority",
+      "Turn right because the straight arrow is only a warning",
+      "Give way to the car, then continue straight when safe"
+    ],
+    "answer": 2,
+    "explanation": "D3 permits one of the pictured directions: straight ahead or right. It does not give priority. At this ordinary junction, you must first yield to the driver from your right, then you may continue straight safely.",
+    "nl": "Je wilt rechtdoor rijden aan een kruispunt met dit bord. Er nadert een auto van rechts. Er zijn geen voorrangsborden, verkeerslichten of politieagenten. Wat doe je?",
+    "nlOptions": [
+      "Eerst rechtdoor rijden omdat een verplichte pijl je voorrang geeft",
+      "Rechts afslaan omdat de rechte pijl slechts waarschuwt",
+      "Voorrang verlenen aan de auto en daarna rechtdoor rijden als dat veilig kan"
+    ],
+    "major": false,
+    "image": "internet-sign-d3b.png",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 12.3.1 and 69.3: D3 mandatory directions do not grant priority",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "Straight and right arrows permit straight ahead but do not grant priority."
+  },
+  {
+    "id": "q224",
+    "lesson": 26,
+    "text": "This sign applies where you want to pull over. No other restriction or hazard applies. A passenger is ready to get out immediately. May you stop only for that passenger to alight?",
+    "options": [
+      "Yes; the necessary time for immediate alighting is stopping, which this sign permits",
+      "No; this sign prohibits both stopping and parking",
+      "Yes, but only if the engine keeps running"
+    ],
+    "answer": 0,
+    "explanation": "E1 prohibits parking, not stopping for the time necessary for a person to get out immediately. Waiting for a passenger to arrive is different. Leaving the engine running does not determine whether the vehicle is stopped or parked.",
+    "nl": "Dit bord geldt op de plaats waar je wilt stoppen. Er is geen ander verbod of gevaar. Een passagier staat klaar om onmiddellijk uit te stappen. Mag je alleen daarvoor stilstaan?",
+    "nlOptions": [
+      "Ja; de noodzakelijke tijd voor onmiddellijk uitstappen is stilstaan en dat verbiedt dit bord niet",
+      "Nee; dit bord verbiedt zowel stilstaan als parkeren",
+      "Ja, maar alleen als de motor blijft draaien"
+    ],
+    "major": false,
+    "image": "internet-sign-e1.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.22, 2.23 and 70.2.1(1): E1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "Single diagonal slash identifies E1, which does not itself prohibit immediate alighting."
+  },
+  {
+    "id": "q225",
+    "lesson": 26,
+    "text": "You pass this sign on your side of the road, then cross an ordinary junction. It is not repeated afterwards. No other restriction or hazard applies. Does this sign itself still prohibit parking beyond that junction?",
+    "options": [
+      "Yes, until a specific end-of-prohibition sign appears",
+      "No; its normal validity ends at the next junction",
+      "Yes, because it creates a parking prohibition throughout the neighbourhood"
+    ],
+    "answer": 1,
+    "explanation": "The ordinary E3 sign applies on the side where it is placed, from the sign to the next junction. It is not a zone sign. Beyond that junction its effect ends unless it is repeated; other parking restrictions may still apply.",
+    "nl": "Je rijdt dit bord aan jouw kant van de weg voorbij en steekt daarna een gewoon kruispunt over. Het bord wordt nadien niet herhaald. Er is geen ander verbod of gevaar. Verbiedt dit bord op zich nog het parkeren voorbij dat kruispunt?",
+    "nlOptions": [
+      "Ja, totdat een specifiek bord het verbod beëindigt",
+      "Nee; de gewone geldigheid eindigt aan het volgende kruispunt",
+      "Ja, omdat het een parkeerverbod in de hele buurt invoert"
+    ],
+    "major": false,
+    "image": "internet-sign-e3.svg",
+    "kind": "scenario",
+    "ruleReference": "Road code Article 70.2.2(1): ordinary E3 validity until the next junction",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question: the tested rule is not a third- or fourth-degree offence.",
+    "imageEvidence": "Red cross and non-zonal sign shape identify ordinary E3 validity through the next junction."
+  },
+  {
+    "id": "q226",
+    "lesson": 3,
+    "text": "In a built-up area, you pass this sign and then cross an ordinary junction. No sign ending this area has appeared and there is no lower speed limit. What maximum speed still applies?",
+    "options": [
+      "50 km/h, because the junction ends the restriction",
+      "20 km/h, because all blue area signs impose this limit",
+      "30 km/h; the junction does not end this area"
+    ],
+    "answer": 2,
+    "explanation": "F111 marks the start of a cycle zone, which ends at F113. A junction does not itself end the zone. The maximum remains 30 km/h throughout it, even where no cyclist is currently visible.",
+    "nl": "In de bebouwde kom rijd je dit bord voorbij en steek je daarna een gewoon kruispunt over. Er is geen bord verschenen dat deze zone beëindigt en er geldt geen lagere snelheidsbeperking. Welke maximumsnelheid geldt nog?",
+    "nlOptions": [
+      "50 km/u, omdat het kruispunt de beperking beëindigt",
+      "20 km/u, omdat alle blauwe zoneborden deze limiet opleggen",
+      "30 km/u; het kruispunt beëindigt deze zone niet"
+    ],
+    "major": true,
+    "image": "internet-sign-f111.png",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 2.61 and 22novies: F111 cycle zone ends at F113; maximum 30 km/h",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Five-point practice question: exceeding a maximum authorised speed is weighted at five points in the Flemish theory exam.",
+    "imageEvidence": "Fietszone panel identifies the specific area whose 30 km/h limit continues past a junction."
+  },
+  {
+    "id": "q227",
+    "lesson": 12,
+    "text": "You approach the place indicated by this sign; it also has the prescribed triangular advance warning. The surrounding road normally allows 50 km/h and no lower limit applies. What is the maximum permitted speed at this place?",
+    "options": [
+      "30 km/h, and slower if safety requires it",
+      "50 km/h if the vehicle suspension can cope",
+      "40 km/h, because the sign is only a warning"
+    ],
+    "answer": 0,
+    "explanation": "F87 indicates a raised road feature. The maximum there is 30 km/h under Article 22ter, and you must slow further when necessary. The surrounding 50 km/h limit does not allow you to cross the feature at 50.",
+    "nl": "Je nadert de plaats die dit bord aanduidt; er staat ook het voorgeschreven driehoekige waarschuwingsbord vooraf. Op de omliggende weg mag je normaal 50 km/u rijden en er geldt geen lagere beperking. Wat is de maximaal toegelaten snelheid op deze plaats?",
+    "nlOptions": [
+      "30 km/u, en trager als de veiligheid dat vereist",
+      "50 km/u als de vering van het voertuig het aankan",
+      "40 km/u, omdat het bord alleen waarschuwt"
+    ],
+    "major": true,
+    "image": "internet-sign-f87.png",
+    "kind": "scenario",
+    "ruleReference": "Road code Articles 22ter.1(1) and 71.2: F87 raised feature",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Five-point practice question: exceeding a maximum authorised speed is weighted at five points in the Flemish theory exam.",
+    "imageEvidence": "The black hump in the F87 panel identifies the place with a specific 30 km/h limit."
+  }
+]

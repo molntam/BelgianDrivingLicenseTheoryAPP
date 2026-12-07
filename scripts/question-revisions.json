@@ -1,0 +1,401 @@
+{
+  "q001": {
+    "text": "Which part of a public road is normally intended for motor-vehicle traffic?",
+    "nl": "Welk deel van de openbare weg is normaal bestemd voor het verkeer van motorvoertuigen?",
+    "options": ["The carriageway", "The hard shoulder", "The carriageway and cycle path equally"],
+    "nlOptions": ["De rijbaan", "De pechstrook", "De rijbaan en het fietspad in gelijke mate"]
+  },
+  "q002": {
+    "options": ["Yes, public access can make the traffic rules applicable", "No, private ownership excludes the traffic rules", "Only if the municipality owns the road surface"],
+    "nlOptions": ["Ja, door de openbare toegankelijkheid kunnen de verkeersregels gelden", "Nee, privé-eigendom sluit de verkeersregels uit", "Alleen als de gemeente eigenaar is van het wegdek"]
+  },
+  "q003": {
+    "options": ["Near the centre line to keep the right edge clear", "As close to the right edge as appropriate", "Anywhere in your lane, regardless of the right-edge rule"],
+    "nlOptions": ["Dicht bij de middenlijn om de rechterrand vrij te houden", "Zo dicht mogelijk bij de rechterrand als verantwoord is", "Om het even waar in je rijstrook, ongeacht de regel over de rechterrand"]
+  },
+  "q004": {
+    "options": ["No, the solid line applies to both directions", "Yes, obey the line nearest you", "Only if you are turning, never for overtaking"],
+    "nlOptions": ["Nee, de doorlopende lijn geldt voor beide richtingen", "Ja, de dichtstbijzijnde lijn geldt", "Alleen om af te slaan, nooit om in te halen"]
+  },
+  "q005": {
+    "options": ["As soon as the first lane-closure warning appears", "Immediately before the narrowing", "As soon as the first gap appears, regardless of distance to the narrowing"],
+    "nlOptions": ["Zodra de eerste waarschuwing voor de afgesloten rijstrook verschijnt", "Vlak vóór de versmalling", "Zodra de eerste opening verschijnt, ongeacht de afstand tot de versmalling"]
+  },
+  "q006": {
+    "options": ["The white markings, because they are permanent", "The orange markings", "The white markings until the roadworks machinery is visible"],
+    "nlOptions": ["De witte markeringen, omdat ze permanent zijn", "De oranje markeringen", "De witte markeringen totdat de machines van de wegwerkzaamheden zichtbaar zijn"]
+  },
+  "q008": {
+    "options": ["Yes, every red strip is legally reserved for cyclists", "No, check the signs and markings", "Yes, provided the red strip is wide enough for a bicycle"],
+    "nlOptions": ["Ja, elke rode strook is wettelijk voorbehouden voor fietsers", "Nee, kijk naar borden en markeringen", "Ja, als de rode strook breed genoeg is voor een fiets"]
+  },
+  "q009": {
+    "text": "You turn right across a cycle path. A cyclist alongside you is continuing straight on it. What must you do?",
+    "nl": "Je slaat rechts af over een fietspad. Een fietser naast je rijdt daarop rechtdoor. Wat moet je doen?",
+    "options": ["Turn first because your indicator is already on", "Give way to the cyclist", "Turn first because your car is on the carriageway"],
+    "nlOptions": ["Eerst afslaan omdat je richtingaanwijzer al aanstaat", "Voorrang verlenen aan de fietser", "Eerst afslaan omdat je auto op de rijbaan rijdt"]
+  },
+  "q010": {
+    "options": ["Reverse a short distance on the shoulder if it looks clear", "Use the shoulder to return to the missed exit", "Continue to the next exit"],
+    "nlOptions": ["Een korte afstand achteruitrijden op de pechstrook als die vrij lijkt", "De pechstrook gebruiken om naar de gemiste afrit terug te rijden", "Doorrijden tot de volgende afrit"]
+  },
+  "q011": {
+    "text": "In normally flowing traffic, you join a motorway from an acceleration lane. Who has priority?",
+    "nl": "Bij normaal doorstromend verkeer rijd je vanuit een invoegstrook een autosnelweg op. Wie heeft voorrang?",
+    "options": ["Traffic already on the motorway", "Joining traffic, because it comes from the right", "Joining traffic, once its speed matches the motorway traffic"],
+    "nlOptions": ["Het verkeer dat al op de autosnelweg rijdt", "Het invoegende verkeer, omdat het van rechts komt", "Het invoegende verkeer, zodra het even snel rijdt als het snelwegverkeer"]
+  },
+  "q012": {
+    "options": ["Between the middle and right lanes", "Between the leftmost lane and the lane beside it", "Entirely on the shoulder, leaving all traffic lanes in place"],
+    "nlOptions": ["Tussen de middelste en rechterrijstrook", "Tussen de meest linkse rijstrook en de rijstrook ernaast", "Volledig op de pechstrook, terwijl alle rijstroken hun positie behouden"]
+  },
+  "q014": {
+    "options": ["Yes, four marked lanes are sufficient for 120 km/h", "No, the default here is 70 km/h because there is no physical separation", "No, the default here is 90 km/h because there are four lanes"],
+    "nlOptions": ["Ja, vier gemarkeerde rijstroken volstaan voor honderdtwintig kilometer per uur", "Nee, hier geldt standaard zeventig kilometer per uur omdat er geen fysieke scheiding is", "Nee, hier geldt standaard negentig kilometer per uur omdat er vier rijstroken zijn"]
+  },
+  "q015": {
+    "options": ["Yes, as with an ordinary speed-limit sign", "No, it continues until the zone-end sign", "Yes, if no new zone sign appears after the junction"],
+    "nlOptions": ["Ja, zoals bij een gewoon snelheidsbeperkingsbord", "Nee, ze geldt tot het eindezonebord", "Ja, als er na het kruispunt geen nieuw zonebord staat"]
+  },
+  "q018": {
+    "options": ["Anywhere on the carriageway if 3 metres remain free", "Only where markings or signs permit parking", "Anywhere beside the kerb if you do not obstruct a driveway"],
+    "nlOptions": ["Overal op de rijbaan als er drie meter vrij blijft", "Alleen waar borden of markeringen parkeren toelaten", "Overal naast de boordsteen als je geen oprit blokkeert"]
+  },
+  "q019": {
+    "options": ["Give way and stop if needed", "Continue until the pedestrian has stepped onto the crossing", "Slow down but keep driving, because the pedestrian must wait for a gap"],
+    "nlOptions": ["Voorrang verlenen en zo nodig stoppen", "Doorrijden totdat de voetganger het zebrapad heeft betreden", "Vertragen maar doorrijden, omdat de voetganger op een opening moet wachten"]
+  },
+  "q021": {
+    "text": "You turn right into a road. A pedestrian is already crossing that road, without a zebra crossing or signals. Who must give way?",
+    "nl": "Je slaat rechts af naar een weg. Een voetganger steekt die weg al over, zonder zebrapad of verkeerslichten. Wie moet voorrang verlenen?",
+    "options": ["The pedestrian, because there is no zebra crossing", "You must give way", "The pedestrian, because you signalled your turn"],
+    "nlOptions": ["De voetganger, omdat er geen zebrapad is", "Jij moet voorrang verlenen", "De voetganger, omdat je je afslag hebt aangekondigd"]
+  },
+  "q022": {
+    "options": ["Yes, because waiting at red counts as parking", "No", "Yes, provided you put the phone down before moving off"],
+    "nlOptions": ["Ja, omdat wachten voor rood als parkeren telt", "Nee", "Ja, als je de telefoon neerlegt voordat je weer vertrekt"]
+  },
+  "q023": {
+    "options": ["Yes, cyclists are also drivers", "No, priority from the right applies only to motor vehicles", "Only if the cyclist is on a marked cycle path"],
+    "nlOptions": ["Ja, fietsers zijn ook bestuurders", "Nee, voorrang van rechts geldt alleen voor motorvoertuigen", "Alleen als de fietser op een gemarkeerd fietspad rijdt"]
+  },
+  "q024": {
+    "options": ["As a pedestrian", "As a cyclist because they still have a bicycle", "As a pedestrian only while they remain on a pavement"],
+    "nlOptions": ["Als voetganger", "Als fietser omdat ze nog steeds een fiets hebben", "Alleen als voetganger zolang ze op een trottoir blijven"]
+  },
+  "q025": {
+    "options": ["Its current empty mass", "Its maximum authorised mass", "Its actual mass with today's passengers and load"],
+    "nlOptions": ["De huidige lege massa", "De maximaal toegelaten massa", "De werkelijke massa met de passagiers en lading van vandaag"]
+  },
+  "q026": {
+    "options": ["Yes, total MAM is 3,300 kg", "No, every trailer above 750 kg needs BE", "No, a car-and-trailer combination may never exceed 3,000 kg on B"],
+    "nlOptions": ["Ja, de totale MTM is drieduizend driehonderd kilo", "Nee, elke aanhangwagen boven zevenhonderdvijftig kilo vereist BE", "Nee, een auto met aanhangwagen mag met B nooit meer dan drieduizend kilo MTM hebben"]
+  },
+  "q027": {
+    "options": ["A warning triangle", "A spare wheel, even if an approved repair kit is supplied", "A tow rope in every car"],
+    "nlOptions": ["Een gevarendriehoek", "Een reservewiel, ook als er een goedgekeurde herstelkit aanwezig is", "Een sleepkabel in elke auto"]
+  },
+  "q028": {
+    "text": "A parent regularly drives their 1.20-metre-tall child in an ordinary car with seat belts. No exemption applies. What is required?",
+    "nl": "Een ouder vervoert regelmatig zijn of haar kind van één meter twintig in een gewone auto met gordels. Er geldt geen uitzondering. Wat is verplicht?",
+    "options": ["Only an adult seat belt, because the child is in the rear", "A suitable child restraint", "An adult seat belt if its diagonal part is placed behind the child"],
+    "nlOptions": ["Alleen een volwassenengordel, omdat het kind achterin zit", "Een geschikt kinderbeveiligingssysteem", "Een volwassenengordel als het diagonale deel achter het kind wordt gelegd"]
+  },
+  "q029": {
+    "options": ["Yes, if the passenger seat is moved fully back", "No", "Yes, if the child seat has its own safety harness"],
+    "nlOptions": ["Ja, als de passagiersstoel helemaal naar achteren staat", "Nee", "Ja, als het kinderzitje een eigen veiligheidsharnas heeft"]
+  },
+  "q030": {
+    "options": ["Yes, up to 1 metre", "No", "Yes, if the projection has a warning marker"],
+    "nlOptions": ["Ja, tot één meter", "Nee", "Ja, als het uitstekende deel een waarschuwingsmarkering heeft"]
+  },
+  "q031": {
+    "options": ["Use it", "Keep it off because rear fog lights are only for night driving", "Use it only when visibility falls below 50 metres"],
+    "nlOptions": ["Gebruiken", "Uitlaten omdat mistachterlichten alleen voor rijden in het donker zijn", "Alleen gebruiken als het zicht minder dan vijftig meter is"]
+  },
+  "q032": {
+    "text": "You enter a dark tunnel during the day. What is the best lighting choice for seeing and being seen?",
+    "nl": "Je rijdt overdag een donkere tunnel in. Welke verlichting kies je het best om te zien en gezien te worden?",
+    "options": ["Rely on daytime running lights alone", "Switch on the dipped headlights", "Use only the parking lights because the tunnel has lamps"],
+    "nlOptions": ["Alleen op de dagrijlichten vertrouwen", "De dimlichten inschakelen", "Alleen de standlichten gebruiken omdat de tunnel lampen heeft"],
+    "explanation": "Use dipped headlights in a dark tunnel so you can see and your vehicle is visible. Daytime running lights may leave the rear lights off; they do not replace the required driving lights when visibility is insufficient."
+  },
+  "q033": {
+    "options": ["Yes, once the indicator has flashed several times", "No", "Yes, if the following driver has enough room to brake"],
+    "nlOptions": ["Ja, zodra de richtingaanwijzer enkele keren heeft geknipperd", "Nee", "Ja, als de achterliggende bestuurder genoeg ruimte heeft om te remmen"]
+  },
+  "q034": {
+    "options": ["120 km/h because the motorway default overrides the sign", "90 km/h", "100 km/h because a 10 km/h tolerance is part of the legal limit"],
+    "nlOptions": ["Honderdtwintig kilometer per uur omdat de standaardlimiet van de autosnelweg voorrang heeft op het bord", "Negentig kilometer per uur", "Honderd kilometer per uur omdat een tolerantie van tien kilometer per uur deel uitmaakt van de wettelijke limiet"]
+  },
+  "q035": {
+    "options": ["Yes, if you leave the normal following distance", "No, adapt speed to visibility", "Yes, until an obstacle becomes visible"],
+    "nlOptions": ["Ja, als je de gewone volgafstand houdt", "Nee, pas je snelheid aan het zicht aan", "Ja, totdat een hindernis zichtbaar wordt"]
+  },
+  "q037": {
+    "options": ["Only the distance after pressing the brake pedal", "Reaction distance plus braking distance", "Reaction distance plus the following gap"],
+    "nlOptions": ["Alleen de afstand na het indrukken van het rempedaal", "Reactieafstand plus remafstand", "Reactieafstand plus volgafstand"]
+  },
+  "q038": {
+    "options": ["It stays approximately the same", "It approximately doubles", "It approximately quadruples"],
+    "nlOptions": ["Ze blijft ongeveer gelijk", "Ze wordt ongeveer twee keer zo groot", "Ze wordt ongeveer vier keer zo groot"]
+  },
+  "q039": {
+    "options": ["Increase it", "Keep the dry-road gap if your car has ABS", "Reduce it to stay closer to the vehicle's tyre tracks"],
+    "nlOptions": ["Vergroten", "De volgafstand voor een droge weg behouden als je auto ABS heeft", "Verkleinen om dichter bij de bandensporen van het voertuig te blijven"]
+  },
+  "q040": {
+    "options": ["Pass first because you reached the van before the oncoming car", "Give way before passing the obstacle", "Pass first because the oncoming car has the unobstructed lane"],
+    "nlOptions": ["Eerst voorbijrijden omdat je de bestelwagen eerder bereikte dan de tegenligger", "Voorrang verlenen voordat je de hindernis voorbijrijdt", "Eerst voorbijrijden omdat de tegenligger de vrije rijstrook heeft"]
+  },
+  "q041": {
+    "options": ["Enter because the priority sign requires the other vehicle to reverse", "Wait and avoid a collision", "Keep moving toward it to make the other driver yield"],
+    "nlOptions": ["Inrijden omdat het voorrangsbord de tegenligger verplicht achteruit te rijden", "Wachten en een aanrijding vermijden", "Naar de tegenligger toe blijven rijden om die bestuurder te laten wijken"]
+  },
+  "q042": {
+    "options": ["Yes, if the verge is firm and wide enough", "No", "Yes, if the oncoming vehicle is larger than your car"],
+    "nlOptions": ["Ja, als de berm stevig en breed genoeg is", "Nee", "Ja, als de tegenligger groter is dan je auto"]
+  },
+  "q044": {
+    "options": ["Yes", "No, overtaking on the right is prohibited even in this situation", "Only after the vehicle has completed its left turn"],
+    "nlOptions": ["Ja", "Nee, rechts inhalen is ook in deze situatie verboden", "Pas nadat het voertuig volledig links is afgeslagen"]
+  },
+  "q045": {
+    "options": ["Start if you have already switched on your indicator", "Wait and let it complete its pass", "Start if you can accelerate faster than the overtaking vehicle"],
+    "nlOptions": ["Beginnen als je je richtingaanwijzer al hebt ingeschakeld", "Wachten en het voertuig laten inhalen", "Beginnen als je sneller kunt optrekken dan het inhalende voertuig"]
+  },
+  "q046": {
+    "options": ["Yes, if no oncoming traffic is visible", "No", "Yes, if you can complete the pass without exceeding the speed limit"],
+    "nlOptions": ["Ja, als er geen tegenliggers zichtbaar zijn", "Nee", "Ja, als je kunt inhalen zonder de maximumsnelheid te overschrijden"]
+  },
+  "q047": {
+    "options": ["Yes, provided you stay below the speed limit", "No", "Yes, if the overtaking vehicle is taking longer than expected"],
+    "nlOptions": ["Ja, zolang je onder de maximumsnelheid blijft", "Nee", "Ja, als het inhalende voertuig er langer over doet dan verwacht"]
+  },
+  "q048": {
+    "options": ["Yes, if no oncoming vehicle is currently visible", "No", "Yes, if the car ahead is travelling well below the speed limit"],
+    "nlOptions": ["Ja, als er op dat moment geen tegenligger zichtbaar is", "Nee", "Ja, als de auto voor je ver onder de maximumsnelheid rijdt"]
+  },
+  "q049": {
+    "options": ["The red traffic light", "The officer's instruction", "The officer's instruction only after the light turns green"],
+    "nlOptions": ["Het rode verkeerslicht", "Het bevel van de agent", "Het bevel van de agent pas nadat het licht groen wordt"]
+  },
+  "q050": {
+    "options": ["Immediately clear a safe passage and give way", "Continue normally until it is directly behind your car", "Give way only if you are on a road without priority signs"],
+    "nlOptions": ["Meteen een veilige doorgang vrijmaken en voorrang verlenen", "Normaal doorrijden totdat het voertuig vlak achter je auto rijdt", "Alleen voorrang verlenen op een weg zonder voorrangsborden"]
+  },
+  "q051": {
+    "options": ["Yes, if you maintain a safe following distance", "No", "Yes, if you use it only as far as the next exit"],
+    "nlOptions": ["Ja, als je een veilige volgafstand houdt", "Nee", "Ja, als je die alleen tot aan de volgende afrit gebruikt"]
+  },
+  "q052": {
+    "options": ["Stop", "Continue if you can cross before the light turns red", "Continue if no traffic is entering from the side"],
+    "nlOptions": ["Stoppen", "Doorrijden als je kunt oversteken voordat het licht rood wordt", "Doorrijden als er geen verkeer van opzij komt"]
+  },
+  "q053": {
+    "options": ["Yes, if you have a clear view of all approaching traffic", "No", "Yes, if you are turning right and give way"],
+    "nlOptions": ["Ja, als je al het naderende verkeer goed kunt zien", "Nee", "Ja, als je rechts afslaat en voorrang verleent"]
+  },
+  "q054": {
+    "options": ["The signs, with extra caution", "Priority from the right, ignoring the signs", "The direction that last had a green light keeps priority"],
+    "nlOptions": ["De borden, met extra voorzichtigheid", "Voorrang van rechts, zonder rekening te houden met de borden", "De richting die het laatst groen had behoudt voorrang"]
+  },
+  "q055": {
+    "options": ["Yes", "No, slowing to walking pace is enough if the junction is clear", "Only if a stop line is painted on the road"],
+    "nlOptions": ["Ja", "Nee, vertragen tot stapvoets volstaat als het kruispunt vrij is", "Alleen als er een stopstreep op de weg is geschilderd"]
+  },
+  "q056": {
+    "options": ["Priority only at the immediately following junction", "A priority road", "The end of a priority road"],
+    "nlOptions": ["Voorrang alleen op het onmiddellijk volgende kruispunt", "Een voorrangsweg", "Het einde van een voorrangsweg"]
+  },
+  "q057": {
+    "options": ["Right", "Left until you have completely left the roundabout", "None if you stay in the outer lane"],
+    "nlOptions": ["Rechts", "Links totdat je de rotonde volledig hebt verlaten", "Geen als je op de buitenste rijstrook blijft"]
+  },
+  "q058": {
+    "options": ["The purple car, because it appears to be going straight", "The red car coming from the right", "Whichever car reached the junction first"],
+    "nlOptions": ["De paarse auto, omdat die rechtdoor lijkt te rijden", "De rode auto die van rechts komt", "De auto die het kruispunt het eerst bereikte"]
+  },
+  "q059": {
+    "options": ["Yes, stopping transfers priority to you", "No", "Yes, if their pause was long enough for you to start moving"],
+    "nlOptions": ["Ja, door te stoppen draagt die de voorrang aan jou over", "Nee", "Ja, als de pauze lang genoeg was om zelf te vertrekken"]
+  },
+  "q060": {
+    "options": ["Only vehicles approaching from your right", "All other road users affected by your manoeuvre", "Only vehicles already on the carriageway, not pedestrians"],
+    "nlOptions": ["Alleen voertuigen die van rechts naderen", "Alle andere weggebruikers die door je manoeuvre worden beïnvloed", "Alleen voertuigen die al op de rijbaan rijden, geen voetgangers"]
+  },
+  "q061": {
+    "options": ["You, if you started signalling before the oncoming car arrived", "The oncoming car", "You, if you have already waited in the junction"],
+    "nlOptions": ["Jij, als je al richting aangaf voordat de tegenligger aankwam", "De tegenligger", "Jij, als je al op het kruispunt hebt gewacht"]
+  },
+  "q062": {
+    "options": ["The centre mirror alone, because cyclists must stay behind you", "Mirrors and the right blind spot for cyclists", "The right mirror alone, without checking the blind spot"],
+    "nlOptions": ["Alleen de binnenspiegel, omdat fietsers achter je moeten blijven", "De spiegels en de rechter dode hoek op fietsers controleren", "Alleen de rechterspiegel, zonder de dode hoek te controleren"]
+  },
+  "q063": {
+    "options": ["Move toward the centre without entering the oncoming side", "Stay at the far right edge until you start the turn", "Move into the oncoming lane before the junction to leave space behind"],
+    "nlOptions": ["Naar het midden bewegen zonder op de weghelft van de tegenliggers te komen", "Uiterst rechts blijven totdat je begint af te slaan", "Al vóór het kruispunt op de weghelft van de tegenliggers rijden om achter je ruimte te laten"]
+  },
+  "q064": {
+    "options": ["Yes, until the barrier starts moving", "No", "Yes, if you can completely cross before the barrier descends"],
+    "nlOptions": ["Ja, totdat de slagboom begint te bewegen", "Nee", "Ja, als je volledig kunt oversteken voordat de slagboom daalt"]
+  },
+  "q065": {
+    "options": ["You, because the tram is on your left", "The tram", "You, if the tram is turning while you continue straight"],
+    "nlOptions": ["Jij, omdat de tram van links komt", "De tram", "Jij, als de tram afslaat terwijl je rechtdoor rijdt"]
+  },
+  "q066": {
+    "options": ["Let it pull out, stopping if needed", "Continue because leaving a stop is always a manoeuvre without priority", "Let it out only if the bus has already entered your lane"],
+    "nlOptions": ["Laten vertrekken en zo nodig stoppen", "Doorrijden omdat een halte verlaten altijd een manoeuvre zonder voorrang is", "Alleen laten vertrekken als de bus al op je rijstrook rijdt"]
+  },
+  "q067": {
+    "options": ["Yes, if you are only entering to reach an address there", "No", "Yes, provided you give way to cyclists coming toward you"],
+    "nlOptions": ["Ja, als je alleen inrijdt om daar een adres te bereiken", "Nee", "Ja, als je voorrang verleent aan tegemoetkomende fietsers"]
+  },
+  "q068": {
+    "options": ["Yes", "No, the exception only applies to cyclists walking their bicycles", "Only if a cyclist has already entered your lane"],
+    "nlOptions": ["Ja", "Nee, de uitzondering geldt alleen voor fietsers die hun fiets te voet voortduwen", "Alleen als een fietser al op je rijstrook rijdt"]
+  },
+  "q069": {
+    "options": ["Yes, the sign applies to the car without its load", "No", "Yes, because the sign includes an extra 10-centimetre allowance"],
+    "nlOptions": ["Ja, het bord geldt voor de auto zonder lading", "Nee", "Ja, omdat het bord een extra marge van tien centimeter omvat"]
+  },
+  "q070": {
+    "options": ["Go straight", "Turn left if it gives way to oncoming traffic", "Choose any direction because the bicycle exception also applies to cars"],
+    "nlOptions": ["Rechtdoor rijden", "Links afslaan als die voorrang verleent aan tegenliggers", "Elke richting kiezen omdat de uitzondering voor fietsen ook voor auto's geldt"]
+  },
+  "q071": {
+    "text": "You are at the junction in a straight-ahead-only lane, too late to change lanes safely and legally. What must you do?",
+    "nl": "Je staat aan het kruispunt in een rijstrook alleen voor rechtdoor. Het is te laat om nog veilig en wettig van rijstrook te veranderen. Wat moet je doen?",
+    "options": ["Turn from this lane after giving way to the neighbouring lane", "Follow the lane and find another route", "Turn from this lane if your indicator was already on"],
+    "nlOptions": ["Vanuit deze rijstrook afslaan nadat je voorrang aan de rijstrook ernaast hebt verleend", "De rijstrook volgen en een andere route zoeken", "Vanuit deze rijstrook afslaan als je richtingaanwijzer al aanstond"]
+  },
+  "q072": {
+    "options": ["Yes, a mandatory-direction sign also grants priority for that turn", "No", "Yes, if there is no zebra crossing"],
+    "nlOptions": ["Ja, een gebodsbord over de richting verleent ook voorrang voor die afslag", "Nee", "Ja, als er geen zebrapad is"]
+  },
+  "q073": {
+    "options": ["Parking", "Stopping, because you stay inside the car", "Stopping, because the friend will eventually board"],
+    "nlOptions": ["Parkeren", "Stilstaan, omdat je in de auto blijft", "Stilstaan, omdat de vriend uiteindelijk zal instappen"]
+  },
+  "q074": {
+    "options": ["Yes, because dropping off a passenger is stopping rather than parking", "No", "Yes, if you leave enough of the cycle path free for cyclists"],
+    "nlOptions": ["Ja, omdat een passagier laten uitstappen stilstaan is en geen parkeren", "Nee", "Ja, als je genoeg van het fietspad vrijlaat voor fietsers"]
+  },
+  "q075": {
+    "options": ["At least 1 metre", "At least 5 metres", "At least 3 metres"],
+    "nlOptions": ["Minstens één meter", "Minstens vijf meter", "Minstens drie meter"]
+  },
+  "q076": {
+    "options": ["Parking only", "Both stopping and parking", "Stopping only; parking remains allowed"],
+    "nlOptions": ["Alleen parkeren", "Zowel stilstaan als parkeren", "Alleen stilstaan; parkeren blijft toegestaan"]
+  },
+  "q077": {
+    "options": ["Parking, while boarding and loading remain allowed", "Both stopping and parking", "Stopping and parking only outside marked bays"],
+    "nlOptions": ["Parkeren, terwijl instappen en laden toegestaan blijven", "Zowel stilstaan als parkeren", "Stilstaan en parkeren alleen buiten gemarkeerde vakken"]
+  },
+  "q078": {
+    "options": ["Yes, if there is no no-parking sign", "No", "Yes, provided at least 3 metres of carriageway remain free"],
+    "nlOptions": ["Ja, als er geen parkeerverbodsbord staat", "Nee", "Ja, als er minstens drie meter rijbaan vrij blijft"]
+  },
+  "q080": {
+    "options": ["Yes, if you return to the car before the limit expires", "No", "Yes, after briefly starting the engine without leaving the space"],
+    "nlOptions": ["Ja, als je vóór het verstrijken van de limiet naar de auto terugkomt", "Nee", "Ja, nadat je de motor even hebt gestart zonder de parkeerplaats te verlaten"]
+  },
+  "q081": {
+    "text": "You park in a standard blue zone on a Saturday at 11:00. It is not a public holiday, no different hours are posted and you have no exemption. Is a parking disc required?",
+    "nl": "Je parkeert in een gewone blauwe zone op zaterdag om elf uur. Het is geen feestdag, er zijn geen afwijkende uren aangegeven en je hebt geen vrijstelling. Is een parkeerschijf verplicht?",
+    "options": ["Yes", "No, Saturday is excluded from working days", "Only if you intend to stay for more than two hours"],
+    "nlOptions": ["Ja", "Nee, zaterdag telt niet als werkdag", "Alleen als je langer dan twee uur wilt blijven"]
+  },
+  "q082": {
+    "options": ["0.5 g/l", "0.2 g/l", "0.8 g/l"],
+    "nlOptions": ["Nul komma vijf gram per liter", "Nul komma twee gram per liter", "Nul komma acht gram per liter"]
+  },
+  "q084": {
+    "options": ["Yes, if you follow the prescribed dose", "No", "Yes, if you take it with food before driving"],
+    "nlOptions": ["Ja, als je de voorgeschreven dosis volgt", "Nee", "Ja, als je het vóór het rijden met voedsel inneemt"]
+  },
+  "q085": {
+    "options": ["50 metres", "30 metres", "100 metres"],
+    "nlOptions": ["Vijftig meter", "Dertig meter", "Honderd meter"]
+  },
+  "q086": {
+    "text": "After a collision, someone is seriously injured and urgently needs an ambulance. Which number should you call for medical emergency assistance?",
+    "nl": "Na een ongeval is iemand ernstig gewond en is dringend een ambulance nodig. Welk nummer bel je voor dringende medische hulp?",
+    "options": ["112", "1722", "1733"],
+    "nlOptions": ["Honderdtwaalf", "Zeventien tweeëntwintig", "Zeventien drieëndertig"]
+  },
+  "q087": {
+    "options": ["Inside the car on the shoulder with their seat belts on", "Behind the safety barrier, away from traffic", "On the shoulder beside the car so rescuers can see them"],
+    "nlOptions": ["In de auto op de pechstrook met de gordels aan", "Achter de vangrail, weg van het verkeer", "Op de pechstrook naast de auto zodat hulpverleners hen kunnen zien"]
+  },
+  "q088": {
+    "options": ["Maintain speed until the last moment, then brake for each obstruction", "Anticipating traffic and easing off early", "Use short bursts of acceleration to reach the next queue sooner"],
+    "nlOptions": ["De snelheid tot het laatste moment behouden en dan voor elke hindernis remmen", "Vooruitkijken en tijdig gas lossen", "Kort krachtig optrekken om de volgende file sneller te bereiken"]
+  },
+  "q089": {
+    "text": "A roof box is empty and will not be needed for the trip. What best reduces its effect on fuel consumption?",
+    "nl": "Een dakkoffer is leeg en is niet nodig voor de rit. Wat beperkt het effect ervan op het brandstofverbruik het best?",
+    "options": ["Leave it fitted, because an empty box causes no extra consumption", "Remove it", "Leave it fitted and increase tyre pressure above the specified value"],
+    "nlOptions": ["Laten staan, omdat een lege koffer geen extra verbruik veroorzaakt", "Verwijderen", "Laten staan en de bandenspanning boven de voorgeschreven waarde verhogen"]
+  },
+  "q090": {
+    "options": ["Use the manufacturer's cold-pressure specification for the load", "Use the pressure printed as the tyre's maximum, for every load", "Keep the lightly loaded setting even when the manufacturer specifies a loaded setting"],
+    "nlOptions": ["De door de fabrikant voorgeschreven koude bandenspanning voor de belading gebruiken", "Voor elke belading de op de band vermelde maximumspanning gebruiken", "De instelling voor lichte belading behouden, ook als de fabrikant een instelling voor zware belading voorschrijft"]
+  },
+  "q091": {
+    "options": ["1.0 mm", "1.6 mm", "3.0 mm"],
+    "nlOptions": ["Eén millimeter", "Eén komma zes millimeter", "Drie millimeter"]
+  },
+  "q093": {
+    "text": "Your car has electronic stability control. On a slippery bend, what should you assume?",
+    "nl": "Je auto heeft elektronische stabiliteitscontrole. Waarvan moet je uitgaan in een gladde bocht?",
+    "options": ["The system makes the dry-road speed safe", "You still need to adapt speed to the available grip", "The system guarantees grip if the tyres meet the legal tread minimum"],
+    "nlOptions": ["Het systeem maakt de snelheid voor een droge weg veilig", "Je moet je snelheid nog steeds aanpassen aan de beschikbare grip", "Het systeem garandeert grip als de banden de wettelijke minimale profieldiepte hebben"]
+  },
+  "q094": {
+    "options": ["Give way", "Always stop, even if no other road user is present", "Priority from the right only, regardless of the accompanying give-way sign"],
+    "nlOptions": ["Voorrang verlenen", "Altijd stoppen, ook als er geen andere weggebruiker is", "Alleen voorrang van rechts, ongeacht het bijbehorende voorrangsbord"]
+  },
+  "q095": {
+    "options": ["Yes, if the hatched area and exit lane are clear", "No", "Yes, if you cross before the physical divider begins"],
+    "nlOptions": ["Ja, als het verdrijvingsvlak en de afritstrook vrij zijn", "Nee", "Ja, als je oversteekt voordat de fysieke scheiding begint"]
+  },
+  "q096": {
+    "options": ["Yes, payment gives access to any empty parking space", "No, the appropriate valid card and conditions are required", "Yes, if you remain in the car while waiting for someone"],
+    "nlOptions": ["Ja, betaling geeft toegang tot elke lege parkeerplaats", "Nee, de geldige kaart en voorwaarden zijn nodig", "Ja, als je in de auto blijft terwijl je op iemand wacht"]
+  },
+  "q097": {
+    "options": ["Yes, because a car is always an admitted vehicle type", "No", "Yes, if it stays in the right lane and does not obstruct traffic"],
+    "nlOptions": ["Ja, omdat een auto altijd een toegelaten voertuigtype is", "Nee", "Ja, als die op de rechterrijstrook blijft en het verkeer niet hindert"]
+  },
+  "q099": {
+    "options": ["At the next junction", "At the end-of-cycle-zone sign", "Where the red road surfacing ends"],
+    "nlOptions": ["Aan het volgende kruispunt", "Aan het einde-fietszonebord", "Waar de rode verharding eindigt"]
+  },
+  "q100": {
+    "options": ["Yes, green permits entry even if you cannot leave the junction", "No", "Yes, if you expect the queue to move before your light turns red"],
+    "nlOptions": ["Ja, groen laat je inrijden, ook als je het kruispunt niet kunt verlaten", "Nee", "Ja, als je verwacht dat de file beweegt voordat je licht rood wordt"]
+  },
+  "q101": {
+    "options": ["Yes", "No, rear fog lights are required only in fog or snowfall", "Only if heavy rain reduces visibility to less than 100 metres"],
+    "nlOptions": ["Ja", "Nee, mistachterlichten zijn alleen verplicht bij mist of sneeuwval", "Alleen als de hevige regen het zicht tot minder dan honderd meter beperkt"]
+  },
+  "q102": {
+    "options": ["0.5 metre", "1 metre", "1.5 metres"],
+    "nlOptions": ["Een halve meter", "Eén meter", "Anderhalve meter"]
+  },
+  "q103": {
+    "options": ["A longer reaction time", "A wet road that only increases braking distance", "Worn tyres that only reduce braking grip"],
+    "nlOptions": ["Een langere reactietijd", "Een natte weg die alleen de remafstand vergroot", "Versleten banden die alleen de grip bij het remmen verminderen"]
+  },
+  "q104": {
+    "options": ["Yes, because priority from the right also applies to driveways", "No, leaving a driveway is a manoeuvre", "Yes, once your front wheels have reached the carriageway"],
+    "nlOptions": ["Ja, omdat voorrang van rechts ook voor opritten geldt", "Nee, een oprit verlaten is een manoeuvre", "Ja, zodra je voorwielen de rijbaan hebben bereikt"]
+  },
+  "q105": {
+    "options": ["Enter because the railway signals permit passage", "Wait before the crossing until you can clear it", "Enter if you expect the queue to move before a train arrives"],
+    "nlOptions": ["Inrijden omdat de signalen van de overweg doorgang toelaten", "Voor de overweg wachten tot je er volledig voorbij kunt", "Inrijden als je verwacht dat de file beweegt voordat een trein aankomt"]
+  }
+}

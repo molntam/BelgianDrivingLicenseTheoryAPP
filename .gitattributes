@@ -1,0 +1,2 @@
+# Keep credited offline images byte-for-byte identical on every checkout.
+dist/assets/** -text

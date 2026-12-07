@@ -1,0 +1,63 @@
+{
+  "q007": {
+    "image": "internet-photo-genk-street.jpg",
+    "text": "You enter the street shown. A cyclist ahead is riding slowly. May you overtake them with your car?",
+    "nl": "Je rijdt de afgebeelde straat in. Verderop rijdt een fietser langzaam. Mag je die met je auto inhalen?",
+    "explanation": "The Fietsstraat sign announces the cycle-zone rules: motor vehicles may not overtake cyclists, and the maximum is 30 km/h. This older sign remains valid until 1 January 2035 under Article 85.32."
+  },
+  "q018": {
+    "image": "internet-photo-antwerp-vleeshuisstraat.jpg",
+    "text": "After entering the street shown, where may you park?",
+    "nl": "Waar mag je parkeren nadat je de afgebeelde straat bent ingereden?",
+    "explanation": "The F12a sign announces a residential/home zone. Parking is allowed only where signs or markings indicate parking places. A free kerb or sufficient remaining road width does not by itself allow parking."
+  },
+  "q067": {
+    "image": "internet-sign-c1.svg",
+    "text": "This sign applies at the entrance. A plate underneath makes an exception for bicycles only. May you enter with your car?",
+    "nl": "Dit bord geldt aan de ingang. Een onderbord maakt uitsluitend een uitzondering voor fietsen. Mag je met je auto inrijden?",
+    "explanation": "C1 prohibits entry from this direction. The stated bicycle exception does not apply to a car, including when you want to reach an address there."
+  },
+  "q121": {
+    "image": "internet-photo-antwerp-street.jpg",
+    "text": "After entering the street shown, children start playing across the full width of the road. You are already below 20 km/h. Is that enough to continue through them?",
+    "nl": "Nadat je de afgebeelde straat bent ingereden, beginnen kinderen over de volledige breedte van de weg te spelen. Je rijdt al trager dan twintig kilometer per uur. Is dat voldoende om tussen hen door te rijden?"
+  },
+  "q122": {
+    "image": "internet-sign-f87.png",
+    "text": "A road in a Flemish built-up area has a general 50 km/h limit. The place ahead is marked by the pictured sign and the prescribed triangular advance warning. What is the maximum while driving over that place?",
+    "nl": "Op een weg binnen een Vlaamse bebouwde kom geldt algemeen vijftig kilometer per uur. De plaats verderop is aangeduid met het afgebeelde bord en de voorgeschreven driehoekige voorwaarschuwing. Wat is de maximumsnelheid wanneer je daarover rijdt?"
+  },
+  "q126": {
+    "image": "internet-photo-antwerp-junction.jpg",
+    "text": "While waiting in the traffic shown, a passenger hands you a loose smartphone to tap a message. Does being stationary in this queue allow this?",
+    "nl": "Terwijl je in het afgebeelde verkeer wacht, geeft een passagier je een losse smartphone om een bericht aan te tikken. Mag dat omdat je in deze file stilstaat?"
+  },
+  "q166": {
+    "image": "internet-sign-f19.png",
+    "text": "After passing this sign, you intend to turn left at the next junction. There are no lane arrows or cyclists to affect your position. Where should you prepare for the turn?",
+    "nl": "Nadat je dit bord bent gepasseerd, wil je op het volgende kruispunt links afslaan. Er zijn geen voorsorteringspijlen of fietsers die je positie beïnvloeden. Waar stel je je op?"
+  },
+  "q175": {
+    "image": "internet-sign-d3b.png",
+    "text": "At this sign, your navigation asks you to turn left. Which choice complies with the sign?",
+    "nl": "Bij dit bord vraagt je navigatie links af te slaan. Welke keuze volgt het bord?",
+    "options": ["Continue straight or turn right and find another route", "Turn left if the road is clear", "Turn left after giving way to traffic from both sides"],
+    "nlOptions": ["Rechtdoor of rechts rijden en een andere route zoeken", "Links afslaan als de weg vrij is", "Links afslaan nadat je verkeer van beide kanten voorrang hebt verleend"],
+    "explanation": "D3 requires one of the pictured directions: straight ahead or right. The navigation instruction does not permit a left turn."
+  },
+  "q176": {
+    "image": "internet-sign-d1b.png",
+    "text": "A traffic island carries this sign. A delivery vehicle temporarily blocks the indicated side. No officer directs traffic. What must you do?",
+    "nl": "Op een verkeersgeleider staat dit bord. Een bestelwagen blokkeert de aangeduide kant tijdelijk. Er regelt geen agent het verkeer. Wat moet je doen?"
+  },
+  "q180": {
+    "image": "internet-sign-e1.svg",
+    "text": "This sign applies here. You stop only for the time needed to unload a heavy item already in your car. There is no other stopping restriction and you create no danger or obstruction. Does this sign prohibit that?",
+    "nl": "Dit bord geldt hier. Je stopt alleen zo lang als nodig om een zwaar voorwerp uit je auto te lossen. Er geldt geen ander stilstandverbod en je veroorzaakt geen gevaar of hinder. Verbiedt dit bord dat?"
+  },
+  "q181": {
+    "image": "internet-sign-e3.svg",
+    "text": "This sign applies outside a shop. You want to stop for just 30 seconds to let a passenger out. What should you do?",
+    "nl": "Dit bord geldt voor een winkel. Je wilt maar dertig seconden stoppen om een passagier te laten uitstappen. Wat doe je?"
+  }
+}

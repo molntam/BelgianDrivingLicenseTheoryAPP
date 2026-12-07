@@ -1,0 +1,853 @@
+{
+  "checked": "2026-10-31",
+  "lessons": [
+    {
+      "id": 32,
+      "chapter": "roads",
+      "title": "Read the picture before choosing",
+      "pages": [],
+      "source": "code",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Find your viewpoint",
+          "intro": "A picture can contain the fact that decides the answer. First locate your car, your direction and the road you actually occupy.",
+          "facts": [
+            "Trace the lane edges and centre line. Do not treat the middle of the picture as the middle of your lane.",
+            "Locate other users by their approach direction. A car on the right of the screen is not necessarily coming from your right.",
+            "Read arrows, signs facing your approach and supplementary plates before applying a general rule."
+          ],
+          "remember": "Locate yourself, then read the scene.",
+          "more": "Original practice illustrations teach a reading method. They do not reproduce the confidential official exam bank.",
+          "image": "exam-scene-101.svg"
+        },
+        {
+          "title": "Read the controlling instruction",
+          "intro": "An obvious car can distract you from the officer, signal or small sign controlling the situation.",
+          "facts": [
+            "Check for an authorised officer before traffic lights, then look for relevant signs and markings.",
+            "Working traffic lights replace the priority signs at that location, but do not cancel every other sign.",
+            "A green light still requires a clear exit and care for people finishing a crossing."
+          ],
+          "remember": "Find what controls your movement before deciding who goes first.",
+          "image": "exam-scene-102.svg"
+        },
+        {
+          "title": "Look for the missing space",
+          "intro": "Hazards often appear as a blocked view or disappearing space, rather than a person already standing in your path.",
+          "facts": [
+            "A parked van may conceal a child, a crossing or an approaching cyclist.",
+            "A narrow road, open door or oncoming wide vehicle can remove your safe passing space.",
+            "A queue beyond a junction or railway crossing can make entering unsafe even when your signal permits movement."
+          ],
+          "remember": "An area you cannot see may contain the next hazard.",
+          "image": "exam-scene-103.svg"
+        },
+        {
+          "title": "Identify the deciding detail",
+          "intro": "Two almost identical images can require different answers. Train yourself to name the detail that changes the rule.",
+          "facts": [
+            "Examples: obstacle on your side versus the opposite side; cycle path versus suggested cycle strip; ordinary limit versus speed zone.",
+            "A supplementary time or vehicle plate can change whether a sign applies to you now.",
+            "After answering, state the evidence: 'the exit arrow branches right', 'the officer faces me', or 'the obstruction is on my side'."
+          ],
+          "remember": "Explain your answer using one visible clue and one rule.",
+          "image": "exam-scene-104.svg"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "chapter": "priority",
+      "title": "Police gestures at a junction",
+      "pages": [],
+      "source": "code",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "An officer overrides your green light",
+          "intro": "Immediately obey instructions from an authorised officer directing traffic, even when they conflict with the traffic lights or a sign.",
+          "facts": [
+            "Green does not let you drive through an officer's stop instruction.",
+            "If the officer explicitly directs you to move, follow that instruction carefully while watching the crossing and other users.",
+            "Someone merely standing near a junction is different from an authorised person giving an instruction."
+          ],
+          "remember": "Officer's instruction first; keep looking while obeying.",
+          "more": "Current road code Articles 4 and 6. An authorised person's instructions override traffic signs, signals and general traffic rules.",
+          "image": "exam-scene-001.svg"
+        },
+        {
+          "title": "One arm straight up",
+          "intro": "A vertically raised arm orders all road users to stop. Users already on the junction must clear it.",
+          "facts": [
+            "If you are approaching the junction, stop; do not borrow the separate amber-light rule as an exception.",
+            "If you are already in the junction, clear it safely rather than stopping in its centre.",
+            "The stop instruction applies from all approach directions, not only to traffic facing the officer."
+          ],
+          "remember": "Vertical arm: stop outside; clear if already inside.",
+          "more": "Article 4.2.1 names the exception for users already in the junction. It does not list an amber-light-style 'too close to stop' exception.",
+          "image": "exam-scene-004.svg"
+        },
+        {
+          "title": "One or both arms horizontal",
+          "intro": "Read the imaginary line along the officer's extended arm or arms. Approaches crossing that line must stop.",
+          "facts": [
+            "With both arms extended sideways, traffic approaching the officer's chest or back normally has to stop.",
+            "Traffic approaching parallel to the arms is not stopped by that horizontal gesture; proceed only if your intended movement is safe and permitted.",
+            "The rule also applies when only one arm is extended. Do not decide from the number of raised arms alone."
+          ],
+          "remember": "Cross the arm line? Stop.",
+          "more": "Article 4.2.2 uses the relationship between the approaching direction and the line indicated by the arm or arms. Body orientation is a practical visual aid, not a replacement for the gesture.",
+          "image": "exam-scene-003.svg"
+        },
+        {
+          "title": "A red light or a specific instruction",
+          "intro": "An officer may give a clear individual instruction in addition to the familiar arm positions.",
+          "facts": [
+            "A red light swung across your direction orders the drivers facing that light to stop.",
+            "A direct instruction to stop, continue or take a direction must be followed; a whistle alone does not identify a permitted route.",
+            "Move at a controlled speed and protect pedestrians and cyclists while following the instruction."
+          ],
+          "remember": "Interpret the actual instruction, not just the uniform.",
+          "more": "Article 4.2.3 covers the red light. Article 4.1 requires immediate compliance with authorised instructions.",
+          "image": "exam-scene-007.svg"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "chapter": "priority",
+      "title": "Blue lights, sirens & giving way",
+      "pages": [],
+      "source": "code",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "A police car is not always claiming priority",
+          "intro": "Separate an ordinary police vehicle, a blue warning light and an approaching priority vehicle using its special siren.",
+          "facts": [
+            "Being a police car does not by itself create a general right to go first in every junction.",
+            "Blue lights alone do not trigger Article 38's special give-way duty. They may also be used on a justified non-urgent mission.",
+            "An officer's direct order is separately binding, even when the officer's vehicle has no siren."
+          ],
+          "remember": "Vehicle identity, emergency signals and an officer's order are different facts.",
+          "more": "Read Articles 37 and 38 together. Ordinary priority rules still apply when the emergency-priority condition is absent.",
+          "image": "exam-scene-010.svg"
+        },
+        {
+          "title": "Why AND is different from OR",
+          "intro": "On an urgent mission, blue lights are required. When the special siren announces an approaching priority vehicle, immediately make passage and give way.",
+          "facts": [
+            "The usual complete emergency picture is blue lights AND siren. 'Lights OR siren' wrongly grants the same special priority to blue lights alone.",
+            "Article 38 itself states the trigger as the special audible warning announcing the approach; do not ignore an audible siren simply because the lights are hidden from view.",
+            "Stop if necessary. You do not have to stop in every case if safe passage is already available."
+          ],
+          "remember": "Blue alone is insufficient; an approaching siren means make passage.",
+          "more": "This explains the legal distinction behind a common exam answer. The exact answer to a remembered exam question cannot be certified without its complete image, wording and options.",
+          "image": "exam-scene-009.svg"
+        },
+        {
+          "title": "Clear a passage predictably",
+          "intro": "Locate the emergency vehicle and make space without creating another emergency.",
+          "facts": [
+            "Check mirrors and surroundings, signal any lateral movement and use available safe space.",
+            "Do not brake abruptly in front of the emergency driver or pull onto a pavement occupied by people.",
+            "The siren does not give an ordinary driver a general exemption from a red light. Follow an authorised officer's explicit instruction if one is given."
+          ],
+          "remember": "Look, signal, make room, stop if necessary.",
+          "image": "exam-scene-012.svg"
+        },
+        {
+          "title": "The corridor starts before the siren",
+          "intro": "When a queue forms on a road with at least two lanes in your direction, form the rescue corridor immediately.",
+          "facts": [
+            "The far-left lane moves left. Traffic in every other lane moves right.",
+            "The corridor is between the leftmost lane and the lane beside it, including on a three-lane road.",
+            "Keep it open. Do not follow an emergency vehicle through it or wait until it is immediately behind you."
+          ],
+          "remember": "Queue: leftmost left; all other lanes right.",
+          "image": "exam-scene-014.svg"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "chapter": "passing",
+      "title": "Meeting oncoming traffic",
+      "pages": [],
+      "source": "code",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Both drivers have a duty",
+          "intro": "When two vehicles meet, they pass on the right. Each driver must leave enough lateral space and move right if necessary.",
+          "facts": [
+            "If both vehicles occupy the centre of an ordinary two-way road, both may need to move toward their own right.",
+            "'Only the other driver must move' can be incomplete even when the other vehicle looks badly positioned.",
+            "Keep right within the safe space; do not endanger a cyclist or pedestrian at the edge to achieve it."
+          ],
+          "remember": "Both drivers cooperate and keep to their own right.",
+          "more": "Article 15.1-15.2. The correct answer still depends on visible obstacles, users and any narrow-road priority signs.",
+          "image": "exam-scene-017.svg"
+        },
+        {
+          "title": "The obstruction is on your side",
+          "intro": "A parked vehicle or roadwork can force you into the space used by oncoming traffic.",
+          "facts": [
+            "If your passage is obstructed, slow and stop if necessary to let oncoming users pass.",
+            "Wait before entering the narrow section when the available gap is insufficient.",
+            "An indicator announces your intention; it does not grant priority to go around the obstruction."
+          ],
+          "remember": "Your obstacle: wait for a safe passage.",
+          "image": "exam-scene-018.svg"
+        },
+        {
+          "title": "A signed narrow section",
+          "intro": "Priority signs can specify which direction gives way at a bottleneck. Read their shape and arrows together.",
+          "facts": [
+            "B19 is circular with a red border: give way to oncoming traffic.",
+            "B21 is a blue rectangle: your direction has priority over oncoming traffic.",
+            "Even with priority, wait when an oncoming vehicle is already committed and the gap cannot safely accommodate both."
+          ],
+          "remember": "A priority sign assigns turns; it does not create space.",
+          "image": "exam-scene-020.svg"
+        },
+        {
+          "title": "A wide vehicle changes the gap",
+          "intro": "A truck, bus or agricultural vehicle may need more road width than a car. Anticipate this before the meeting point.",
+          "facts": [
+            "Reduce speed early and choose a place where both vehicles can pass safely.",
+            "Allow for mirrors, projecting loads and a cyclist beside you.",
+            "Never force your way through a gap by assuming the larger vehicle can climb a verge or stop instantly."
+          ],
+          "remember": "Assess width, speed and an escape space before entering the gap.",
+          "image": "exam-scene-024.svg"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "chapter": "safety",
+      "title": "Danger develops before it is obvious",
+      "pages": [],
+      "source": "code",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "A child behind a parked vehicle",
+          "intro": "A ball, small feet or a partly hidden child can warn you before anyone enters the carriageway.",
+          "facts": [
+            "Reduce speed and prepare to stop; do not wait until the child is fully visible.",
+            "Leave space beside parked vehicles when safe, while checking oncoming traffic.",
+            "A horn does not replace slowing down or the duty to avoid danger."
+          ],
+          "remember": "Partial visibility is a reason to anticipate.",
+          "image": "exam-scene-026.svg"
+        },
+        {
+          "title": "A stopped vehicle may hide a crossing",
+          "intro": "A car stopped near a crossing can screen the person for whom it is waiting.",
+          "facts": [
+            "Do not overtake a vehicle approaching or stopped at an unsignalised pedestrian or cycle crossing.",
+            "Approach the crossing moderately and be ready for someone emerging from behind the vehicle.",
+            "Keep the crossing clear if traffic beyond it is blocked."
+          ],
+          "remember": "Stopped car at a crossing: search for the hidden person.",
+          "image": "exam-scene-025.svg"
+        },
+        {
+          "title": "A cyclist may need to move out",
+          "intro": "A drain, broken surface, parked car or open door can force a cyclist to change position.",
+          "facts": [
+            "Anticipate the cyclist's movement before starting to pass.",
+            "Leave at least 1 m in a built-up area and 1.5 m outside; increase space when conditions require it.",
+            "If the road is too narrow to pass lawfully with sufficient clearance, remain behind at a safe distance."
+          ],
+          "remember": "The cyclist needs room for the next obstacle too.",
+          "image": "exam-scene-028.svg"
+        },
+        {
+          "title": "Reduce danger before defending priority",
+          "intro": "Another driver may make a mistake. Your response must still prevent avoidable danger.",
+          "facts": [
+            "Ease off and create space if someone cuts in or enters your route unexpectedly.",
+            "Avoid accelerating to close a gap or braking deliberately to punish another driver.",
+            "Use an emergency manoeuvre only when needed, after assessing the space and people around you."
+          ],
+          "remember": "Having priority does not remove your duty of care.",
+          "more": "Articles 7 and 10 require safe conduct and speed adapted to foreseeable obstacles. Defensive advice explains how to apply those duties; it does not invent new priority rules.",
+          "image": "exam-scene-085.svg"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "chapter": "safety",
+      "title": "Rain, grip & emergency braking",
+      "pages": [],
+      "source": "weather",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Change speed before the water",
+          "intro": "Standing water, spray and a shiny road surface are warnings to reduce speed and increase your following gap.",
+          "facts": [
+            "Adapt before a bend or deep water; abrupt braking or steering on a slippery patch can exceed available grip.",
+            "Do not rely on the posted limit as a safe target in heavy rain.",
+            "Healthy tyres and correct pressure help, but do not remove aquaplaning risk."
+          ],
+          "remember": "Less grip and less visibility require more room.",
+          "more": "Federal Police rain guidance recommends reducing speed and increasing distance. Exact safe distance depends on conditions, not a universal promise.",
+          "image": "exam-scene-036.svg"
+        },
+        {
+          "title": "If aquaplaning starts",
+          "intro": "A layer of water can separate the tyres from the road. The steering may suddenly feel unusually light.",
+          "facts": [
+            "Ease off the accelerator smoothly and hold the steering steadily toward your intended path.",
+            "Avoid harsh braking and large sudden steering corrections while grip is lost.",
+            "After grip returns, continue at a lower appropriate speed and reassess the water ahead."
+          ],
+          "remember": "Ease off, stay smooth and allow grip to return.",
+          "more": "This is general prevention and control guidance, not a substitute for practical skid-control training or the vehicle handbook.",
+          "image": "exam-scene-037.svg"
+        },
+        {
+          "title": "Emergency braking with ABS",
+          "intro": "An immediate collision risk is different from ordinary planned slowing on a wet road.",
+          "facts": [
+            "With ABS, press the brake firmly and maintain pressure during an emergency stop.",
+            "Pedal pulsation can be normal ABS operation; do not repeatedly release and pump the pedal.",
+            "Steer only into a safe escape path. ABS helps maintain steerability but cannot guarantee a clear path or a shorter stop on every surface."
+          ],
+          "remember": "Emergency with ABS: firm continuous pressure and a safe steering path.",
+          "more": "The advice to avoid abrupt braking while aquaplaning does not mean never braking firmly when an emergency stop is required and grip is available.",
+          "image": "exam-scene-098.svg"
+        },
+        {
+          "title": "Ice, fog and low sun",
+          "intro": "Different weather creates different clues: a shaded bridge, fog ahead or a low sun hiding a signal.",
+          "facts": [
+            "Slow early and extend the gap when grip or visibility is reduced.",
+            "Keep glass and mirrors clear; do not drive with only a small scraped patch in an icy windscreen.",
+            "Select lighting for the actual conditions. Do not assume daytime running lights illuminate the rear of the car."
+          ],
+          "remember": "See, be seen, and keep enough stopping space.",
+          "image": "exam-scene-033.svg"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "chapter": "safety",
+      "title": "The European accident statement",
+      "pages": [],
+      "source": "accidentform",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Front together, back individually",
+          "intro": "The accident statement has a shared account on the front and individual information for your insurer on the back.",
+          "facts": [
+            "Complete the front with the other driver at the scene, after making the situation safe.",
+            "Each driver completes the back separately before submitting their copy to their insurer.",
+            "Do not confuse the A and B vehicle columns with the front and back of the document."
+          ],
+          "remember": "Front: both drivers. Back: each driver separately.",
+          "more": "FSMA/Wikifin and Belgian Police describe these different purposes. The form is evidence for handling the claim.",
+          "image": "exam-scene-041.svg"
+        },
+        {
+          "title": "A and B are identification columns",
+          "intro": "The two columns identify the vehicles and their drivers. They do not designate a guilty and an innocent party.",
+          "facts": [
+            "Choose one column per vehicle and use the same A/B labels consistently in the sketch.",
+            "Record the actual driver, vehicle, insurer and policy details in the appropriate fields.",
+            "Check the circumstances boxes for each vehicle; a wrong box can change how the collision is interpreted."
+          ],
+          "remember": "A and B identify vehicles; they do not decide fault.",
+          "more": "Do not replace the actual driver's details with only the owner's or policyholder's details where the form asks for the driver.",
+          "image": "exam-scene-046.svg"
+        },
+        {
+          "title": "Read before signing",
+          "intro": "The shared front, circumstances and sketch must accurately record what you are signing.",
+          "facts": [
+            "Describe directions, positions and point of impact clearly; include useful independent witness details.",
+            "Record disagreement in the observations and do not sign an account you believe is inaccurate.",
+            "Once signed and copies separated, do not change the agreed front unilaterally. Give additional information separately to your insurer."
+          ],
+          "remember": "Check boxes, sketch and observations before signatures.",
+          "more": "Signing records the agreed facts; the form itself is not a final legal ruling on liability. An insurer assesses responsibility from the evidence.",
+          "image": "exam-scene-043.svg"
+        },
+        {
+          "title": "Safety and police help come first",
+          "intro": "Completing the form is part of dealing with the collision, after protecting people and meeting your collision duties.",
+          "facts": [
+            "For injuries or immediate danger, alert the emergency services and help within your ability.",
+            "Exchange the required identity and vehicle information. Do not leave simply because damage looks small.",
+            "If details are refused or facts cannot be established safely, seek police assistance and document your own account."
+          ],
+          "remember": "Secure the scene, exchange details, record facts.",
+          "image": "exam-scene-048.svg"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "chapter": "car",
+      "title": "Driver & vehicle paperwork",
+      "pages": [],
+      "source": "documents",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Know what each document proves",
+          "intro": "Different documents answer different questions about the driver and car.",
+          "facts": [
+            "Driving licence: entitlement to drive this category. Identity document: who you are.",
+            "Registration certificate: the registered vehicle. Insurance certificate: evidence of the relevant insurance cover.",
+            "Inspection certificate and conformity certificate concern different technical matters; one does not replace the other."
+          ],
+          "remember": "Identity, entitlement, registration, insurance and technical approval are separate.",
+          "more": "For an ordinary Belgian car, the Flemish government lists these documents. Requirements and limited conformity-document exceptions depend on the vehicle.",
+          "image": "exam-scene-049.svg"
+        },
+        {
+          "title": "The two-part registration certificate",
+          "intro": "The modern Belgian registration certificate has a vehicle part and a part kept separately at home.",
+          "facts": [
+            "Keep the part marked for the vehicle in the car.",
+            "Keep the home part separately, rather than putting both in the glove box.",
+            "Older one-part certificates still exist. For sale or certain registration procedures, both parts of a two-part certificate may be needed."
+          ],
+          "remember": "Vehicle part in the vehicle; home part at home.",
+          "more": "Read the printed vehicle/home labels. The registration certificate is not proof of ownership.",
+          "image": "exam-scene-050.svg"
+        },
+        {
+          "title": "Insurance is not ownership paperwork",
+          "intro": "Compulsory motor liability insurance covers liability under the policy; it is different from optional cover for your own car's damage.",
+          "facts": [
+            "Check that the insurance document is valid and concerns the correct vehicle.",
+            "The certificate is often still called a green card, although it may be white or in an accepted electronic format.",
+            "Registration, a payment receipt or a driving licence does not replace an insurance certificate."
+          ],
+          "remember": "A registered car still needs valid insurance.",
+          "more": "Electronic proof can be accepted in Belgium; check requirements before travelling abroad and keep it accessible if the phone is unavailable.",
+          "image": "exam-scene-051.svg"
+        },
+        {
+          "title": "Dates and restrictions matter",
+          "intro": "A familiar document can still be invalid or insufficient for the intended journey.",
+          "facts": [
+            "Check licence category, expiry and any conditions or restriction codes.",
+            "Keep the technical inspection current where the vehicle requires inspection.",
+            "A provisional licence has its own accompanying, passenger and use conditions; do not apply full-licence privileges automatically."
+          ],
+          "remember": "Read the validity and conditions, not only the document title.",
+          "more": "This course does not replace checking the current official conditions for your own provisional-licence route.",
+          "image": "exam-scene-054.svg"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "chapter": "car",
+      "title": "Diesel, fuel labels & cleaner choices",
+      "pages": [],
+      "source": "fuel",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Which diesel is better: better in what way?",
+          "intro": "An environmental comparison must say what is compared: sulphur, soot, local air pollution or total climate impact.",
+          "facts": [
+            "With otherwise comparable fuel, a lower sulphur content reduces sulphur-related pollution and helps protect exhaust treatment.",
+            "A particulate filter addresses soot particles; it does not make a diesel car emit no CO2.",
+            "A premium brand name or a higher price does not, by itself, prove the smallest total environmental impact."
+          ],
+          "remember": "Identify the pollutant and comparison before selecting 'best'.",
+          "more": "Modern road diesel is already subject to a very low sulphur limit. This is not a universal ranking of commercial diesel products or a reconstruction of an unseen official exam item.",
+          "image": "exam-scene-063.svg"
+        },
+        {
+          "title": "B7 and B10 describe the blend",
+          "intro": "The number in a diesel B label concerns the permitted FAME biodiesel share, not octane, engine power or a pollution score.",
+          "facts": [
+            "B7 allows up to 7% FAME by volume; B10 allows up to 10%.",
+            "B10 is not automatically approved for every diesel engine. Read the filler flap and handbook or check manufacturer approval.",
+            "A larger bio-component number alone does not prove the fuel is the best for the environment in every comparison."
+          ],
+          "remember": "B number = blend information; compatibility still matters.",
+          "more": "SPF Economy's biodiesel FAQ explains the labels and manufacturer authorisation. The feedstock and production pathway matter when assessing environmental impact.",
+          "image": "exam-scene-058.svg"
+        },
+        {
+          "title": "XTL and HVO require context",
+          "intro": "XTL labels paraffinic diesel. HVO is one possible production route; the XTL label alone does not certify that every litre is renewable.",
+          "facts": [
+            "Only use XTL/HVO when the vehicle manufacturer approves it for that engine.",
+            "Feedstock and production determine the lifecycle climate benefit; a renewable claim does not mean zero exhaust emissions.",
+            "Match the approved fuel label on the car with the pump. Do not substitute petrol or put AdBlue into the diesel tank."
+          ],
+          "remember": "Approval first; assess environmental claims separately.",
+          "more": "XTL can originate from different raw materials. HVO produced from residues can have different lifecycle impacts from fuel made from other feedstocks.",
+          "image": "exam-scene-060.svg"
+        },
+        {
+          "title": "Read the pump and filler flap",
+          "intro": "European fuel labels help you match the fuel to the vehicle even when brand names differ.",
+          "facts": [
+            "Petrol uses a circular E label; diesel uses a square B or XTL label; gaseous fuels use a diamond label.",
+            "A petrol octane rating such as 95 or 98 is different from its E5/E10 ethanol-blend label.",
+            "If you put in the wrong fuel, do not start the engine; seek assistance following the vehicle and recovery advice."
+          ],
+          "remember": "Use the approved label, not the nozzle colour alone.",
+          "more": "Labels give compatibility information. A shape or colour does not rank fuels by total environmental performance.",
+          "image": "exam-scene-057.svg"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "chapter": "safety",
+      "title": "Air pollution, climate & eco-driving",
+      "pages": [],
+      "source": "environment",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "CO2 and dirty air are different issues",
+          "intro": "Climate impact and local air quality overlap, but they are not measured by the same pollutant.",
+          "facts": [
+            "CO2 is relevant to climate warming. NOx and soot particles affect air quality and health.",
+            "A car's lower fuel consumption does not alone establish lower emissions of every pollutant.",
+            "Compare the actual vehicle, fuel, emission controls and use rather than assuming all diesels or all petrol cars are identical."
+          ],
+          "remember": "Low fuel use does not mean low emissions of everything.",
+          "more": "VMM distinguishes NOx, particles and climate effects. This is why an answer about a soot filter may differ from an answer about CO2.",
+          "image": "exam-scene-071.svg"
+        },
+        {
+          "title": "A filter is not a magic clean-car switch",
+          "intro": "Diesel exhaust treatment uses different systems for different pollutants.",
+          "facts": [
+            "A diesel particulate filter reduces soot particles; its condition matters.",
+            "SCR systems use AdBlue to help reduce nitrogen oxides. AdBlue belongs in its separate marked tank.",
+            "Removing or disabling emission-control equipment undermines its purpose; have faults diagnosed rather than bypassing the system."
+          ],
+          "remember": "DPF: particles. SCR/AdBlue: NOx. Neither removes all CO2.",
+          "more": "The vehicle handbook determines the response to warnings. Do not invent a motorway regeneration procedure for an unfamiliar vehicle.",
+          "image": "exam-scene-072.svg"
+        },
+        {
+          "title": "Save energy without losing control",
+          "intro": "Anticipation saves repeated acceleration and hard braking while creating more thinking time.",
+          "facts": [
+            "Look ahead, leave a useful gap and ease off early when the route is slowing.",
+            "Use an appropriate gear and maintain the car; do not labour the engine or switch it off while moving.",
+            "Remove unused roof equipment and unnecessary weight; use the manufacturer's cold tyre pressures for the load."
+          ],
+          "remember": "Smooth control, correct maintenance and less resistance.",
+          "more": "Do not coast downhill with the engine off or treat fuel saving as permission to compromise safe control.",
+          "image": "exam-scene-068.svg"
+        },
+        {
+          "title": "A low-emission zone has its own rules",
+          "intro": "Access depends on the local scheme and the vehicle details. A foreign or unfamiliar registration can require extra checking.",
+          "facts": [
+            "Check the current official city eligibility tool before entering an LEZ.",
+            "A retrofitted filter does not automatically change the vehicle's Euro emission standard.",
+            "An LEZ permission does not replace speed limits, parking rules or other access restrictions."
+          ],
+          "remember": "Check this vehicle in this city for this date.",
+          "more": "City admission criteria and exceptions can change. The course deliberately avoids presenting a permanent universal Euro-number admission table."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "chapter": "direction",
+      "title": "Destination signs & motorway exits",
+      "pages": [],
+      "source": "code",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Follow the destination's arrow",
+          "intro": "A destination name does not tell you whether you remain on the main carriageway. Its linked arrow and lane tell you the route.",
+          "facts": [
+            "A straight-ahead lane arrow identifies the continuing direction; a branching arrow identifies a turn or branch.",
+            "If Tilburg is shown only beside the right-hand exit branch, that pictured route uses the exit.",
+            "Check which destination belongs to which arrow. Do not apply one arrow to every name on the board."
+          ],
+          "remember": "Name → arrow → lane → road branch.",
+          "more": "A place name can appear on different roads. 'Tilburg always means leave the motorway' would be false; the displayed route determines the answer.",
+          "image": "exam-scene-073.svg"
+        },
+        {
+          "title": "An exit and an interchange differ",
+          "intro": "Leaving the current motorway carriageway can lead either to ordinary roads or onto another motorway.",
+          "facts": [
+            "Use visible route numbers, motorway symbols, lane arrows and the road layout to distinguish an exit from a motorway-to-motorway connection.",
+            "A right-hand branch alone does not prove that the destination can no longer be reached by motorway.",
+            "Read the exact question: leaving this motorway and leaving the motorway network are not necessarily the same claim."
+          ],
+          "remember": "Trace the branch to the road type the picture actually indicates.",
+          "image": "exam-scene-078.svg"
+        },
+        {
+          "title": "Choose the lane before the split",
+          "intro": "Direction boards and road markings give advance information. Use it while a lawful safe lane change is still available.",
+          "facts": [
+            "Check mirrors and blind spot, indicate and yield when changing lanes.",
+            "Do not cross a solid line or hatched separation to recover a missed exit.",
+            "If you cannot make the correct lane safely, continue by the permitted route and reroute later."
+          ],
+          "remember": "A missed exit costs time; a sudden prohibited move creates danger.",
+          "image": "exam-scene-075.svg"
+        },
+        {
+          "title": "Road type, route number and distance",
+          "intro": "Information boards can tell you different things at once. Identify which feature answers the question.",
+          "facts": [
+            "A route number identifies a road route; it is not the distance remaining to the destination.",
+            "A number marked in metres before a branch can be its approach distance, not a speed limit.",
+            "A diagram of lanes describes positioning; it does not by itself give priority over vehicles in the next lane."
+          ],
+          "remember": "Separate destination, route, distance and lane instruction.",
+          "image": "exam-scene-076.svg"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "chapter": "safety",
+      "title": "Choose the legally complete answer",
+      "pages": [],
+      "source": "exam",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Must, may and safest are different",
+          "intro": "An answer can sound sensible yet fail to answer the exact question. Identify the verb before comparing the options.",
+          "facts": [
+            "'Must I stop?' asks about an obligation. 'May I continue?' asks about permission. 'What is safest?' asks for the response to the danger.",
+            "Giving way can require stopping, but does not mean a mandatory stop in every scene.",
+            "A STOP sign requires a complete stop; a give-way sign requires yielding and stopping when necessary."
+          ],
+          "remember": "Read the task word before applying the rule.",
+          "more": "This is a study method for original practice questions, not evidence that every official item uses a particular wording pattern.",
+          "image": "exam-scene-109.svg"
+        },
+        {
+          "title": "Always, only, and/or",
+          "intro": "Small linking words can change a true statement into an overbroad one.",
+          "facts": [
+            "'Police always have priority' ignores ordinary police driving and the separate emergency-priority conditions.",
+            "'Blue lights OR siren' incorrectly treats blue lights alone as enough for the special Article 38 duty.",
+            "'Both move right' can be more complete than 'the other driver moves right' when both drivers must create space to meet."
+          ],
+          "remember": "Check every condition, not only the familiar words.",
+          "image": "exam-scene-086.svg"
+        },
+        {
+          "title": "Do not add facts the image does not show",
+          "intro": "Answer the stated scene. A plausible story about an invisible signal or a driver's intention can lead you away from the evidence.",
+          "facts": [
+            "A wide road is not automatically a priority road. A stopped driver from the right does not automatically surrender priority.",
+            "An indicator does not guarantee a driver will turn or give them priority to change lane.",
+            "A place name does not establish the road type; use the route arrow and visible road information."
+          ],
+          "remember": "Use the visible clue and stated facts, not an imagined backstory.",
+          "image": "exam-scene-101.svg"
+        },
+        {
+          "title": "Review the reason for the mistake",
+          "intro": "A useful correction explains why the selected answer failed and what would make it correct in a different scene.",
+          "facts": [
+            "Name the missed clue: officer orientation, sign plate, lane branch, document side or warning signal.",
+            "State the exact rule with its condition and exception.",
+            "Try a changed picture where the decisive clue differs; do not rely on remembering the answer's A, B or C position."
+          ],
+          "remember": "Learn the condition that changes the answer.",
+          "more": "The app's questions are original practice. Neither their wording nor the bank size establishes official exam equivalence.",
+          "image": "exam-scene-017.svg"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "chapter": "safety",
+      "title": "Breakdowns, tunnels & scene safety",
+      "pages": [],
+      "source": "tunnels",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "A breakdown starts with people",
+          "intro": "On a fast road, your main danger may be approaching traffic after the car has stopped.",
+          "facts": [
+            "Use hazard lights and stop in the safest reachable place, as far clear of moving traffic as practicable.",
+            "Put on the reflective vest before leaving; on motorways and motor roads the driver must wear it in the specified breakdown situation.",
+            "If safe to leave, exit away from traffic and wait in a protected place, such as behind the barrier."
+          ],
+          "remember": "Protect yourself before inspecting the fault.",
+          "image": "exam-scene-087.svg"
+        },
+        {
+          "title": "Triangle distance and personal safety",
+          "intro": "A warning triangle warns other drivers; placing it must not require stepping blindly into a live lane.",
+          "facts": [
+            "Normally place it at least 30 m behind on an ordinary road and at least 100 m behind on a motorway.",
+            "It must be visible to approaching drivers at about 50 m; in a built-up area the distance can be shorter when necessary under the code.",
+            "Do not walk into severe danger to retrieve or position equipment. Alert assistance and follow emergency instructions."
+          ],
+          "remember": "Warn traffic while keeping yourself out of its path.",
+          "more": "Current road code Article 51 supplies the legal placement rules. Safe placement depends on the actual stopped position and visibility.",
+          "image": "exam-scene-088.svg"
+        },
+        {
+          "title": "Smoke or fire in a tunnel",
+          "intro": "Do not treat tunnel smoke as a queue to drive into. Follow lane closures, signals and the tunnel operator's instructions.",
+          "facts": [
+            "If your vehicle is burning and it is safely possible, drive out; otherwise stop near the wall, switch off and evacuate.",
+            "Leave a route for emergency services. Do not reverse or turn around to escape.",
+            "Use the signed emergency exits and a tunnel emergency phone when accessible; move away from the smoke and toward the protected route."
+          ],
+          "remember": "Leave the vehicle and use the signed escape route when evacuation is needed.",
+          "image": "tunnel.webp"
+        },
+        {
+          "title": "Report a useful location",
+          "intro": "Emergency assistance needs to find your exact scene, not just the general town.",
+          "facts": [
+            "For an immediate medical or fire emergency call 112 and describe the danger and casualties.",
+            "On a motorway give the route, direction, nearest exit and available kilometre marker.",
+            "In a tunnel, a fixed emergency telephone helps the control room identify the location; follow the operator's instructions."
+          ],
+          "remember": "Where, what happened, who needs help, what danger remains.",
+          "more": "Stay in a safe location while calling and follow emergency operator guidance rather than going back into traffic to gather extra details.",
+          "image": "exam-scene-092.svg"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "chapter": "car",
+      "title": "Vehicle warnings, tyres & secure loads",
+      "pages": [],
+      "source": "documents",
+      "minutes": 7,
+      "supplemental": true,
+      "cards": [
+        {
+          "title": "Recognise a warning, then act correctly",
+          "intro": "A dashboard symbol asks for a response, not a guess based only on its colour.",
+          "facts": [
+            "A red oil-pressure warning can indicate a lubrication problem; stop safely and follow the handbook rather than simply driving to refuel.",
+            "A high engine-temperature warning requires a safe stop and the prescribed response; do not open a hot pressurised coolant cap.",
+            "A brake warning can have several causes. If braking is abnormal, treat it as an immediate safety problem."
+          ],
+          "remember": "Match the symbol to the handbook and the actual symptoms.",
+          "more": "Vehicle symbols and automatic safety actions vary. A warning lamp alone does not justify inventing a universal repair instruction.",
+          "image": "exam-scene-093.svg"
+        },
+        {
+          "title": "Tyre pressure is vehicle-specific",
+          "intro": "The right pressure depends on the car, tyres and load. Use the manufacturer's label or handbook.",
+          "facts": [
+            "Check pressure cold and use the specified value for the intended load.",
+            "Check tread, cuts, bulges and uneven wear; the ordinary car's legal minimum tread depth is 1.6 mm in the main grooves.",
+            "Do not assume overinflating is an eco-driving improvement. Too little or too much pressure can undermine tyre performance."
+          ],
+          "remember": "Cold pressure, correct load setting, inspect condition.",
+          "more": "The legal tread minimum is a limit, not a guarantee of good grip in heavy rain.",
+          "image": "exam-scene-094.svg"
+        },
+        {
+          "title": "Loose luggage becomes a projectile",
+          "intro": "A sudden stop can send an unsecured object forward even if the car does not collide with anything.",
+          "facts": [
+            "Secure luggage so it cannot move, fall or obstruct the driver's view and controls.",
+            "Put heavy items low and secure them; do not leave heavy loose objects on the parcel shelf.",
+            "Respect the car, roof carrier and trailer limits. People, luggage and fuel contribute to actual mass."
+          ],
+          "remember": "Secure the load before the emergency stop.",
+          "more": "Road code Article 45 covers loading duties. Maximum authorised mass, actual mass and a roof-carrier limit describe different restrictions.",
+          "image": "exam-scene-099.svg"
+        },
+        {
+          "title": "Check the car before the journey",
+          "intro": "A brief pre-trip inspection can reveal a safety problem before it becomes a roadside emergency.",
+          "facts": [
+            "Check tyres, lights, windows, mirrors and any warning lamps needing attention.",
+            "Carry the required triangle, first-aid kit, extinguisher and reflective vest; keep safety equipment accessible.",
+            "Check seating and restraints, secure luggage and set navigation before moving."
+          ],
+          "remember": "Vehicle, people, load, visibility and equipment.",
+          "more": "The ordinary Belgian-car equipment list is published by the Flemish government. The specific vehicle and journey may impose additional requirements."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "accidentform",
+      "title": "European accident statement: front and back",
+      "publisher": "FSMA / Wikifin",
+      "url": "https://www.wikifin.be/nl/budget-betalen-lenen-en-verzekeren/verzekeren/auto-en-fietsverzekering/wat-moet-je-doen-na-een",
+      "note": "Front jointly at the scene; back individually for the insurer. Cross-checked with Belgian Police and the standard form."
+    },
+    {
+      "id": "documents",
+      "title": "Required vehicle documents and equipment",
+      "publisher": "Flemish government",
+      "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/wat-moet-u-verplicht-bij-hebben-als-u-met-een-voertuig-rijdt",
+      "note": "Identity/licence, insurance, registration, inspection, conformity and ordinary Belgian-car safety equipment; technical and loading rules also use the current road code and vehicle handbook."
+    },
+    {
+      "id": "fuel",
+      "title": "Diesel labels and manufacturer compatibility",
+      "publisher": "SPF Economy",
+      "url": "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/carburants/carburants-renouvelables/biodiesel/questions-frequemment-posees",
+      "note": "B7/B10 FAME shares, XTL and manufacturer authorisation. See dated research for sulphur and lifecycle qualifications."
+    },
+    {
+      "id": "environment",
+      "title": "Diesel, petrol and pollutant distinctions",
+      "publisher": "Flemish Environment Agency (VMM)",
+      "url": "https://vmm.vlaanderen.be/feiten-cijfers/lucht/vanwaar-komt-de-luchtverontreiniging/diesel-versus-benzinewagens",
+      "note": "Distinguishes particles, NOx and CO2; emission controls and maintenance matter. City LEZ admission must be checked locally."
+    },
+    {
+      "id": "weather",
+      "title": "Driving in rain and winter",
+      "publisher": "Federal Police / Flemish Foundation for Traffic Knowledge",
+      "url": "https://www.politie.be/5998/nl/vragen/verkeer/rijden-in-de-regen-enkele-tips",
+      "note": "Speed, distance, smooth control and tyre condition; supplemented by winter guidance and the vehicle handbook."
+    },
+    {
+      "id": "tunnels",
+      "title": "Tunnel safety and emergencies",
+      "publisher": "Agentschap Wegen en Verkeer",
+      "url": "https://wegenenverkeer.be/veilig-op-weg/tunnelveiligheid",
+      "note": "Breakdown/fire, emergency phones, evacuation and emergency-service access; warning-triangle and vest obligations use current road code Article 51."
+    }
+  ]
+}

@@ -1,0 +1,938 @@
+[
+  {
+    "id": "wv-66-66-3-3ec7aff283",
+    "title": "Length of a dangerous road section",
+    "titleNl": "Lengte van een gevaarlijk weggedeelte",
+    "explanation": "A supplementary plate can show how far a dangerous section of the public road extends. The distance describes the length of the hazard, rather than the distance remaining before it begins.",
+    "explanationNl": "66.3. De lengte van een gevaarlijk gedeelte van de openbare weg kan aangeduid worden door een onderbord van volgend model:",
+    "remember": "The two upward arrows mark the length of the danger.",
+    "rememberNl": "De twee pijlen omhoog geven de lengte van het gevaar aan.",
+    "lessonIds": [
+      12,
+      13
+    ],
+    "keywords": [
+      "length",
+      "distance",
+      "danger",
+      "lengte",
+      "afstand",
+      "onderbord"
+    ]
+  },
+  {
+    "id": "wv-66-a5",
+    "title": "Steep ascent",
+    "titleNl": "Steile helling",
+    "explanation": "This sign warns of a steep uphill gradient. The figure on the sign shows the gradient as a percentage.",
+    "explanationNl": "A5. Steile helling.",
+    "remember": "The percentage describes the slope, not a speed limit.",
+    "rememberNl": "Het percentage beschrijft de helling, geen snelheidslimiet.",
+    "lessonIds": [
+      12,
+      13
+    ],
+    "keywords": [
+      "A5",
+      "hill",
+      "gradient",
+      "ascent",
+      "helling"
+    ]
+  },
+  {
+    "id": "wv-66-a9",
+    "title": "Opening bridge",
+    "titleNl": "Beweegbare brug",
+    "explanation": "An opening bridge is ahead. The bridge can move to let vessels pass, so the road may temporarily be unavailable.",
+    "explanationNl": "A9. Beweegbare brug.",
+    "remember": "The bridge can open for boats.",
+    "rememberNl": "De brug kan openen voor schepen.",
+    "lessonIds": [
+      6,
+      12
+    ],
+    "keywords": [
+      "A9",
+      "bridge",
+      "water",
+      "brug"
+    ]
+  },
+  {
+    "id": "wv-66-a11",
+    "title": "Road leading to a quay or riverbank",
+    "titleNl": "Uitweg op een kaai of oever",
+    "explanation": "The road leads onto a quay or a bank beside water. The warning draws attention to the water's edge.",
+    "explanationNl": "A11. Uitweg op een kaai of een oever.",
+    "remember": "Expect water beside or at the end of the road.",
+    "rememberNl": "Verwacht water naast of aan het einde van de weg.",
+    "lessonIds": [
+      6,
+      12
+    ],
+    "keywords": [
+      "A11",
+      "quay",
+      "bank",
+      "water",
+      "kaai",
+      "oever"
+    ]
+  },
+  {
+    "id": "wv-66-a13",
+    "title": "Dip or hump in the road",
+    "titleNl": "Uitholling overdwars of ezelsrug",
+    "explanation": "A dip across the road or a hump is ahead. The road surface changes height rather than remaining level.",
+    "explanationNl": "A13. Uitholling overdwars of ezelsrug.",
+    "remember": "A dip goes down; a hump goes up.",
+    "rememberNl": "Een uitholling gaat omlaag; een ezelsrug gaat omhoog.",
+    "lessonIds": [
+      12,
+      13
+    ],
+    "keywords": [
+      "A13",
+      "dip",
+      "hump",
+      "uneven",
+      "ezelsrug",
+      "uitholling"
+    ]
+  },
+  {
+    "id": "wv-66-a19",
+    "title": "Falling rocks",
+    "titleNl": "Vallende stenen",
+    "explanation": "This sign warns of falling rocks. Rocks may fall onto the road from the side shown in the illustration.",
+    "explanationNl": "A19. Vallende stenen.",
+    "remember": "The danger includes rocks on the road.",
+    "rememberNl": "Het gevaar omvat ook stenen op de rijbaan.",
+    "lessonIds": [
+      1,
+      12
+    ],
+    "keywords": [
+      "A19",
+      "rocks",
+      "stones",
+      "stenen"
+    ]
+  },
+  {
+    "id": "wv-66-a29",
+    "title": "Livestock crossing",
+    "titleNl": "Doortocht van vee",
+    "explanation": "Livestock may cross the road here. The animal shown represents a livestock-crossing hazard.",
+    "explanationNl": "A29. Doortocht van vee.",
+    "remember": "Expect animals to cross the carriageway.",
+    "rememberNl": "Verwacht dat dieren de rijbaan oversteken.",
+    "lessonIds": [
+      1,
+      12
+    ],
+    "keywords": [
+      "A29",
+      "livestock",
+      "cattle",
+      "animals",
+      "vee",
+      "dieren"
+    ]
+  },
+  {
+    "id": "wv-66-a35",
+    "title": "Low-flying aircraft",
+    "titleNl": "Laag overvliegende vliegtuigen",
+    "explanation": "This sign warns that aircraft may pass overhead at low altitude.",
+    "explanationNl": "A35. Overtocht van vliegtuigen op geringe hoogte.",
+    "remember": "The aircraft warning concerns low flight above the road.",
+    "rememberNl": "De waarschuwing gaat over laag vliegen boven de weg.",
+    "lessonIds": [
+      1,
+      8
+    ],
+    "keywords": [
+      "A35",
+      "aircraft",
+      "airport",
+      "low flight",
+      "vliegtuigen"
+    ]
+  },
+  {
+    "id": "wv-66-a45",
+    "title": "Level crossing with one track",
+    "titleNl": "Overweg met één spoor",
+    "explanation": "This sign identifies a level crossing with a single railway track.",
+    "explanationNl": "A45. Overweg voor enkel spoor.",
+    "remember": "One cross identifies one track.",
+    "rememberNl": "Eén kruis duidt één spoor aan.",
+    "lessonIds": [
+      22
+    ],
+    "keywords": [
+      "A45",
+      "railway",
+      "level crossing",
+      "single track",
+      "overweg",
+      "spoor"
+    ]
+  },
+  {
+    "id": "wv-66-a47",
+    "title": "Level crossing with several tracks",
+    "titleNl": "Overweg met twee of meer sporen",
+    "explanation": "This sign identifies a level crossing with two or more railway tracks.",
+    "explanationNl": "A47. Overweg voor twee of meer sporen.",
+    "remember": "The extra cross-piece means more than one track.",
+    "rememberNl": "Het extra kruisstuk betekent meer dan één spoor.",
+    "lessonIds": [
+      22
+    ],
+    "keywords": [
+      "A47",
+      "railway",
+      "level crossing",
+      "multiple tracks",
+      "overweg",
+      "sporen"
+    ]
+  },
+  {
+    "id": "wv-67-67-2-4bd27eb680",
+    "title": "Route of the priority road",
+    "titleNl": "Tracé van de voorrangsweg",
+    "explanation": "A supplementary plate can accompany B1, B3, B5, B7 or B15 to show the route on which drivers have priority at the next junction. It can also accompany B9 when that sign is placed before or at the junction.",
+    "explanationNl": "67.2. Een onderbord van volgend model mag de verkeersborden B1, B3, B5, B7 en B15 aanvullen om het tracé van de weg aan te duiden waarop de bestuurders aan het volgend kruispunt voorrang hebben.\nWanneer het verkeersbord B9 voor of op het kruispunt geplaatst is, mag het eveneens met dit onderbord aangevuld worden.",
+    "remember": "The priority route can bend through the junction.",
+    "rememberNl": "De voorrangsweg kan door het kruispunt buigen.",
+    "lessonIds": [
+      19,
+      20
+    ],
+    "keywords": [
+      "priority route",
+      "junction",
+      "voorrangsweg",
+      "tracé",
+      "onderbord"
+    ]
+  },
+  {
+    "id": "wv-67-b3",
+    "title": "Give-way sign ahead",
+    "titleNl": "Voorrangsbord B1 aangekondigd",
+    "explanation": "A B1 give-way sign is ahead, at approximately the distance indicated. This is an advance warning of the give-way sign.",
+    "explanationNl": "B3. Verkeersbord dat het verkeersbord B1 aankondigt op de bij benadering aangeduide afstand.",
+    "remember": "The stated distance leads to B1.",
+    "rememberNl": "De vermelde afstand leidt naar B1.",
+    "lessonIds": [
+      19
+    ],
+    "keywords": [
+      "B3",
+      "B1",
+      "give way",
+      "advance warning",
+      "voorrang"
+    ]
+  },
+  {
+    "id": "wv-67-b7",
+    "title": "Stop sign ahead",
+    "titleNl": "Stopbord B5 aangekondigd",
+    "explanation": "A B5 stop sign is ahead, at approximately the distance indicated. This is an advance warning of the stop sign.",
+    "explanationNl": "B7. Verkeersbord dat het verkeersbord B5 aankondigt op de bij benadering aangeduide afstand.",
+    "remember": "The stated distance leads to B5.",
+    "rememberNl": "De vermelde afstand leidt naar B5.",
+    "lessonIds": [
+      19
+    ],
+    "keywords": [
+      "B7",
+      "B5",
+      "stop",
+      "advance warning",
+      "aankondiging"
+    ]
+  },
+  {
+    "id": "wv-67-b13",
+    "title": "End of priority road ahead",
+    "titleNl": "Einde van de voorrangsweg aangekondigd",
+    "explanation": "A B11 end-of-priority-road sign is ahead, at approximately the distance indicated.",
+    "explanationNl": "B13. Verkeersbord dat het verkeersbord B11 aankondigt op de bij benadering aangeduide afstand.",
+    "remember": "The priority road ends at the approaching B11 sign.",
+    "rememberNl": "De voorrangsweg eindigt bij het naderende bord B11.",
+    "lessonIds": [
+      19,
+      20
+    ],
+    "keywords": [
+      "B13",
+      "B11",
+      "priority road ends",
+      "voorrangsweg"
+    ]
+  },
+  {
+    "id": "wv-67-67-4-1-d7d5449ced",
+    "title": "Cycles and mopeds from both directions",
+    "titleNl": "Fietsers en bromfietsers uit beide richtingen",
+    "explanation": "B1, B5 or B17 can have an M9 or M10 supplementary plate showing that cyclists and riders of two-wheeled mopeds travel in both directions on the crossing road you are about to enter.",
+    "explanationNl": "67.4.1° Een onderbord van het model M9 of M10 bedoeld in artikel 65.2. mag de verkeersborden B1, B5 en B17 aanvullen om aan te duiden dat fietsers en bestuurders van tweewielige bromfietsen in de twee rijrichtingen rijden op de dwarslopende openbare weg die men gaat oprijden.",
+    "remember": "Look for the indicated road users in both directions.",
+    "rememberNl": "Let op de aangeduide weggebruikers uit beide richtingen.",
+    "lessonIds": [
+      3,
+      19,
+      20
+    ],
+    "keywords": [
+      "M9",
+      "M10",
+      "B1",
+      "B5",
+      "B17",
+      "two way",
+      "fietsers",
+      "bromfietsers"
+    ]
+  },
+  {
+    "id": "wv-67-67-4-2-d7d5449ced",
+    "title": "Priority sign applying to cycles or mopeds",
+    "titleNl": "Voorrangsbord voor fietsers of bromfietsers",
+    "explanation": "An M1 or M8 supplementary plate can limit B1 or B5 to cyclists, or to cyclists and riders of two-wheeled mopeds, as shown by the plate.",
+    "explanationNl": "67.4.2° Een onderbord van het model M1 of M8 bedoeld in artikel 65.2. mag de verkeersborden B1 en B5 aanvullen wanneer die verkeersborden alleen betrekking hebben op de fietsers of op fietsers en bestuurders van tweewielige bromfietsen.",
+    "remember": "The supplementary symbols identify who must obey the sign.",
+    "rememberNl": "De symbolen op het onderbord duiden aan voor wie het bord geldt.",
+    "lessonIds": [
+      3,
+      19
+    ],
+    "keywords": [
+      "M1",
+      "M8",
+      "B1",
+      "B5",
+      "cyclists",
+      "mopeds",
+      "fietsers",
+      "bromfietsers"
+    ]
+  },
+  {
+    "id": "wv-68-c6",
+    "title": "No entry for the indicated off-road quad vehicles",
+    "titleNl": "Toegang verboden voor aangeduide terreinvoertuigen",
+    "explanation": "Entry is prohibited for four-wheeled motor vehicles built for off-road use, with open bodywork, motorcycle-style handlebars and a saddle.",
+    "explanationNl": "C6. Verboden toegang voor bestuurders van motorvoertuigen met vier wielen, geconstrueerd voor onverhard terrein, met een open carrosserie, een stuur als op een motorfiets en een zadel.",
+    "remember": "The restriction describes a particular type of quad vehicle.",
+    "rememberNl": "Het verbod beschrijft een bepaald type vierwielig terreinvoertuig.",
+    "lessonIds": [
+      23
+    ],
+    "keywords": [
+      "C6",
+      "quad",
+      "ATV",
+      "off road",
+      "terreinvoertuig"
+    ]
+  },
+  {
+    "id": "wv-68-c7",
+    "title": "No entry for motorcycles",
+    "titleNl": "Toegang verboden voor motorfietsen",
+    "explanation": "Motorcycle riders may not enter beyond this sign.",
+    "explanationNl": "C7. Verboden toegang voor bestuurders van motorfietsen.",
+    "remember": "The motorcycle symbol identifies the prohibited vehicle category.",
+    "rememberNl": "Het motorfietssymbool duidt de verboden voertuigcategorie aan.",
+    "lessonIds": [
+      23
+    ],
+    "keywords": [
+      "C7",
+      "motorcycle",
+      "motorbike",
+      "motorfiets"
+    ]
+  },
+  {
+    "id": "wv-68-c9",
+    "title": "No entry for mopeds",
+    "titleNl": "Toegang verboden voor bromfietsen",
+    "explanation": "Moped riders may not enter beyond this sign.",
+    "explanationNl": "C9. Verboden toegang voor bestuurders van bromfietsen.",
+    "remember": "This restriction concerns mopeds.",
+    "rememberNl": "Dit verbod betreft bromfietsen.",
+    "lessonIds": [
+      23
+    ],
+    "keywords": [
+      "C9",
+      "moped",
+      "bromfiets"
+    ]
+  },
+  {
+    "id": "wv-68-c11",
+    "title": "No entry for cycles",
+    "titleNl": "Toegang verboden voor rijwielen",
+    "explanation": "Riders of cycles may not enter beyond this sign.",
+    "explanationNl": "C11. Verboden toegang voor bestuurders van rijwielen.",
+    "remember": "The cycle symbol identifies the prohibited road users.",
+    "rememberNl": "Het fietssymbool duidt de verboden weggebruikers aan.",
+    "lessonIds": [
+      23,
+      3
+    ],
+    "keywords": [
+      "C11",
+      "cycle",
+      "bicycle",
+      "rijwiel",
+      "fiets"
+    ]
+  },
+  {
+    "id": "wv-68-c13",
+    "title": "No entry for animal-drawn vehicles",
+    "titleNl": "Toegang verboden voor gespannen",
+    "explanation": "Drivers of animal-drawn vehicles may not enter beyond this sign.",
+    "explanationNl": "C13. Verboden toegang voor bestuurders van gespannen.",
+    "remember": "A drawn carriage is different from a horse rider.",
+    "rememberNl": "Een gespan is iets anders dan een ruiter.",
+    "lessonIds": [
+      23
+    ],
+    "keywords": [
+      "C13",
+      "animal drawn",
+      "carriage",
+      "horse",
+      "gespan"
+    ]
+  },
+  {
+    "id": "wv-68-c15",
+    "title": "No entry for horse riders",
+    "titleNl": "Toegang verboden voor ruiters",
+    "explanation": "Horse riders may not enter beyond this sign.",
+    "explanationNl": "C15. Verboden toegang voor ruiters.",
+    "remember": "The rider symbol concerns people riding horses.",
+    "rememberNl": "Het ruitersymbool betreft mensen te paard.",
+    "lessonIds": [
+      23
+    ],
+    "keywords": [
+      "C15",
+      "horse rider",
+      "equestrian",
+      "ruiter"
+    ]
+  },
+  {
+    "id": "wv-68-c17",
+    "title": "No entry for handcarts",
+    "titleNl": "Toegang verboden voor handkarren",
+    "explanation": "People driving handcarts may not enter beyond this sign.",
+    "explanationNl": "C17. Verboden toegang voor bestuurders van handkarren.",
+    "remember": "The handcart symbol identifies the restricted category.",
+    "rememberNl": "Het handkarsymbool duidt de verboden categorie aan.",
+    "lessonIds": [
+      23
+    ],
+    "keywords": [
+      "C17",
+      "handcart",
+      "cart",
+      "handkar"
+    ]
+  },
+  {
+    "id": "wv-68-c19",
+    "title": "No entry for pedestrians",
+    "titleNl": "Toegang verboden voor voetgangers",
+    "explanation": "Pedestrians may not enter beyond this sign.",
+    "explanationNl": "C19. Verboden toegang voor voetgangers.",
+    "remember": "This red-bordered sign prohibits pedestrian access.",
+    "rememberNl": "Dit bord met rode rand verbiedt toegang voor voetgangers.",
+    "lessonIds": [
+      7,
+      23
+    ],
+    "keywords": [
+      "C19",
+      "pedestrian",
+      "walking",
+      "voetganger"
+    ]
+  },
+  {
+    "id": "wv-68-c22",
+    "title": "No entry for coaches",
+    "titleNl": "Toegang verboden voor autocars",
+    "explanation": "Drivers of coaches may not enter beyond this sign.",
+    "explanationNl": "C22. Verboden toegang voor bestuurders van autocars.",
+    "remember": "The coach symbol identifies the prohibited vehicle category.",
+    "rememberNl": "Het autocarsymbool duidt de verboden voertuigcategorie aan.",
+    "lessonIds": [
+      23,
+      22
+    ],
+    "keywords": [
+      "C22",
+      "coach",
+      "autocar"
+    ]
+  },
+  {
+    "id": "wv-68-c24a",
+    "title": "No entry for specified dangerous-goods transport",
+    "titleNl": "Toegang verboden voor bepaald vervoer van gevaarlijke goederen",
+    "explanation": "Entry is prohibited for vehicles carrying the dangerous goods specified by the ministers responsible for dangerous-goods transport. A B, C, D or E supplementary plate limits the restriction to dangerous-goods vehicles prohibited from entering tunnels of that ADR category.",
+    "explanationNl": "C24a. Verboden toegang voor bestuurders van voertuigen die de gevaarlijke goederen, bepaald door de voor vervoer van gevaarlijke goederen bevoegde Ministers, vervoeren.\nEen onderbord met vermelding van de letter B, C, D of E duidt aan dat het verbod geldt voor alle voertuigen die gevaarlijke goederen vervoeren waarvoor de toegang tot wegtunnels van respectievelijk categorie B, C, D of E verboden is, zoals deze categorieën voorzien zijn in artikel 1.9.5.2 van bijlage A van het Europees verdrag betreffende het internationaal vervoer van gevaarlijke goederen over de weg (ADR), ondertekend te Genève op 30 september 1957.",
+    "remember": "A letter plate identifies the relevant ADR tunnel category.",
+    "rememberNl": "Een letter op het onderbord duidt de betrokken ADR-tunnelcategorie aan.",
+    "lessonIds": [
+      23,
+      10
+    ],
+    "keywords": [
+      "C24a",
+      "ADR",
+      "dangerous goods",
+      "tunnel",
+      "gevaarlijke goederen"
+    ]
+  },
+  {
+    "id": "wv-68-c24b",
+    "title": "No entry for specified flammable or explosive goods",
+    "titleNl": "Toegang verboden voor bepaalde brandbare of ontplofbare stoffen",
+    "explanation": "Entry is prohibited for vehicles carrying the dangerous flammable or explosive substances specified by the ministers responsible for dangerous-goods transport.",
+    "explanationNl": "C24b. Verboden toegang voor bestuurders van voertuigen die de gevaarlijke ontvlambare of ontplofbare stoffen, bepaald door de voor vervoer van gevaarlijke goederen bevoegde Ministers, vervoeren.",
+    "remember": "This version concerns flammable or explosive dangerous substances.",
+    "rememberNl": "Deze versie betreft gevaarlijke brandbare of ontplofbare stoffen.",
+    "lessonIds": [
+      23,
+      10
+    ],
+    "keywords": [
+      "C24b",
+      "flammable",
+      "explosive",
+      "dangerous goods",
+      "brandbaar",
+      "ontplofbaar"
+    ]
+  },
+  {
+    "id": "wv-68-c24c",
+    "title": "No entry for specified polluting substances",
+    "titleNl": "Toegang verboden voor bepaalde verontreinigende stoffen",
+    "explanation": "Entry is prohibited for vehicles carrying the dangerous polluting substances specified by the ministers responsible for dangerous-goods transport.",
+    "explanationNl": "C24c. Verboden toegang voor bestuurders van voertuigen die de gevaarlijke verontreinigende stoffen, bepaald door de voor vervoer van gevaarlijke goederen bevoegde Ministers, vervoeren.",
+    "remember": "This version concerns dangerous substances that cause pollution.",
+    "rememberNl": "Deze versie betreft gevaarlijke verontreinigende stoffen.",
+    "lessonIds": [
+      23,
+      10
+    ],
+    "keywords": [
+      "C24c",
+      "polluting",
+      "dangerous goods",
+      "verontreinigend"
+    ]
+  },
+  {
+    "id": "wv-68-c41",
+    "title": "End of the C39 overtaking restriction",
+    "titleNl": "Einde van het inhaalverbod van C39",
+    "explanation": "This sign ends the overtaking prohibition imposed by C39, the sign restricting overtaking by heavier goods transport.",
+    "explanationNl": "C41. Einde van het verbod opgelegd door het verkeersbord C39.",
+    "remember": "C41 ends the particular restriction introduced by C39.",
+    "rememberNl": "C41 beëindigt het specifieke verbod van C39.",
+    "lessonIds": [
+      16,
+      9
+    ],
+    "keywords": [
+      "C41",
+      "C39",
+      "overtaking ends",
+      "inhaalverbod"
+    ]
+  },
+  {
+    "id": "wv-68-c47",
+    "title": "Stop at the toll post",
+    "titleNl": "Stoppen aan de tolpost",
+    "explanation": "You must stop before passing the toll post. The inscription may use the word Taks instead of the toll wording.",
+    "explanationNl": "C47. Tolpost.\nVerbod voorbij te rijden zonder te stoppen.\nHet opschrift mag vervangen worden door het woord \"Taks\".",
+    "remember": "Passing without stopping is prohibited.",
+    "rememberNl": "Voorbijrijden zonder te stoppen is verboden.",
+    "lessonIds": [
+      6,
+      23
+    ],
+    "keywords": [
+      "C47",
+      "toll",
+      "tax",
+      "stop",
+      "tolpost",
+      "taks"
+    ]
+  },
+  {
+    "id": "wv-69-d4",
+    "title": "Mandatory route for dangerous-goods vehicles",
+    "titleNl": "Verplichte richting voor gevaarlijke goederen",
+    "explanation": "Vehicles carrying dangerous goods must follow the arrow. Its direction depends on the location. A B, C, D or E supplementary plate limits the obligation to dangerous-goods vehicles prohibited from entering tunnels of that ADR category.",
+    "explanationNl": "D4. Verplichting voor voertuigen die gevaarlijke goederen vervoeren om de door de pijl aangeduide richting te volgen.\nDe plaatsgesteldheid bepaalt de stand van de pijl.\nEen onderbord met vermelding van de letter B, C, D of E duidt erop dat de verplichting geldt voor voertuigen die gevaarlijke goederen vervoeren en waarvoor de toegang tot wegtunnels van respectievelijk categorie B, C, D of E verboden is, zoals deze categorieën voorzien zijn in artikel 1.9.5.2 van bijlage A van het Europees verdrag betreffende het internationaal vervoer van gevaarlijke goederen over de weg (ADR.), ondertekend te Genève op 30 september 1957.",
+    "remember": "The arrow gives the route; a letter can limit which transports must follow it.",
+    "rememberNl": "De pijl geeft de route; een letter kan bepalen welk vervoer ze moet volgen.",
+    "lessonIds": [
+      24,
+      10
+    ],
+    "keywords": [
+      "D4",
+      "ADR",
+      "dangerous goods",
+      "mandatory route",
+      "gevaarlijke goederen"
+    ]
+  },
+  {
+    "id": "wv-69-d11",
+    "title": "Mandatory path for pedestrians",
+    "titleNl": "Verplichte weg voor voetgangers",
+    "explanation": "This sign identifies a path that pedestrians must use.",
+    "explanationNl": "D11. Verplichte weg voor voetgangers.",
+    "remember": "A blue pedestrian sign indicates a mandatory path.",
+    "rememberNl": "Een blauw voetgangersbord duidt een verplichte weg aan.",
+    "lessonIds": [
+      7,
+      24
+    ],
+    "keywords": [
+      "D11",
+      "pedestrian path",
+      "voetgangers"
+    ]
+  },
+  {
+    "id": "wv-69-d13",
+    "title": "Mandatory path for horse riders",
+    "titleNl": "Verplichte weg voor ruiters",
+    "explanation": "This sign identifies a path that horse riders must use.",
+    "explanationNl": "D13. Verplichte weg voor ruiters.",
+    "remember": "A blue rider sign indicates a mandatory path for riders.",
+    "rememberNl": "Een blauw ruiterbord duidt een verplichte weg voor ruiters aan.",
+    "lessonIds": [
+      24
+    ],
+    "keywords": [
+      "D13",
+      "horse riders",
+      "equestrian path",
+      "ruiters"
+    ]
+  },
+  {
+    "id": "wv-70-70-2-1-7e9a38029f",
+    "title": "Stopping, parking and alternating-parking signs",
+    "titleNl": "Borden voor stilstaan, parkeren en beurtelings parkeren",
+    "explanation": "E1 prohibits parking; E3 prohibits stopping and parking. An inscription can limit the prohibition to specified times, days or vehicle categories. E5 prohibits parking from the 1st through the 15th of the month; E7 from the 16th through the end. Change sides on the last day of each period between 19:30 and 20:00. A disc plate requires a parking disc on the permitted side and can exempt holders of a resident card. A betalend plate requires use of the paid-parking card and carries the stated resident exemption.",
+    "explanationNl": "70.2.1. Verkeersborden voor parkeer- en stilstandverbod, verkeersborden voor beurtelings parkeren en verkeersborden die het parkeren toelaten of regelen.\n1° Verkeersborden voor parkeer- en stilstandverbod.\nE1. Parkeerverbod.\nE3. Stilstaan en parkeren verboden\nEen opschrift mag de periode aanduiden tijdens dewelke het verbod geldt.\nVb.\n- van 7 tot 19 u\n- van maandag tot vrijdag\n- van 7 tot 19 u\nvan maandag tot vrijdag\nEen opschrift of een symbool voorzien in artikel 65.2, tweede lid, 70.2.1, 3° en 72.6, mag de categorie van voertuigen aanduiden waarvoor het verbod geldt.\n2° Verkeersborden voor beurtelings parkeren.\nE5. Parkeerverbod van de 1e tot de 15e van de maand\nE7. Parkeerverbod van de 16e tot het einde van de maand\na) Het veranderen van kant moet gebeuren op de laatste dag van elke periode tussen 19 u 30 en 20 u.\nb) Een onderbord waarbij de parkeerschijf is afgebeeld, duidt aan dat de parkeertijd beperkt is langs de kant waar het parkeren toegelaten is, en dat de schijf moet gebruikt worden.\nHet onderbord mag worden aangevuld met de vermelding \"uitgezonderd bewoners\" voor de personen die in het bezit zijn van de bewonerskaart bedoeld in artikel 27.1.4.\nEen onderbord met de vermelding \"betalend\" duidt aan dat de bestuurder de betaalparkeerkaart moet gebruiken.\nDe vermelding \"betalend\" wordt aangevuld met de vermelding \"uitgezonderd bewoners\" voor de personen die in het bezit zijn van de bewonerskaart bedoeld in artikel 27.1.4.\n3° Verkeersborden die het parkeren toelaten of regelen.",
+    "remember": "E1 bans parking; E3 also bans stopping. E5 and E7 divide the month.",
+    "rememberNl": "E1 verbiedt parkeren; E3 ook stilstaan. E5 en E7 verdelen de maand.",
+    "lessonIds": [
+      25,
+      26,
+      27
+    ],
+    "keywords": [
+      "E1",
+      "E3",
+      "E5",
+      "E7",
+      "alternating parking",
+      "beurtelings parkeren",
+      "disc",
+      "betalend"
+    ]
+  },
+  {
+    "id": "wv-70-e9c",
+    "title": "Parking for goods vans and lorries only",
+    "titleNl": "Parkeren uitsluitend voor lichte vrachtauto's en vrachtauto's",
+    "explanation": "Parking is reserved exclusively for light goods vehicles and lorries.",
+    "explanationNl": "E9c. Parkeren uitsluitend voor lichte vrachtauto’s en vrachtauto’s.",
+    "remember": "A passenger car is not the category shown here.",
+    "rememberNl": "Een personenauto behoort niet tot de hier aangeduide categorie.",
+    "lessonIds": [
+      26,
+      9
+    ],
+    "keywords": [
+      "E9c",
+      "goods van",
+      "lorry",
+      "truck",
+      "vrachtauto"
+    ]
+  },
+  {
+    "id": "wv-70-e9d",
+    "title": "Parking for coaches only",
+    "titleNl": "Parkeren uitsluitend voor autocars",
+    "explanation": "Parking is reserved exclusively for coaches.",
+    "explanationNl": "E9d. Parkeren uitsluitend voor autocars.",
+    "remember": "The coach symbol reserves the parking for that category.",
+    "rememberNl": "Het autocarsymbool reserveert de parkeerplaats voor die categorie.",
+    "lessonIds": [
+      26
+    ],
+    "keywords": [
+      "E9d",
+      "coach parking",
+      "autocar"
+    ]
+  },
+  {
+    "id": "wv-70-e9e",
+    "title": "Park wholly on the verge or pavement",
+    "titleNl": "Verplicht parkeren op de berm of het trottoir",
+    "explanation": "Parking must take place on the verge or pavement, as indicated by the illustration.",
+    "explanationNl": "E9e. Verplicht parkeren op de berm of op het trottoir.",
+    "remember": "This version places the vehicle wholly off the carriageway.",
+    "rememberNl": "Deze versie plaatst het voertuig volledig buiten de rijbaan.",
+    "lessonIds": [
+      25,
+      26
+    ],
+    "keywords": [
+      "E9e",
+      "verge",
+      "pavement",
+      "sidewalk",
+      "berm",
+      "trottoir"
+    ]
+  },
+  {
+    "id": "wv-70-e9f",
+    "title": "Park partly on the verge or pavement",
+    "titleNl": "Verplicht deels parkeren op de berm of het trottoir",
+    "explanation": "Parking must take place partly on the verge or pavement, as indicated by the illustration.",
+    "explanationNl": "E9f. Verplicht parkeren deels op de berm of op het trottoir.",
+    "remember": "This version shows only part of the vehicle off the carriageway.",
+    "rememberNl": "Deze versie toont slechts een deel van het voertuig buiten de rijbaan.",
+    "lessonIds": [
+      25,
+      26
+    ],
+    "keywords": [
+      "E9f",
+      "partly",
+      "verge",
+      "pavement",
+      "berm",
+      "trottoir"
+    ]
+  },
+  {
+    "id": "wv-70-e9g",
+    "title": "Park on the carriageway",
+    "titleNl": "Verplicht parkeren op de rijbaan",
+    "explanation": "Parking must take place on the carriageway, as indicated by the illustration.",
+    "explanationNl": "E9g. Verplicht parkeren op de rijbaan.",
+    "remember": "This version places the vehicle on the carriageway.",
+    "rememberNl": "Deze versie plaatst het voertuig op de rijbaan.",
+    "lessonIds": [
+      25,
+      26
+    ],
+    "keywords": [
+      "E9g",
+      "carriageway parking",
+      "rijbaan"
+    ]
+  },
+  {
+    "id": "wv-70-e9h",
+    "title": "Parking for motorhomes only",
+    "titleNl": "Parkeren uitsluitend voor kampeerauto's",
+    "explanation": "Parking is reserved exclusively for motorhomes.",
+    "explanationNl": "E9h. Parkeren uitsluitend voor kampeerauto's.",
+    "remember": "The motorhome symbol identifies the reserved category.",
+    "rememberNl": "Het kampeerautosymbool duidt de voorbehouden categorie aan.",
+    "lessonIds": [
+      26
+    ],
+    "keywords": [
+      "E9h",
+      "motorhome",
+      "camper",
+      "kampeerauto"
+    ]
+  },
+  {
+    "id": "wv-70-e9i",
+    "title": "Parking for motorcycles only",
+    "titleNl": "Parkeren uitsluitend voor motorfietsen",
+    "explanation": "Parking is reserved exclusively for motorcycles.",
+    "explanationNl": "E9i. Parkeren uitsluitend voor motorfietsen.",
+    "remember": "A motorcycle symbol reserves the parking for motorcycles.",
+    "rememberNl": "Een motorfietssymbool reserveert de parkeerplaats voor motorfietsen.",
+    "lessonIds": [
+      26
+    ],
+    "keywords": [
+      "E9i",
+      "motorcycle parking",
+      "motorfiets"
+    ]
+  },
+  {
+    "id": "wv-70-e9j",
+    "title": "Different parking categories at different times",
+    "titleNl": "Andere parkeercategorieën naargelang het tijdstip",
+    "explanation": "E9j specifies the vehicle category or particular parking arrangement and the times for which it applies; the text or symbol can also appear on a supplementary plate. In the illustrated example, parking is reserved for bicycles from 07:30 to 18:00 and for motorcycles, passenger cars, dual-purpose cars and minibuses from 18:00 to 07:30.",
+    "explanationNl": "Voorbeeld:\nE9j. Parkeren voorbehouden voor fietsen van 7u30 tot 18u00 en voor motorfietsen, personenauto’s, auto’s voor dubbel gebruik en minibussen van 18u00 tot 7u30.\nEen opschrift of een symbool voorzien in artikel 70.2.1, 3° en 72.6, duidt de categorie van voertuigen of de specifieke parkeerregeling aan.\nEen opschrift duidt de tijdspanne van het voorbehouden parkeren of van de specifieke parkeerregeling aan.\nHet opschrift of het symbool mag ook op een onderbord worden afgebeeld.",
+    "remember": "The example changes the permitted category at 18:00 and 07:30.",
+    "rememberNl": "In het voorbeeld verandert de toegelaten categorie om 18.00 en 7.30 uur.",
+    "lessonIds": [
+      26,
+      27
+    ],
+    "keywords": [
+      "E9j",
+      "time",
+      "reserved parking",
+      "bicycle",
+      "tijd",
+      "voorbehouden"
+    ]
+  },
+  {
+    "id": "wv-70-70-2-1-f0a885dedc",
+    "title": "Parking limits, reserved categories and disc plates",
+    "titleNl": "Parkeerbeperkingen, voorbehouden categorieën en parkeerschijven",
+    "explanation": "An inscription can specify a maximum parking duration, a restriction applying at certain times, or a reserved vehicle category, such as taxis. A weight limit refers to maximum authorised mass. A parking-disc plate means parking time is limited and a disc must be used; a resident-card exemption can be stated. The disc symbol can also appear directly on E9a.",
+    "explanationNl": "a) Een opschrift kan aanduiden :\n* de maximumduur van het toegelaten of voorbehouden parkeren.\nvb. - 30 min.\n- van 9 tot 12 u\n* een parkeerbeperking.\nvb. - uitgezonderd maandag van 7 tot 19 u.\n* de categorie van voertuigen voor dewelke het parkeren voorbehouden is.\nvb. - Taxi's\n- 5 t. max\nDe aanduiding van een gewichtsbeperking heeft betrekking op de maximale toegelaten massa.\nb) Een onderbord waarop de parkeerschijf is afgebeeld, duidt aan dat de parkeertijd beperkt is en dat de schijf moet gebruikt worden.\nHet onderbord mag worden aangevuld met de vermelding \"uitgezonderd bewoners\" voor de personen die in het bezit zijn van de bewonerskaart bedoeld in artikel 27.1.4.\nDe parkeerschijf mag op het verkeersbord E9a afgebeeld worden.",
+    "remember": "A parking weight limit refers to maximum authorised mass.",
+    "rememberNl": "Een gewichtsgrens bij parkeren heeft betrekking op de maximale toegelaten massa.",
+    "lessonIds": [
+      26,
+      27,
+      9
+    ],
+    "keywords": [
+      "parking duration",
+      "taxi",
+      "MAM",
+      "disc",
+      "parkeerduur",
+      "parkeerschijf"
+    ]
+  },
+  {
+    "id": "wv-70-70-2-1-3-c-36f9dea422",
+    "title": "Parking reserved for people with disabilities",
+    "titleNl": "Parkeren voorbehouden voor personen met een handicap",
+    "explanation": "The disability symbol reserves parking for vehicles used by people with disabilities. It can appear on a supplementary plate or directly on E9a.",
+    "explanationNl": "c) Een onderbord waarop het hiernavolgend symbool is afgebeeld, duidt aan dat het parkeren voorbehouden is voor voertuigen die gebruikt worden door personen met een handicap.\nHet symbool mag op het verkeersbord E9a afgebeeld worden.",
+    "remember": "The symbol reserves the parking for vehicles used by people with disabilities.",
+    "rememberNl": "Het symbool reserveert parkeren voor voertuigen gebruikt door personen met een handicap.",
+    "lessonIds": [
+      26,
+      27
+    ],
+    "keywords": [
+      "accessible parking",
+      "disability",
+      "handicap",
+      "E9a"
+    ]
+  },
+  {
+    "id": "wv-70-70-2-1-3-d-b7fa5db894",
+    "title": "Parking-card reservations and ticket parking",
+    "titleNl": "Parkeerkaarten en parkeren met een ticket",
+    "explanation": "A plate reading parkeerkaart, bewoners or autodelen reserves parking for vehicles displaying the corresponding municipal parking card, resident card or car-sharing parking card inside the windscreen, or at the front of a vehicle without a windscreen. The reservation can apply during stated periods. A ticket plate permits parking only under the operating conditions of the ticket-issuing parking meter.",
+    "explanationNl": "d) een onderbord met de vermelding \"parkeerkaart\", \"bewoners\" of \"autodelen\" duidt aan dat het parkeren voorbehouden is voor voertuigen waarop op de binnenkant van de voorruit of, als er geen voorruit is, op het voorste gedeelte van het voertuig, respectievelijk de gemeentelijke parkeerkaart, de bewonerskaart of de parkeerkaart voor autodelen is aangebracht.\nDeze vermelding mag aangevuld worden met de aanduiding van de periode tijdens dewelke het parkeren voorbehouden is.\ne) een onderbord met de vermelding \"ticket\" duidt een geheel van parkeerplaatsen aan waarop het parkeren slechts toegelaten is volgens de gebruiksmodaliteiten van een ticket afleverende parkeermeter.",
+    "remember": "The words identify the required card or ticket arrangement.",
+    "rememberNl": "De woorden duiden de vereiste kaart of ticketregeling aan.",
+    "lessonIds": [
+      26,
+      27
+    ],
+    "keywords": [
+      "parking card",
+      "resident",
+      "car sharing",
+      "ticket",
+      "bewoners",
+      "autodelen",
+      "parkeerkaart"
+    ]
+  },
+  {
+    "id": "wv-70-70-2-1-3-f-a1fa427ca4",
+    "title": "Parking plates for cycles, charging and loading",
+    "titleNl": "Onderborden voor fietsen, laden en lossen",
+    "explanation": "M1, M8 and M19–M24 plates identify places where the indicated cycles, personal mobility devices and two-wheeled mopeds, shared or otherwise, may be left. Betalend means paid parking under article 27.3; a resident-card exemption may be stated. The electric-vehicle symbol reserves parking for electric or hybrid electric vehicles: at a public charging facility they must be connected to it. One or more vehicle categories may be added, and the symbol may appear directly on an E9 sign. M19 reserves parking for speed pedelecs; M20 for bicycles and speed pedelecs. The loading symbol reserves the place for loading and unloading goods.",
+    "explanationNl": "f) een onderbord van het model M1, M8 en M19 tot M24, bedoeld in artikel 65.2, geeft, naargelang het geval, de plaatsen aan waar fietsen, voortbewegingstoestellen en tweewielige bromfietsen, gedeeld of niet, mogen geplaatst worden.\ng) een onderbord met de vermelding \"betalend\" duidt een geheel van parkeerplaatsen aan waar het parkeren geschiedt overeenkomstig de bepalingen van artikel 27.3.\nDe vermelding \"betalend\" mag aangevuld worden met de vermelding \"uitgezonderd bewoners\" voor de personen die in het bezit zijn van de bewonerskaart bedoeld in artikel 27.1.4.\nh) Een onderbord waarop het hiernavolgend symbool is afgebeeld, duidt aan dat het parkeren voorbehouden is voor elektrische of hybride elektrische voertuigen.\nElektrische of hybride elektrische voertuigen. Op plaatsen voorzien van een publieke laadinfrastructuur, moeten de elektrische of hybride elektrische voertuigen geconnecteerd zijn met die laadinfrastructuur.\nDe categorie van voertuigen mag worden afgebeeld op dit onderbord.\nVoorbeeld :\nMeerdere categorieën van voertuigen mogen op dit onderbord worden vermeld.\nHet symbool, met of zonder de categorie of categorieën van voertuigen, mag op het verkeersbord van het type E9 afgebeeld worden.\ni) Het onderbord M19 bedoeld in artikel 65.2, duidt aan dat het parkeren voorbehouden is voor speed pedelecs.\nj) Het onderbord M20 bedoeld in artikel 65.2 duidt aan dat het parkeren voorbehouden is voor fietsen en speed pedelecs.\nk) een onderbord waarop het hiernavolgend symbool is afgebeeld, duidt aan dat de plaats is voorbehouden voor het laden en lossen van goederen.",
+    "remember": "At a public charging place, an eligible vehicle must be connected.",
+    "rememberNl": "Op een publieke laadplaats moet een toegelaten voertuig aangesloten zijn.",
+    "lessonIds": [
+      26,
+      27,
+      3
+    ],
+    "keywords": [
+      "M1",
+      "M8",
+      "M19",
+      "M20",
+      "electric",
+      "charging",
+      "loading",
+      "betalend",
+      "laden",
+      "lossen"
+    ]
+  },
+  {
+    "id": "wv-70-70-2-2-99591ad60b",
+    "title": "Where parking signs and arrow plates apply",
+    "titleNl": "Waar parkeerborden en pijlen gelden",
+    "explanation": "E1, E3, E5, E7 and E9a–E9j apply on the side of the public road where they stand, from the sign to the next junction. E1 and E3 apply on the carriageway and verge; with an M1, M8 or M19–M24 plate they apply on the pavement, except the parking places covered by articles 70.2.1.3.f and 77.5, second paragraph. E5 and E7 apply on the carriageway. Arrow plates identify the start, end, a short stated distance or a repeated rule over a longer distance. If a restriction ends before the next junction, an end sign normally marks it; an end sign is not required for the short-distance plate or where another stopping or parking rule begins. When E9a–E9d or E9h–E9j designate a car park, they apply only within that car park and do not have white plates with black arrows.",
+    "explanationNl": "70.2.2. Geldigheid van de verkeersborden E1, E3, E5, E7 en E9a tot E9j.\n1° De verkeersborden E1, E3, E5, E7 en E9a tot E9j gelden langs de kant van de openbare weg waar zij geplaatst zijn en vanaf het verkeersbord tot het volgende kruispunt.\nDe verkeersborden E1 en E3 gelden op de rijbaan en op de berm. Wanneer deze verkeersborden worden aangevuld met een onderbord van het model M1, M8 en M19 tot M24, bedoeld in artikel 65.2, gelden ze op het trottoir, behalve op de parkeerplaatsen bedoeld in de artikelen 70.2.1., 3°, f) en 77.5, tweede lid.\nDe verkeersborden E5 en E7 gelden op de rijbaan.\nDe verkeersborden E1, E3, E5, E7 en E9a tot E9j worden aangevuld met de hiernavolgende borden:\na) begin van de reglementering b) einde van de reglementering\nWanneer het verbod of de toelating ophoudt vóór het volgend kruispunt, wordt de plaats waar de reglementering eindigt, aangewezen door een verkeersbord gelijkaardig aan het verkeersbord dat het begin aanwijst, aangevuld met bovenaangeduid bord.\nHet einde van de reglementering wordt evenwel niet aangeduid :\n- in het geval voorzien onder c) hierna;\n- wanneer het samenvalt met het begin van een andere reglementering van het stilstaan of het parkeren.\nc) reglementering over een korte afstand\nBovenaangeduid bord vult het verkeersbord aan dat het begin van de reglementering aanwijst en vermeldt de afstand waarover het verbod of de toelating geldt.\nd) reglementering over een lange afstand\nBovenaangeduid bord vult een verkeersbord aan, gelijkaardig aan het verkeersbord dat het begin van de reglementering aanwijst en dat bij wijze van herhaling geplaatst wordt.\n2° In afwijking van de bepalingen onder 1° gelden de verkeersborden E9a tot E9d en E9h tot E9j, die een parking aanduiden, alleen op deze parking.\nZij worden op de meest geschikte plaatsen aangebracht en worden niet aangevuld met witte borden met zwarte pijl.",
+    "remember": "Read the side, the arrow and whether the sign designates a car park.",
+    "rememberNl": "Lees de kant, de pijl en of het bord een parking aanduidt.",
+    "lessonIds": [
+      25,
+      26
+    ],
+    "keywords": [
+      "parking validity",
+      "arrow",
+      "junction",
+      "car park",
+      "pijl",
+      "geldigheid",
+      "kruispunt"
+    ]
+  }
+]

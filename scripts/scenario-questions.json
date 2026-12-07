@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "q106",
+    "lesson": 1,
+    "text": "Two carriageways are separated by a grass strip. Your right-hand carriageway is congested; the left-hand carriageway carries oncoming traffic. No signs authorise an exception. Can you use the empty left-hand carriageway to reach a side road?",
+    "options": [
+      "No, stay on the carriageway allocated to your direction",
+      "Yes, if you leave it before meeting another vehicle",
+      "Yes, because a grass strip is not a continuous white line"
+    ],
+    "answer": 0,
+    "explanation": "On a road with clearly separated carriageways, you must not use the carriageway to your left unless local signs authorise it. An empty opposing carriageway does not create an exception.",
+    "nl": "Twee rijbanen zijn door een grasstrook gescheiden. Op jouw rechterrijbaan staat een file; de linkerrijbaan dient voor tegenliggers. Geen bord laat een uitzondering toe. Mag je de lege linkerrijbaan gebruiken om een zijweg te bereiken?",
+    "nlOptions": [
+      "Nee, blijf op de rijbaan voor jouw rijrichting",
+      "Ja, als je ze verlaat voordat er een tegenligger komt",
+      "Ja, want een grasstrook is geen doorlopende witte lijn"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 9.2",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Using the left-hand separated carriageway contrary to Article 9.2: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q107",
+    "lesson": 1,
+    "text": "Inside a built-up area, an ordinary two-way carriageway has two marked lanes in each direction. You drive a car and the left lane best serves your destination. There are no restrictive lane arrows. Must you always remain in the right lane?",
+    "options": [
+      "Yes, the left lane may only be used while overtaking",
+      "No, you may choose the lane that best serves your destination",
+      "Yes, unless the right lane is completely blocked"
+    ],
+    "answer": 1,
+    "explanation": "Inside a built-up area, a car may choose the lane best suited to its destination on a two-way carriageway with at least four lanes, at least two in each direction. Changing lanes still requires care and giving way.",
+    "nl": "Binnen de bebouwde kom heeft een gewone rijbaan met tweerichtingsverkeer twee gemarkeerde rijstroken per richting. Je rijdt met een auto en de linkerrijstrook past het best bij je bestemming. Er zijn geen beperkende rijstrookpijlen. Moet je altijd rechts blijven?",
+    "nlOptions": [
+      "Ja, de linkerrijstrook mag alleen tijdens het inhalen worden gebruikt",
+      "Nee, je mag de rijstrook kiezen die het best bij je bestemming past",
+      "Ja, tenzij de rechterrijstrook volledig geblokkeerd is"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 9.4 and 12.4",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q108",
+    "lesson": 2,
+    "text": "In very slow traffic, both outer lanes of a three-lane road end just before the middle lane. You are in the middle lane at the narrowing. In what order must you let the waiting drivers merge?",
+    "options": [
+      "First one from the left, then one from the right",
+      "Only the driver who arrived at the narrowing first",
+      "First one from the right, then one from the left"
+    ],
+    "answer": 2,
+    "explanation": "At a narrowing in very slow traffic, zipper merging happens immediately before the narrowing. If lanes on both sides end, the open-lane driver gives way first to one driver from the right and then to one from the left.",
+    "nl": "Bij sterk vertraagd verkeer eindigen de twee buitenste rijstroken van een weg met drie rijstroken vlak voor de middenstrook. Je staat op de middenstrook bij de versmalling. In welke volgorde laat je de wachtende bestuurders invoegen?",
+    "nlOptions": [
+      "Eerst één van links, dan één van rechts",
+      "Alleen de bestuurder die het eerst bij de versmalling aankwam",
+      "Eerst één van rechts, dan één van links"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 12bis",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q109",
+    "lesson": 2,
+    "text": "A lane will end 300 metres ahead. Traffic is very slow, but you decide to move into the next lane now. Does the zipper rule require a driver in that lane to give way to you at this point?",
+    "options": [
+      "No, this early lane change is a manoeuvre and you must give way",
+      "Yes, every lane change before a lane closure has zipper priority",
+      "Yes, once you have switched on your indicator"
+    ],
+    "answer": 0,
+    "explanation": "The zipper obligation applies immediately before the narrowing in very slow traffic. A voluntary lane change well before that point is an ordinary manoeuvre: indicating does not transfer priority.",
+    "nl": "Een rijstrook eindigt driehonderd meter verder. Het verkeer is sterk vertraagd, maar je wilt nu al naar de naastgelegen rijstrook. Verplicht de ritsregel een bestuurder daar om je op deze plaats voorrang te geven?",
+    "nlOptions": [
+      "Nee, deze vroege rijstrookwissel is een manoeuvre en je moet voorrang verlenen",
+      "Ja, elke rijstrookwissel vóór een versmalling heeft ritsvoorrang",
+      "Ja, zodra je de richtingaanwijzer hebt aangezet"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 12.4 and 12bis",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q110",
+    "lesson": 2,
+    "text": "You lawfully crossed a combined broken-and-solid centre marking to overtake, with the broken line initially on your side. After passing, the solid line is now nearest you. May you cross the pair again to return safely to your normal position?",
+    "options": [
+      "No, you must stay on the opposing side until both lines are broken",
+      "Yes, the rule expressly allows returning after that lawful overtaking move",
+      "Only if the overtaken driver signals permission"
+    ],
+    "answer": 1,
+    "explanation": "For combined solid and broken lines, the line on your side normally controls you. A driver who crossed the pair to overtake may cross them again to resume the normal position; the return must still be safe.",
+    "nl": "Je hebt wettig een dubbele middenmarkering met een onderbroken en een doorlopende lijn overschreden om in te halen; eerst lag de onderbroken lijn aan jouw kant. Na het inhalen ligt de doorlopende lijn het dichtst bij je. Mag je beide lijnen opnieuw veilig overschrijden om je normale plaats in te nemen?",
+    "nlOptions": [
+      "Nee, je moet in de tegenrichting blijven tot beide lijnen onderbroken zijn",
+      "Ja, de regel laat terugkeren na die wettige inhaalbeweging uitdrukkelijk toe",
+      "Alleen als de ingehaalde bestuurder toestemming geeft"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 72.4",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q111",
+    "lesson": 3,
+    "text": "You leave a driveway across a two-way cycle path. A cyclist approaches from your left on that path, legally against the adjacent car traffic direction. May you pull out first because the cyclist is not on your right?",
+    "options": [
+      "Yes, priority from the right is the only rule here",
+      "Yes, if you join the road by turning right",
+      "No, give way to the lawful cycle-path user"
+    ],
+    "answer": 2,
+    "explanation": "Leaving a property is a manoeuvre. You must give way to other road users, and crossing a cycle path separately requires giving way to its lawful users. Their direction does not cancel that duty.",
+    "nl": "Je verlaat een oprit en kruist een tweerichtingsfietspad. Een fietser komt van links en rijdt daar wettig tegen de richting van het autoverkeer ernaast in. Mag je eerst vertrekken omdat de fietser niet van rechts komt?",
+    "nlOptions": [
+      "Ja, hier geldt alleen voorrang van rechts",
+      "Ja, als je rechts afslaat om de weg op te rijden",
+      "Nee, verleen voorrang aan de fietser die het fietspad wettig gebruikt"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 12.4 and 12.4bis",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q112",
+    "lesson": 3,
+    "text": "In a two-way cycle zone, a cyclist rides near the middle of the right-hand half of the carriageway. You are driving behind. Must the cyclist move to the kerb so that you can pass?",
+    "options": [
+      "No, the cyclist may use that half and a motor vehicle may not overtake",
+      "Yes, because cyclists in a cycle zone must keep to the kerb",
+      "Yes, if you can leave one metre of lateral clearance"
+    ],
+    "answer": 0,
+    "explanation": "In a two-way cycle zone, cyclists may use the right-hand half of the carriageway. Motor vehicles may enter but may not overtake cyclists. The usual passing clearance does not create an exception.",
+    "nl": "In een fietszone met tweerichtingsverkeer rijdt een fietser ongeveer midden in de rechterhelft van de rijbaan. Je rijdt er met een auto achter. Moet de fietser naar de rand zodat je kunt voorbijrijden?",
+    "nlOptions": [
+      "Nee, de fietser mag die helft gebruiken en een motorvoertuig mag niet inhalen",
+      "Ja, want fietsers moeten in een fietszone aan de rand blijven",
+      "Ja, als je één meter zijdelingse afstand kunt houden"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 22novies",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q113",
+    "lesson": 3,
+    "text": "A red suggested cycle strip forms part of the carriageway. It has neither a D7/D9 sign nor two parallel broken white boundary lines. To meet an oncoming car safely, may you drive over the strip when no cyclist is endangered?",
+    "options": [
+      "No, every red strip is legally reserved for bicycles",
+      "Yes, colour alone does not make this a reserved cycle path",
+      "Only if the oncoming car has a priority sign"
+    ],
+    "answer": 1,
+    "explanation": "A suggested cycle strip remains part of the carriageway. Legal cycle-path status comes from the prescribed signs or markings, not red surfacing alone. You must still leave safe room for vulnerable users.",
+    "nl": "Een rode fietssuggestiestrook maakt deel uit van de rijbaan. Er staat geen D7- of D9-bord en er zijn geen twee evenwijdige onderbroken witte begrenzingslijnen. Mag je de strook gebruiken om veilig een tegenligger te kruisen als je geen fietser in gevaar brengt?",
+    "nlOptions": [
+      "Nee, elke rode strook is wettelijk voorbehouden voor fietsen",
+      "Ja, kleur alleen maakt hiervan geen voorbehouden fietspad",
+      "Alleen als de tegenligger een voorrangsbord heeft"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 2.7, 9.3.1 and 74",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q114",
+    "lesson": 4,
+    "text": "On a motorway, dense traffic is moving at 20 km/h. Your car can normally exceed 70 km/h. Should you force a gap to keep above the usual motorway minimum?",
+    "options": [
+      "Yes, the minimum of 70 km/h applies even in congestion",
+      "Yes, use the shoulder if the traffic lanes are slower",
+      "No, adapt to the traffic and keep a safe following distance"
+    ],
+    "answer": 2,
+    "explanation": "The motorway minimum does not override the duty to adapt speed to traffic and foreseeable hazards. A vehicle capable of 70 km/h may have to travel much more slowly in a queue.",
+    "nl": "Op een autosnelweg rijdt druk verkeer twintig kilometer per uur. Je auto kan normaal meer dan zeventig rijden. Moet je een opening afdwingen om boven de gewone minimumsnelheid te blijven?",
+    "nlOptions": [
+      "Ja, het minimum van zeventig geldt ook in een file",
+      "Ja, gebruik de pechstrook als de rijstroken trager zijn",
+      "Nee, pas je aan het verkeer aan en houd voldoende afstand"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 10.1 and 21.2",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q115",
+    "lesson": 4,
+    "text": "You are in a motorway queue, 200 metres before your exit. The shoulder is empty and no sign opens it as a traffic lane. May you drive along it to reach the exit?",
+    "options": [
+      "No, an ordinary driver may not use the shoulder as a shortcut",
+      "Yes, because you are leaving the motorway rather than overtaking",
+      "Yes, provided you stay below 30 km/h"
+    ],
+    "answer": 0,
+    "explanation": "The shoulder is not an extra exit lane. Article 9.7 permits only specific authorised uses, such as urgent priority vehicles and qualifying recovery operations; a private exit shortcut is not one of them.",
+    "nl": "Je staat in een file op de autosnelweg, tweehonderd meter vóór je afrit. De pechstrook is leeg en geen bord opent ze als rijstrook. Mag je erover rijden om de afrit te bereiken?",
+    "nlOptions": [
+      "Nee, een gewone bestuurder mag de pechstrook niet als sluiproute gebruiken",
+      "Ja, omdat je de autosnelweg verlaat in plaats van inhaalt",
+      "Ja, zolang je onder dertig kilometer per uur blijft"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 9.7",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Driving on the shoulder contrary to Article 9.7: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q116",
+    "lesson": 4,
+    "text": "A friend wants to tow your broken-down car with a tow rope onto the motorway. Both cars could reach 80 km/h. Does that speed capability make the proposed tow lawful?",
+    "options": [
+      "Yes, because both vehicles can reach at least 70 km/h",
+      "No, towing with an emergency or auxiliary coupling is prohibited there",
+      "Yes, if the tow rope is shorter than three metres"
+    ],
+    "answer": 1,
+    "explanation": "Motorway access is prohibited to vehicles towing another vehicle with an emergency or auxiliary coupling, and that form of towing is prohibited on the motorway itself. Speed capability is a separate access condition.",
+    "nl": "Een vriend wil je defecte auto met een sleepkabel de autosnelweg op slepen. Beide auto's zouden tachtig kilometer per uur kunnen halen. Maakt die snelheid deze manier van slepen wettig?",
+    "nlOptions": [
+      "Ja, want beide voertuigen kunnen minstens zeventig halen",
+      "Nee, slepen met een nood- of hulpkoppeling is daar verboden",
+      "Ja, als de sleepkabel korter dan drie meter is"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 21.1 and 21.4.5",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q117",
+    "lesson": 5,
+    "text": "Outside a built-up area in Flanders, you pass an autoweg sign. The road has one lane each way and no speed sign. For an ordinary passenger car, what is the maximum?",
+    "options": [
+      "90 km/h",
+      "120 km/h",
+      "70 km/h"
+    ],
+    "answer": 2,
+    "explanation": "An autoweg sign restricts access but does not by itself set a 120 km/h maximum. With one lane each way outside a built-up area in Flanders, the ordinary-road default is 70 km/h unless signs change it.",
+    "nl": "Buiten de bebouwde kom in Vlaanderen passeer je een autowegbord. De weg heeft één rijstrook per richting en geen snelheidsbord. Wat is de maximumsnelheid voor een gewone personenauto?",
+    "nlOptions": [
+      "Negentig kilometer per uur",
+      "Honderdtwintig kilometer per uur",
+      "Zeventig kilometer per uur"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 11.2 (Vlaams Gewest), 22 and 71.2 F9",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum permitted speed under Article 11.2 (Vlaams Gewest): five-point question under Flemish exam rules"
+  },
+  {
+    "id": "q118",
+    "lesson": 5,
+    "text": "Outside a built-up area in Flanders, a road has two lanes in each direction separated by a physical grass median. You drive an ordinary car without a trailer and no lower limit is signed. What maximum follows from this layout?",
+    "options": [
+      "120 km/h",
+      "70 km/h",
+      "90 km/h"
+    ],
+    "answer": 0,
+    "explanation": "A road with at least two lanes in each direction and physical separation between the directions has a 120 km/h layout exception for an ordinary car. Painted lines alone would not qualify.",
+    "nl": "Buiten de bebouwde kom in Vlaanderen heeft een weg twee rijstroken per richting, gescheiden door een fysieke grasberm. Je rijdt met een gewone auto zonder aanhangwagen en er staat geen lagere limiet. Welke maximumsnelheid geldt door deze aanleg?",
+    "nlOptions": [
+      "Honderdtwintig kilometer per uur",
+      "Zeventig kilometer per uur",
+      "Negentig kilometer per uur"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 11.2.1.b (Vlaams Gewest)",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum permitted speed under Article 11.2.1.b (Vlaams Gewest): five-point question under Flemish exam rules"
+  },
+  {
+    "id": "q119",
+    "lesson": 5,
+    "text": "You cross from Flanders into Wallonia on an ordinary two-way road outside any built-up area. There are no speed or zone signs. What is the default maximum for your ordinary car after crossing the regional boundary?",
+    "options": [
+      "70 km/h",
+      "90 km/h",
+      "50 km/h"
+    ],
+    "answer": 1,
+    "explanation": "On an ordinary road outside a built-up area, Wallonia normally uses 90 km/h while Flanders uses 70 km/h. The regional rule changes at the boundary even without a repeated speed sign.",
+    "nl": "Je rijdt van Vlaanderen naar Wallonië op een gewone tweerichtingsweg buiten elke bebouwde kom. Er zijn geen snelheids- of zoneborden. Wat is na de gewestgrens de gewone maximumsnelheid voor je auto?",
+    "nlOptions": [
+      "Zeventig kilometer per uur",
+      "Negentig kilometer per uur",
+      "Vijftig kilometer per uur"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 11.2.2.b (Waals Gewest)",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum permitted speed under Article 11.2.2.b (Waals Gewest): five-point question under Flemish exam rules"
+  },
+  {
+    "id": "q120",
+    "lesson": 6,
+    "text": "During its signed operating period, a school street is closed to ordinary motor traffic. You live there but have no permit from the road manager. May you drive in simply because you are a resident?",
+    "options": [
+      "Yes, every resident may enter without a permit",
+      "Yes, provided you drive at walking pace",
+      "No, residence alone is not an access exemption"
+    ],
+    "answer": 2,
+    "explanation": "While the school-street restriction applies, access is reserved to the specified users and authorised vehicles. A resident needs the road manager's permit; walking pace is a conduct rule for drivers who are allowed in, not an entry exemption.",
+    "nl": "Tijdens de aangeduide uren is een schoolstraat gesloten voor gewoon motorverkeer. Je woont er maar hebt geen vergunning van de wegbeheerder. Mag je inrijden alleen omdat je er woont?",
+    "nlOptions": [
+      "Ja, elke bewoner mag zonder vergunning inrijden",
+      "Ja, als je stapvoets rijdt",
+      "Nee, er wonen geeft op zichzelf geen toegangsuitzondering"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 22undecies",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q121",
+    "lesson": 6,
+    "text": "In a signed residential zone, children are playing across the full width of the road. You are already below 20 km/h. Is that enough to continue through them?",
+    "options": [
+      "No, give them room and stop if necessary",
+      "Yes, driving below the maximum gives you passage",
+      "Yes, once you briefly sound the horn"
+    ],
+    "answer": 0,
+    "explanation": "Pedestrians may use the full width in a residential or home zone, including for play. Drivers must not endanger or hinder them and must stop when necessary; being below the maximum is not enough.",
+    "nl": "In een aangeduid woonerf spelen kinderen over de volledige breedte van de weg. Je rijdt al trager dan twintig kilometer per uur. Is dat voldoende om tussen hen door te rijden?",
+    "nlOptions": [
+      "Nee, laat hen ruimte en stop zo nodig",
+      "Ja, onder de maximumsnelheid heb je recht op doorgang",
+      "Ja, nadat je kort hebt geclaxonneerd"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 22bis, first paragraph, 2°",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Endangering or hindering pedestrians under Article 22bis first paragraph 2°: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q122",
+    "lesson": 6,
+    "text": "A road in a Flemish built-up area has a 50 km/h limit. Ahead is a raised traffic-calming platform announced by the prescribed A14 and F87 signs. What is the maximum while driving over the platform?",
+    "options": [
+      "50 km/h",
+      "30 km/h",
+      "20 km/h"
+    ],
+    "answer": 1,
+    "explanation": "A properly signed raised traffic-calming device must be approached cautiously and crossed at no more than 30 km/h. The general 50 km/h road limit does not override this specific rule.",
+    "nl": "Op een weg binnen een Vlaamse bebouwde kom geldt vijftig kilometer per uur. Verder ligt een verhoogde inrichting, aangekondigd met de voorgeschreven borden A14 en F87. Wat is de maximumsnelheid op die inrichting?",
+    "nlOptions": [
+      "Vijftig kilometer per uur",
+      "Dertig kilometer per uur",
+      "Twintig kilometer per uur"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 22ter.1.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum permitted speed on a raised traffic-calming device under Article 22ter.1.1: five-point question under Flemish exam rules"
+  },
+  {
+    "id": "q123",
+    "lesson": 7,
+    "text": "Your vehicle light turns green. A pedestrian who started crossing on the pedestrian green is still walking across your lane at a normal pace. What should you do?",
+    "options": [
+      "Drive because the pedestrian's light has now turned red",
+      "Move forward slowly to make the pedestrian hurry",
+      "Wait and let the pedestrian finish crossing safely"
+    ],
+    "answer": 2,
+    "explanation": "Even when your direction receives green, pedestrians who entered the road lawfully must be allowed to finish crossing at a normal pace. The change of signal does not cancel their protection.",
+    "nl": "Je verkeerslicht wordt groen. Een voetganger die bij groen begon over te steken, loopt nog met normale snelheid over jouw rijstrook. Wat doe je?",
+    "nlOptions": [
+      "Rijd door omdat het voetgangerslicht nu rood is",
+      "Rijd langzaam vooruit zodat de voetganger sneller loopt",
+      "Wacht en laat de voetganger veilig verder oversteken"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 40.4.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Failing to let lawful pedestrians finish at a signal-controlled crossing under Article 40.4.1: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q124",
+    "lesson": 7,
+    "text": "A person with a white cane is standing close to the carriageway edge, and their intentions are unclear. There is no zebra crossing. How should you approach?",
+    "options": [
+      "Slow down, use extra caution and be ready to stop",
+      "Keep your speed because no zebra crossing is present",
+      "Sound the horn and maintain speed so your position is clear"
+    ],
+    "answer": 0,
+    "explanation": "Drivers must be especially cautious around blind people with a white or yellow cane, slowing and stopping if necessary. Protection is not limited to marked crossings.",
+    "nl": "Een persoon met een witte stok staat dicht bij de rand van de rijbaan en je weet niet wat die gaat doen. Er is geen zebrapad. Hoe nader je?",
+    "nlOptions": [
+      "Vertraag, wees dubbel voorzichtig en wees bereid te stoppen",
+      "Houd je snelheid aan omdat er geen zebrapad is",
+      "Claxonneer en houd je snelheid aan zodat je positie duidelijk is"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 40.2",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q125",
+    "lesson": 7,
+    "text": "At an unsignalised zebra crossing, a person has dismounted and is walking while pushing a bicycle. They are clearly about to enter the crossing. Do you have to give way?",
+    "options": [
+      "No, anyone accompanied by a bicycle is treated as a cyclist",
+      "Yes, that person is treated as a pedestrian",
+      "Only after the whole bicycle is on the crossing"
+    ],
+    "answer": 1,
+    "explanation": "Someone walking while pushing a bicycle is treated as a pedestrian. At an unsignalised zebra crossing, drivers give way to pedestrians already crossing or about to cross.",
+    "nl": "Aan een zebrapad zonder verkeerslichten is iemand afgestapt en duwt de fiets al wandelend voort. Die persoon staat duidelijk op het punt het zebrapad te betreden. Moet je voorrang verlenen?",
+    "nlOptions": [
+      "Nee, iedereen met een fiets wordt als fietser beschouwd",
+      "Ja, die persoon wordt als voetganger beschouwd",
+      "Pas nadat de volledige fiets op het zebrapad staat"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 2.46 and 40.4.2",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Zebra-crossing priority under Article 40.4.2: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q126",
+    "lesson": 8,
+    "text": "You are waiting in a queue at a red light. A passenger hands you a loose smartphone so that you can tap a message. Does being stationary in the queue allow this?",
+    "options": [
+      "Yes, if you put it down before the light turns green",
+      "Yes, provided the passenger holds one side of the phone",
+      "No, traffic waiting is still driving for this rule"
+    ],
+    "answer": 2,
+    "explanation": "Traffic waiting is not legal stopping for boarding/loading or parking. A driver may not use, hold or manipulate an unsecured mobile electronic device with a screen; being momentarily stationary does not create an exception.",
+    "nl": "Je wacht in een file voor een rood licht. Een passagier geeft je een losse smartphone zodat je een bericht kunt aantikken. Mag dat omdat je in de file stilstaat?",
+    "nlOptions": [
+      "Ja, als je hem neerlegt vóór het groen wordt",
+      "Ja, als de passagier één kant van de telefoon vasthoudt",
+      "Nee, wachten in het verkeer blijft rijden voor deze regel"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 2.22, 2.23 and 8.4",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Using/holding/manipulating an unsecured mobile screen device under Article 8.4: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q127",
+    "lesson": 8,
+    "text": "Your navigation device is fixed in a proper holder. While traffic starts moving, entering an address would make you stop looking at the road and lose proper control. Is the holder enough to make this acceptable?",
+    "options": [
+      "No, you must remain able to control the vehicle throughout",
+      "Yes, any screen operation is allowed once the device is mounted",
+      "Yes, if you drive below 30 km/h while typing"
+    ],
+    "answer": 0,
+    "explanation": "The holder exception to the screen-device rule is not permission to drive distracted. A driver must remain able to perform the necessary driving actions and keep the vehicle under control.",
+    "nl": "Je navigatietoestel zit in een geschikte houder. Terwijl het verkeer vertrekt, zou een adres invoeren je blik van de weg halen en je controle over de auto verminderen. Maakt de houder dit toch aanvaardbaar?",
+    "nlOptions": [
+      "Nee, je moet voortdurend de controle over het voertuig behouden",
+      "Ja, elke schermbediening is toegelaten zodra het toestel vastzit",
+      "Ja, als je tijdens het typen onder dertig kilometer per uur rijdt"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 8.3 and 8.4",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Losing proper driving control contrary to Article 8.3: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q128",
+    "lesson": 9,
+    "text": "You have a full standard B licence. Your car has a MAM of 3,300 kg and the trailer a MAM of 750 kg. Technical towing limits are respected. Does the combined MAM of 4,050 kg automatically require B with code 96?",
+    "options": [
+      "Yes, every combination above 3,500 kg requires code 96",
+      "No, standard B permits this trailer of no more than 750 kg",
+      "Yes, a trailer above 500 kg always requires BE"
+    ],
+    "answer": 1,
+    "explanation": "Standard B permits a category-B towing vehicle with a trailer whose MAM is no more than 750 kg, even if the combined MAM exceeds 3,500 kg. Technical towing and vehicle limits remain separate requirements.",
+    "nl": "Je hebt een definitief gewoon rijbewijs B. Je auto heeft een MTM van drieduizend driehonderd kilo en de aanhangwagen een MTM van zevenhonderdvijftig kilo. De technische sleeplimieten zijn gerespecteerd. Vereist de gezamenlijke MTM van vierduizend vijftig kilo automatisch B met code 96?",
+    "nlOptions": [
+      "Ja, elk samenstel boven drieduizend vijfhonderd kilo vereist code 96",
+      "Nee, gewoon B laat deze aanhangwagen van hoogstens zevenhonderdvijftig kilo toe",
+      "Ja, een aanhangwagen boven vijfhonderd kilo vereist altijd BE"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Royal Decree of 23 March 1998 on driving licences, Articles 2.1.5 and 20.2; official Flemish B/96/BE entitlement table",
+    "sourceUrl": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q129",
+    "lesson": 9,
+    "text": "Your car has a MAM of 2,300 kg; a caravan has a MAM of 1,400 kg but is almost empty. The actual combined mass is only 2,700 kg. With a full standard B licence without code 96, does unloading make this combination fit the B mass entitlement?",
+    "options": [
+      "Yes, because the actual combined mass is below 3,500 kg",
+      "Yes, because the caravan's actual mass is below 750 kg",
+      "No, the relevant combined MAM is 3,700 kg"
+    ],
+    "answer": 2,
+    "explanation": "Licence entitlement uses the maximum authorised masses. With a trailer MAM above 750 kg and a combined MAM above 3,500 kg, standard B without code 96 does not suffice; reducing the current load does not change those registered MAM values.",
+    "nl": "Je auto heeft een MTM van tweeduizend driehonderd kilo; een caravan heeft een MTM van duizend vierhonderd kilo maar is bijna leeg. De werkelijke gezamenlijke massa is maar tweeduizend zevenhonderd kilo. Past dit samenstel door het uitladen binnen een definitief gewoon B-rijbewijs zonder code 96?",
+    "nlOptions": [
+      "Ja, want de werkelijke gezamenlijke massa is onder drieduizend vijfhonderd kilo",
+      "Ja, want de werkelijke massa van de caravan is onder zevenhonderdvijftig kilo",
+      "Nee, de relevante gezamenlijke MTM is drieduizend zevenhonderd kilo"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Royal Decree of 23 March 1998 on driving licences, Articles 2.1.5 and 20.2; official Flemish B/96/BE entitlement table",
+    "sourceUrl": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b/welke-voertuigen-mag-ik-besturen-met-rijbewijs-b-code-96-en-be",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q130",
+    "lesson": 10,
+    "text": "A 12-year-old passenger is 1.40 metres tall. The rear seat has a suitable adult belt and no child restraint is fitted. Which option meets the ordinary restraint rule?",
+    "options": [
+      "Use the adult seat belt correctly",
+      "Travel unbelted because a child seat is no longer required",
+      "Require a child restraint solely because the passenger is under 18"
+    ],
+    "answer": 0,
+    "explanation": "The ordinary child-restraint requirement applies to passengers under 18 who are shorter than 1.35 m. At 1.40 m, this passenger may use the adult belt, which must still be worn correctly.",
+    "nl": "Een passagier van twaalf jaar is één meter veertig groot. De achterbank heeft een geschikte gewone gordel en er is geen kinderzitje geplaatst. Welke keuze voldoet aan de gewone beveiligingsregel?",
+    "nlOptions": [
+      "Gebruik de gewone veiligheidsgordel correct",
+      "Rijd zonder gordel omdat een kinderzitje niet meer verplicht is",
+      "Eis alleen wegens de leeftijd onder achttien nog een kinderbeveiligingssysteem"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 35.1.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Adult seat-belt requirement under Article 35.1.1 first paragraph: second degree under the offence-degree decree, so an ordinary one-point practice question"
+  },
+  {
+    "id": "q131",
+    "lesson": 10,
+    "text": "You must carry a baby in a rear-facing seat. The front passenger airbag cannot be switched off, and there is a compatible rear seat. What should you do?",
+    "options": [
+      "Use the front position and move it as far back as possible",
+      "Install the rear-facing seat correctly in the compatible rear position",
+      "Use the front position if you stay on low-speed roads"
+    ],
+    "answer": 1,
+    "explanation": "A rear-facing child restraint must not be used in front of an active frontal airbag. Moving the seat backwards or limiting speed does not remove that prohibition; use a compatible lawful position.",
+    "nl": "Je moet een baby in een achterwaarts gericht zitje vervoeren. De frontale passagiersairbag kan niet worden uitgeschakeld en er is een geschikte plaats achterin. Wat doe je?",
+    "nlOptions": [
+      "Gebruik de plaats voorin en schuif de stoel zo ver mogelijk naar achteren",
+      "Plaats het achterwaartse zitje correct op de geschikte plaats achterin",
+      "Gebruik de plaats voorin als je op trage wegen blijft"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 35.1.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Rear-facing child restraint in front of an active frontal airbag under Article 35.1.1: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q132",
+    "lesson": 10,
+    "text": "Bicycles on a rear carrier hide your car's rear lights and number plate. They are securely attached and the trip is only two kilometres. What must be resolved before driving?",
+    "options": [
+      "Only check the straps because a short trip is exempt",
+      "Ask a passenger to signal braking by hand",
+      "Make the required lights and registration plate properly visible"
+    ],
+    "answer": 2,
+    "explanation": "Securing a load is not enough: it must not hide lights, reflectors or the registration number. A suitable compliant carrier arrangement must preserve their visibility; trip length does not create an exception.",
+    "nl": "Fietsen op een achterdrager bedekken de achterlichten en nummerplaat van je auto. Ze zitten stevig vast en de rit is maar twee kilometer. Wat moet je vóór het vertrek oplossen?",
+    "nlOptions": [
+      "Controleer alleen de riemen, want een korte rit is vrijgesteld",
+      "Laat een passagier het remmen met de hand aangeven",
+      "Zorg dat de verplichte lichten en nummerplaat correct zichtbaar zijn"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 45.1.6",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q133",
+    "lesson": 11,
+    "text": "It is daytime with light rain, no fog or snowfall, and visibility is only 150 metres. Which lighting choice is correct for a car?",
+    "options": [
+      "Use dipped headlights and rear lights; do not use rear fog lights",
+      "Use daytime running lights alone and leave rear lights off",
+      "Use rear fog lights because visibility is below 200 metres"
+    ],
+    "answer": 0,
+    "explanation": "When you cannot clearly see about 200 m, the prescribed front and rear lighting is required. Rear fog lights have separate conditions: fog/snow reducing visibility below 100 m, or heavy rain. Light rain with 150 m visibility does not meet them.",
+    "nl": "Het is overdag met lichte regen, zonder mist of sneeuw, en je ziet maar honderdvijftig meter ver. Welke verlichting is juist voor een auto?",
+    "nlOptions": [
+      "Gebruik dimlichten en achterlichten; gebruik geen mistachterlichten",
+      "Gebruik alleen dagrijlichten en laat de achterlichten uit",
+      "Gebruik mistachterlichten omdat het zicht minder dan tweehonderd meter is"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 30.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Failing to use mandatory main front/rear lighting under Article 30.1: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q134",
+    "lesson": 11,
+    "text": "On an unlit road at night, you are following another car at 25 metres and are not overtaking. Which beam should you use?",
+    "options": [
+      "High beam because the road is unlit",
+      "Dipped headlights instead of high beam",
+      "High beam unless the driver ahead flashes their lights"
+    ],
+    "answer": 1,
+    "explanation": "High beam must be replaced by dipped headlights when following a vehicle at less than 50 m, except while overtaking. An unlit road does not cancel that rule.",
+    "nl": "Op een onverlichte weg in de nacht volg je een andere auto op vijfentwintig meter en je haalt niet in. Welke voorlichten gebruik je?",
+    "nlOptions": [
+      "Grootlichten omdat de weg onverlicht is",
+      "Dimlichten in plaats van grootlichten",
+      "Grootlichten tenzij de bestuurder voor je met de lichten knippert"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 30.1.1.c",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q135",
+    "lesson": 11,
+    "text": "At night outside a built-up area, you need to warn the driver you intend to overtake. There is no immediate collision danger. How should you give the warning?",
+    "options": [
+      "Sound the horn continuously until the driver moves right",
+      "Use the horn because overtaking always requires an audible warning",
+      "Use a brief alternation of high and dipped beams"
+    ],
+    "answer": 2,
+    "explanation": "When a warning is needed at night, the horn is replaced by a brief light signal unless there is imminent danger. Horn warnings must be short and are not automatically required for every overtaking move.",
+    "nl": "In de nacht buiten de bebouwde kom moet je de bestuurder waarschuwen die je wilt inhalen. Er is geen onmiddellijk aanrijdingsgevaar. Hoe waarschuw je?",
+    "nlOptions": [
+      "Blijf claxonneren tot de bestuurder naar rechts gaat",
+      "Gebruik de claxon omdat inhalen altijd een hoorbare waarschuwing vereist",
+      "Wissel kort tussen grootlichten en dimlichten"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 33.2 and 33.3",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q136",
+    "lesson": 12,
+    "text": "On an ordinary Flemish road outside a built-up area, you pass an individual 50 km/h sign. You then drive through a junction; the limit is not repeated and no zone applies. What is the maximum beyond that junction?",
+    "options": [
+      "70 km/h",
+      "50 km/h until an end-of-limit sign",
+      "90 km/h"
+    ],
+    "answer": 0,
+    "explanation": "An individual C43 limit normally applies up to and including the next junction. Beyond it, the applicable default returns unless signs or a zone set another limit; this ordinary Flemish road has a 70 km/h default.",
+    "nl": "Op een gewone Vlaamse weg buiten de bebouwde kom passeer je een afzonderlijk bord van vijftig kilometer per uur. Daarna rijd je voorbij een kruispunt; de limiet wordt niet herhaald en er geldt geen zone. Wat is de maximumsnelheid voorbij dat kruispunt?",
+    "nlOptions": [
+      "Zeventig kilometer per uur",
+      "Vijftig tot een einde-snelheidsbeperkingsbord",
+      "Negentig kilometer per uur"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 68.3 C43 and 11.2.3 (Vlaams Gewest)",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum permitted speed under Articles 68.3 C43 and 11.2.3 (Vlaams Gewest): five-point question under Flemish exam rules"
+  },
+  {
+    "id": "q137",
+    "lesson": 12,
+    "text": "Outside a Flemish built-up area, an individual 90 km/h sign applies to your car. You then pass the sign marking the start of a built-up area; no speed sign is attached or repeated. What maximum now applies?",
+    "options": [
+      "90 km/h until the next junction",
+      "50 km/h",
+      "70 km/h because the earlier road was outside the built-up area"
+    ],
+    "answer": 1,
+    "explanation": "An individual C43 limit ends at a built-up-area start sign. Without a different applicable limit, the Flemish built-up-area maximum is 50 km/h.",
+    "nl": "Buiten een Vlaamse bebouwde kom geldt voor je auto een afzonderlijk bord van negentig kilometer per uur. Dan passeer je het beginbord van een bebouwde kom; er is geen snelheidsbord aan bevestigd of herhaald. Welke maximumsnelheid geldt nu?",
+    "nlOptions": [
+      "Negentig tot het volgende kruispunt",
+      "Vijftig kilometer per uur",
+      "Zeventig omdat de vorige weg buiten de bebouwde kom lag"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 68.3 C43 and 11.1 (Vlaams Gewest)",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum permitted speed under Articles 68.3 C43 and 11.1 (Vlaams Gewest): five-point question under Flemish exam rules"
+  },
+  {
+    "id": "q138",
+    "lesson": 12,
+    "text": "On a motorway without a lower signed limit, your car has a MAM of 3,300 kg and your trailer a MAM of 750 kg. The combination is technically permitted and you hold the required licence. What is its maximum speed?",
+    "options": [
+      "120 km/h because the car alone is below 3,500 kg",
+      "70 km/h because every trailer has that motorway maximum",
+      "90 km/h"
+    ],
+    "answer": 2,
+    "explanation": "The combination's MAM is 4,050 kg. Vehicles and combinations with a MAM above 3.5 tonnes have a 90 km/h motorway maximum. Having a standard B entitlement for a trailer up to 750 kg does not change the speed rule.",
+    "nl": "Op een autosnelweg zonder lagere aangeduide limiet heeft je auto een MTM van drieduizend driehonderd kilo en je aanhangwagen een MTM van zevenhonderdvijftig kilo. Het samenstel is technisch toegelaten en je hebt het vereiste rijbewijs. Wat is de maximumsnelheid?",
+    "nlOptions": [
+      "Honderdtwintig omdat de auto alleen onder drieduizend vijfhonderd kilo blijft",
+      "Zeventig omdat dit op de autosnelweg voor elke aanhangwagen geldt",
+      "Negentig kilometer per uur"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 11.2.1.a (Vlaams Gewest)",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum permitted speed for a combination above 3.5 tonnes under Article 11.2.1.a: five-point question under Flemish exam rules"
+  },
+  {
+    "id": "q139",
+    "lesson": 12,
+    "text": "You are inside a signed 50 km/h speed zone in Flanders. A local individual sign reduces the limit to 30 km/h. After the next junction there is no further sign and you are still inside the 50 zone. What maximum applies there?",
+    "options": [
+      "50 km/h",
+      "30 km/h until the end of the 50 zone",
+      "70 km/h because a junction ends every speed zone"
+    ],
+    "answer": 0,
+    "explanation": "Inside a speed zone, an individual C43 sign may impose a different lower speed locally. From the following junction, the zonal speed applies again. The junction does not end the zone itself.",
+    "nl": "Je rijdt in een aangeduide snelheidszone vijftig in Vlaanderen. Een afzonderlijk bord verlaagt plaatselijk de limiet tot dertig. Voorbij het volgende kruispunt staat geen nieuw bord en je bent nog in de zone vijftig. Welke maximumsnelheid geldt daar?",
+    "nlOptions": [
+      "Vijftig kilometer per uur",
+      "Dertig tot het einde van de zone vijftig",
+      "Zeventig omdat een kruispunt elke snelheidszone beëindigt"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 65.5.10 (Vlaams Gewest)",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Maximum permitted speed after a local restriction inside a speed zone under Article 65.5.10: five-point question under Flemish exam rules"
+  },
+  {
+    "id": "q140",
+    "lesson": 13,
+    "text": "For a particular stop, your car travels 25 metres during your reaction and then 30 metres while braking. Ignoring any extra safety margin, how much road does the entire stop use?",
+    "options": [
+      "30 metres",
+      "55 metres",
+      "25 metres"
+    ],
+    "answer": 1,
+    "explanation": "Stopping distance includes the movement before you apply the brakes and the braking distance afterwards: 25 + 30 = 55 m. These are supplied example values, not a universal legal stopping-distance chart.",
+    "nl": "Bij een bepaalde stop legt je auto tijdens je reactie vijfentwintig meter af en daarna tijdens het remmen dertig meter. Zonder extra veiligheidsmarge, hoeveel weg gebruikt de volledige stop?",
+    "nlOptions": [
+      "Dertig meter",
+      "Vijfenvijftig meter",
+      "Vijfentwintig meter"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 10.1.2-3; worked example using the supplied reaction and braking distances",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q141",
+    "lesson": 13,
+    "text": "You keep a two-second gap on a dry road. Heavy rain starts, water collects in the wheel tracks and visibility falls. Does the same two-second gap automatically remain sufficient?",
+    "options": [
+      "Yes, two seconds is a fixed legal guarantee in every weather condition",
+      "Yes, if the car has ABS and the tyres are legal",
+      "No, adapt speed and increase the gap to suit the conditions"
+    ],
+    "answer": 2,
+    "explanation": "A practical timing guideline is not a guarantee. The legal duty is to keep a sufficient safe distance for the actual speed and conditions, and to be able to stop for a foreseeable obstacle. Rain and poor visibility can demand more room and less speed.",
+    "nl": "Je houdt op een droge weg twee seconden afstand. Het begint hard te regenen, er komt water in de wielsporen en het zicht vermindert. Blijft dezelfde afstand van twee seconden automatisch voldoende?",
+    "nlOptions": [
+      "Ja, twee seconden is bij elk weer een vaste wettelijke garantie",
+      "Ja, als de auto ABS en wettige banden heeft",
+      "Nee, pas je snelheid aan en vergroot de afstand volgens de omstandigheden"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 10.1.1-3",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q142",
+    "lesson": 13,
+    "text": "At night, the clear road you can see ends 55 metres ahead. At your current speed, the supplied estimate is 25 metres of reaction distance plus 45 metres of braking distance. What follows from these figures?",
+    "options": [
+      "Your estimated 70-metre stop is too long, so reduce speed",
+      "Your 45-metre braking distance fits, so the speed is suitable",
+      "Reaction distance is irrelevant once the headlights are on"
+    ],
+    "answer": 0,
+    "explanation": "The estimated total is 25 + 45 = 70 m, which exceeds the 55 m clear view. Ignoring reaction distance can leave no room to stop for a foreseeable obstacle. The example supports choosing a lower speed; it does not prescribe a universal braking figure.",
+    "nl": "In de nacht zie je vijfenvijftig meter vrije weg voor je. Bij je huidige snelheid is de gegeven schatting vijfentwintig meter reactieafstand plus vijfenveertig meter remafstand. Wat volgt uit die cijfers?",
+    "nlOptions": [
+      "Je geschatte stop van zeventig meter is te lang, dus vertraag",
+      "Je remafstand van vijfenveertig meter past, dus de snelheid is geschikt",
+      "Reactieafstand telt niet mee zodra de koplampen branden"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 10.1.1-3; worked example using the supplied distances",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q143",
+    "lesson": 14,
+    "text": "You are driving uphill on a narrow two-way road. A parked van blocks your side and an oncoming car is descending towards the same gap. There are no priority signs. Does climbing the hill give you priority past the van?",
+    "options": [
+      "Yes, uphill traffic automatically has priority over downhill traffic",
+      "No, slow or stop to give passage because the obstacle is on your side",
+      "Yes, if you indicated before the descending car reached the gap"
+    ],
+    "answer": 1,
+    "explanation": "The driver whose progress is obstructed must slow and, if necessary, stop to let oncoming road users pass. There is no general uphill-priority exception that cancels this obstacle rule.",
+    "nl": "Je rijdt bergop op een smalle tweerichtingsweg. Een geparkeerde bestelwagen blokkeert jouw kant en een tegenligger rijdt bergaf naar dezelfde doorgang. Er zijn geen voorrangsborden. Heb je door het bergop rijden voorrang om de bestelwagen voorbij te rijden?",
+    "nlOptions": [
+      "Ja, verkeer bergop heeft automatisch voorrang op verkeer bergaf",
+      "Nee, vertraag of stop om doorgang te geven omdat het obstakel aan jouw kant staat",
+      "Ja, als je richting aangaf vóór de dalende auto de doorgang bereikte"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 15.2",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Meeting traffic with an obstacle under Article 15.2: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q144",
+    "lesson": 14,
+    "text": "At a narrow section, your approach has the B19 sign: the red arrow in your direction and the black arrow for oncoming traffic. The road obstruction is on the other driver's side. Who must give way before entering?",
+    "options": [
+      "The other driver, because the obstruction is on their side",
+      "Whichever driver reached the sign last",
+      "You, because the sign requires you to give way to oncoming traffic"
+    ],
+    "answer": 2,
+    "explanation": "The B19 sign requires giving way to drivers coming from the opposite direction. Traffic signs take precedence over the ordinary obstacle rule; the physical side of the obstruction does not reverse the signed priority.",
+    "nl": "Bij een versmalling staat aan jouw kant bord B19: de rode pijl voor jouw richting en de zwarte pijl voor tegenliggers. Het obstakel ligt aan de kant van de andere bestuurder. Wie moet vóór het inrijden voorrang verlenen?",
+    "nlOptions": [
+      "De andere bestuurder, omdat het obstakel aan diens kant ligt",
+      "De bestuurder die het laatst bij het bord aankwam",
+      "Jij, omdat het bord je verplicht voorrang te verlenen aan tegenliggers"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 6.2 and 67.3 B19",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q145",
+    "lesson": 15,
+    "text": "You could pass the slow car ahead using a clear opposing lane. However, there is no gap to return on the right without making another driver brake sharply. May you start overtaking and rely on that driver creating space?",
+    "options": [
+      "No, a safe return without hindering other drivers must already be possible",
+      "Yes, the returning vehicle has priority once it has passed",
+      "Yes, if you use the right indicator when returning"
+    ],
+    "answer": 0,
+    "explanation": "Before overtaking, you must check that you can return to the right without hindering other drivers. An indicator or having already begun the pass does not require others to make an unsafe gap.",
+    "nl": "Je kunt de trage auto voor je inhalen via een vrije tegenstrook. Er is echter geen ruimte om rechts terug te keren zonder een andere bestuurder hard te laten remmen. Mag je beginnen en erop rekenen dat die bestuurder plaats maakt?",
+    "nlOptions": [
+      "Nee, veilig terugkeren zonder andere bestuurders te hinderen moet al mogelijk zijn",
+      "Ja, een terugkerend voertuig heeft voorrang zodra het voorbij is",
+      "Ja, als je rechts richting aangeeft bij het terugkeren"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 16.4.1.c",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q146",
+    "lesson": 15,
+    "text": "You are travelling at 60 km/h on a road limited to 70. A car is already overtaking you on the left. May you accelerate to 70 because you would still be within the limit?",
+    "options": [
+      "Yes, staying within the maximum makes the acceleration lawful",
+      "No, you must not increase speed while being overtaken",
+      "Yes, if the overtaking car can also reach 70"
+    ],
+    "answer": 1,
+    "explanation": "A driver being overtaken on the left must keep as far right as possible and may not increase speed. The posted limit is an additional restriction, not permission to frustrate an overtaking move.",
+    "nl": "Je rijdt zestig op een weg met een limiet van zeventig. Een auto is je al links aan het inhalen. Mag je versnellen naar zeventig omdat je onder de limiet blijft?",
+    "nlOptions": [
+      "Ja, onder de maximumsnelheid blijven maakt het versnellen wettig",
+      "Nee, je mag je snelheid niet opvoeren terwijl je wordt ingehaald",
+      "Ja, als de inhalende auto ook zeventig kan halen"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 16.7",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Increasing speed while being overtaken under Article 16.7: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q147",
+    "lesson": 15,
+    "text": "Inside a built-up area, you want to pass a cyclist. An oncoming car means you could leave only 0.8 metres beside the cyclist, and you cannot safely move farther left. What should you do?",
+    "options": [
+      "Pass at walking speed because that cancels the clearance minimum",
+      "Pass if the cyclist is already close to the kerb",
+      "Wait until you can pass safely with at least one metre of clearance"
+    ],
+    "answer": 2,
+    "explanation": "When passing a cyclist in a built-up area, a car driver must leave at least 1 m laterally. Low speed or the cyclist's position does not cancel the minimum; wait if the available space is insufficient.",
+    "nl": "Binnen de bebouwde kom wil je een fietser voorbijrijden. Door een tegenligger kun je maar tachtig centimeter naast de fietser laten en je kunt niet veilig verder naar links. Wat doe je?",
+    "nlOptions": [
+      "Rijd stapvoets voorbij, want dan geldt de minimale afstand niet",
+      "Rijd voorbij als de fietser al dicht bij de rand rijdt",
+      "Wacht tot je veilig kunt voorbijrijden met minstens één meter afstand"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 40ter",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Cyclist lateral clearance below one metre under Article 40ter: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q148",
+    "lesson": 16,
+    "text": "On a four-lane two-way road, two lanes of slow traffic in your direction approach an unsignalised zebra crossing. In the right lane, a car is slowing to stop for the crossing. Your queue in the left lane moves faster. May you pass that car before the crossing?",
+    "options": [
+      "No, the crossing protection also applies to faster-moving parallel queues",
+      "Yes, because one parallel queue passing another is never overtaking",
+      "Yes, if you stay within the left lane"
+    ],
+    "answer": 0,
+    "explanation": "Normally, one queue moving faster than another is not treated as overtaking. Article 16.2 expressly keeps Article 17.2.5 applicable: you must not pass on the left a driver stopping for or approaching an unsignalised crossing.",
+    "nl": "Op een tweerichtingsweg met vier rijstroken naderen twee trage files in jouw richting een zebrapad zonder verkeerslichten. Rechts vertraagt een auto om voor de oversteekplaats te stoppen. Jouw file links rijdt sneller. Mag je die auto vóór het zebrapad voorbijrijden?",
+    "nlOptions": [
+      "Nee, de bescherming aan de oversteekplaats geldt ook voor sneller rijdende files naast elkaar",
+      "Ja, want in parallelle files is een andere file voorbijrijden nooit inhalen",
+      "Ja, als je op de linkerrijstrook blijft"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 16.2 and 17.2.5",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Passing a driver stopping for an unsignalised crossing under Article 17.2.5: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q149",
+    "lesson": 16,
+    "text": "A slow tractor with more than two wheels is ahead. You approach an uncontrolled junction where priority from the right applies. There is no solid line and visibility is good. May you overtake the moving tractor on the left through the junction?",
+    "options": [
+      "Yes, good visibility removes the junction prohibition",
+      "No, left overtaking of that vehicle is prohibited at this junction",
+      "Yes, if you give way to any vehicle that appears from the right"
+    ],
+    "answer": 1,
+    "explanation": "Left overtaking of a vehicle with more than two wheels is prohibited at junctions where priority from the right applies. Good visibility and the absence of a solid line do not remove this specific prohibition.",
+    "nl": "Voor je rijdt een trage tractor met meer dan twee wielen. Je nadert een ongeregeld kruispunt waar voorrang van rechts geldt. Er is geen doorlopende lijn en je hebt goed zicht. Mag je de rijdende tractor links inhalen over het kruispunt?",
+    "nlOptions": [
+      "Ja, goed zicht heft het inhaalverbod aan het kruispunt op",
+      "Nee, dat voertuig links inhalen is op dit kruispunt verboden",
+      "Ja, als je voorrang geeft aan ieder voertuig dat van rechts komt"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 17.2.2.a",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Junction overtaking prohibition under Article 17.2.2.a is not listed as a third/fourth-degree offence in the offence-degree decree; ordinary one-point practice question"
+  },
+  {
+    "id": "q150",
+    "lesson": 16,
+    "text": "You approach the crest of a hill behind a car. You cannot see far enough over the crest, and passing would take you into the opposing side of the road. Does the absence of a solid line allow you to overtake?",
+    "options": [
+      "Yes, a broken line means overtaking is allowed regardless of the view",
+      "Yes, if the car ahead is much slower than the speed limit",
+      "No, the insufficient view makes this overtaking prohibited"
+    ],
+    "answer": 2,
+    "explanation": "A road marking is only one condition. Left overtaking of a car at a blind hill crest is prohibited when visibility is insufficient, unless it can be done within the specific separated-lane exception; this manoeuvre would enter the opposing side.",
+    "nl": "Je nadert achter een auto de top van een helling. Je kunt niet ver genoeg voorbij de top kijken en voor het inhalen moet je op de tegenzijde van de weg rijden. Mag je inhalen omdat er geen doorlopende lijn is?",
+    "nlOptions": [
+      "Ja, een onderbroken lijn laat inhalen toe ongeacht het zicht",
+      "Ja, als de auto voor je veel trager dan de snelheidslimiet rijdt",
+      "Nee, door het onvoldoende zicht is dit inhalen verboden"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 17.1 and 17.2.3",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Left overtaking a car at a hill crest with insufficient visibility under Article 17.2.3: fourth degree under the offence-degree decree"
+  },
+  {
+    "id": "q151",
+    "lesson": 17,
+    "text": "Your traffic light is green, but a police officer controlling the junction clearly orders your lane to stop. What must you follow?",
+    "options": [
+      "Stop as ordered by the officer",
+      "Continue because the green light is the fixed signal",
+      "Continue if cross traffic still has a red light"
+    ],
+    "answer": 0,
+    "explanation": "Instructions from an authorised person take precedence over traffic lights, signs and general rules. A green light does not allow you to ignore an officer's stop order.",
+    "nl": "Je verkeerslicht staat groen, maar een politieagent die het kruispunt regelt beveelt duidelijk dat jouw rijstrook moet stoppen. Wat volg je?",
+    "nlOptions": [
+      "Stop zoals de agent beveelt",
+      "Rijd door omdat groen het vaste signaal is",
+      "Rijd door als het kruisende verkeer nog rood heeft"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 4.1 and 6.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ignoring an authorised person's instruction under Article 4.1: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q152",
+    "lesson": 17,
+    "text": "An ambulance with blue lights and siren approaches behind you while you are stopped at red. You can move slightly aside without crossing the stop line, but there is no officer directing you. Does the ambulance automatically authorise you to drive through red?",
+    "options": [
+      "Yes, the ambulance's siren suspends your red signal",
+      "No, make lawful room and keep the red-light restriction",
+      "Yes, if you follow the ambulance through the junction"
+    ],
+    "answer": 1,
+    "explanation": "Give immediate passage to a priority vehicle using its special siren, stopping if necessary. That duty does not give an ordinary driver a general exemption from red lights. Use the available lawful space; an authorised person's instruction would take precedence.",
+    "nl": "Een ambulance met blauwe lichten en sirene nadert achter je terwijl je voor rood wacht. Je kunt iets opzij zonder de stopstreep te overschrijden, maar er is geen agent die je aanwijzingen geeft. Geeft de ambulance je automatisch toelating om door rood te rijden?",
+    "nlOptions": [
+      "Ja, de ambulancesirene schort jouw rode licht op",
+      "Nee, maak op wettige wijze ruimte en blijf het rode licht respecteren",
+      "Ja, als je de ambulance over het kruispunt volgt"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 38, 61.1.1 and 6.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Red-light compliance under Article 61.1.1 and emergency passage under Article 38: third-degree topics under the offence-degree decree"
+  },
+  {
+    "id": "q153",
+    "lesson": 17,
+    "text": "You are legally parked and an authorised police officer tells you to move the car to clear an incident area. May you refuse because the parking sign allows you to stay?",
+    "options": [
+      "Yes, permitted parking cannot be cancelled by an officer",
+      "Yes, unless your paid parking period has expired",
+      "No, move the vehicle as instructed"
+    ],
+    "answer": 2,
+    "explanation": "A driver of a stopped or parked vehicle must move it when ordered by an authorised person. Existing parking permission does not override that order.",
+    "nl": "Je staat wettig geparkeerd en een bevoegde politieagent vraagt je de auto te verplaatsen om een incidentzone vrij te maken. Mag je weigeren omdat het parkeerbord je verblijf toelaat?",
+    "nlOptions": [
+      "Ja, een agent kan toegestaan parkeren niet opheffen",
+      "Ja, tenzij je betaalde parkeertijd afgelopen is",
+      "Nee, verplaats het voertuig zoals opgedragen"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 4.4, first paragraph",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Refusing an authorised order to move a stopped/parked vehicle under Article 4.4 first paragraph: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q154",
+    "lesson": 18,
+    "text": "A steady amber light appears while you are still far enough from the stop line to stop safely. The road beyond is clear. What should you do?",
+    "options": [
+      "Stop before the line",
+      "Continue because amber always gives a final chance to cross",
+      "Accelerate to reach the line before red"
+    ],
+    "answer": 0,
+    "explanation": "A steady amber light prohibits passing the stop line unless, when it appears, you are too close to stop safely. The scenario explicitly says a safe stop is possible, so the exception does not apply.",
+    "nl": "Een vast oranjegeel licht gaat branden terwijl je nog ver genoeg van de stopstreep bent om veilig te stoppen. De weg erachter is vrij. Wat doe je?",
+    "nlOptions": [
+      "Stop vóór de streep",
+      "Rijd door omdat oranje altijd een laatste kans geeft om over te steken",
+      "Versnel om de streep vóór rood te bereiken"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 61.1.2",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q155",
+    "lesson": 18,
+    "text": "The main signal is red, but a supplementary green arrow permits a right turn. Cross traffic is proceeding lawfully and pedestrians are crossing the road you would enter. What does the arrow allow?",
+    "options": [
+      "Turn right with priority because a green arrow cancels all conflicts",
+      "Turn in the arrow's direction only after giving way to those users",
+      "Wait for the main light to turn green even when a safe gap appears"
+    ],
+    "answer": 1,
+    "explanation": "A supplementary green arrow displayed with red permits only the indicated direction, while requiring giving way to lawful drivers from other directions and to pedestrians. It is permission to proceed conditionally, not priority.",
+    "nl": "Het hoofdlicht is rood, maar een bijkomende groene pijl laat rechts afslaan toe. Het kruisende verkeer rijdt wettig en voetgangers steken de weg over waar je wilt inrijden. Wat laat de pijl toe?",
+    "nlOptions": [
+      "Sla rechts af met voorrang omdat een groene pijl alle conflicten opheft",
+      "Sla alleen in de pijlrichting af nadat je die weggebruikers voorrang hebt verleend",
+      "Wacht op groen van het hoofdlicht, ook als er een veilige opening komt"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 61.1.5",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Supplementary green arrow with red and required giving way under Article 61.1.5: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q156",
+    "lesson": 18,
+    "text": "At a junction, the normal lights have switched to flashing amber. Your approach also has a B1 give-way sign. What priority rule do you use?",
+    "options": [
+      "Treat flashing amber as a green light with priority",
+      "Ignore the sign and use priority from the right in every case",
+      "Obey the give-way sign and cross with extra caution"
+    ],
+    "answer": 2,
+    "explanation": "Flashing amber warns of danger and calls for extra caution; it does not settle priority like operating three-colour signals. The give-way sign remains relevant and must be obeyed.",
+    "nl": "Aan een kruispunt zijn de gewone verkeerslichten overgeschakeld op knipperend oranjegeel. Aan jouw kant staat ook een B1-voorrangsbord. Welke voorrangsregel pas je toe?",
+    "nlOptions": [
+      "Beschouw knipperend oranje als groen met voorrang",
+      "Negeer het bord en pas altijd voorrang van rechts toe",
+      "Volg het voorrangsbord en steek extra voorzichtig over"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 6.3, 64.1 and 67.3 B1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q157",
+    "lesson": 18,
+    "text": "A motorway lane is empty, but the overhead lane signal shows a red cross above it. No emergency or authorised exception applies to you. May you enter that lane to pass a queue?",
+    "options": [
+      "No, the red cross closes that lane to your direction",
+      "Yes, if there is no physical barrier blocking it",
+      "Yes, if the lane next to it has a green arrow"
+    ],
+    "answer": 0,
+    "explanation": "A red cross above a lane means traffic in that direction is prohibited on that lane. A clear surface or a green arrow over another lane does not open the closed lane to ordinary traffic.",
+    "nl": "Een rijstrook op de autosnelweg is leeg, maar erboven brandt een rood kruis. Er geldt voor jou geen dringende of toegelaten uitzondering. Mag je die rijstrook gebruiken om een file voorbij te rijden?",
+    "nlOptions": [
+      "Nee, het rode kruis sluit die rijstrook voor jouw richting",
+      "Ja, als geen fysieke afsluiting de rijstrook blokkeert",
+      "Ja, als boven de rijstrook ernaast een groene pijl brandt"
+    ],
+    "major": true,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 62bis.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ignoring a red cross above a lane under Article 62bis.1: third degree under the offence-degree decree"
+  },
+  {
+    "id": "q158",
+    "lesson": 19,
+    "text": "At a STOP sign with a stop line, you first stop 20 metres behind a car that is stopped at the line. When that car leaves, you reach the line with a clear view. Must you stop again at the line?",
+    "options": [
+      "No, stopping once anywhere in the queue fulfils the STOP requirement",
+      "Yes, your own stop must be at the required stopping position",
+      "Only if another road user is visible"
+    ],
+    "answer": 1,
+    "explanation": "A STOP sign requires each driver to stop and give way. The stop line marks the stopping position; another vehicle's stop, or your earlier queue stop well behind it, is not a substitute.",
+    "nl": "Aan een STOP-bord met stopstreep stop je eerst twintig meter achter een auto die aan de streep staat. Nadat die auto vertrokken is, bereik je de streep met vrij zicht. Moet je opnieuw aan de streep stoppen?",
+    "nlOptions": [
+      "Nee, één keer stoppen ergens in de file voldoet aan het STOP-bord",
+      "Ja, je eigen stop moet op de voorgeschreven stopplaats gebeuren",
+      "Alleen als je een andere weggebruiker ziet"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 67.3 B5 and 76.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q159",
+    "lesson": 19,
+    "text": "You are on the inner marked lane of a two-lane roundabout and want the next exit. A car in the outer lane is alongside and continues around. Who has to give way during your move across the outer lane?",
+    "options": [
+      "The outer-lane driver, because your exit indicator gives priority",
+      "The outer-lane driver, because inner-lane traffic always has priority",
+      "You, because changing lanes is a manoeuvre"
+    ],
+    "answer": 2,
+    "explanation": "The freedom to choose a roundabout lane does not create priority when crossing another lane. Changing lanes is a manoeuvre and requires giving way; if there is no safe gap, continue around rather than cut across.",
+    "nl": "Je rijdt op de binnenste gemarkeerde rijstrook van een rotonde met twee rijstroken en wilt de volgende afrit nemen. Een auto op de buitenste rijstrook rijdt naast je en gaat verder rond. Wie moet voorrang verlenen bij jouw beweging over de buitenste rijstrook?",
+    "nlOptions": [
+      "De bestuurder buiten, omdat je richtingaanwijzer voor de afrit voorrang geeft",
+      "De bestuurder buiten, omdat verkeer op de binnenstrook altijd voorrang heeft",
+      "Jij, omdat van rijstrook veranderen een manoeuvre is"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 9.3.1 and 12.4",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q160",
+    "lesson": 19,
+    "text": "You approach a priority road from a B1 give-way sign. A supplementary plate warns that the crossing cycle route is used in both directions. Must you also check left before turning right?",
+    "options": [
+      "Yes, yield to lawful users approaching from either direction",
+      "No, a right turn only requires checking traffic from the right",
+      "Only if there is also a pedestrian crossing"
+    ],
+    "answer": 0,
+    "explanation": "The supplementary plate identifies two-way cycle traffic on the crossing road. A give-way sign requires giving way to drivers on the road you enter; turning right does not remove cyclists approaching from the other direction.",
+    "nl": "Je nadert een voorrangsweg aan een B1-bord. Een onderbord waarschuwt dat fietsers op de dwarslopende route in beide richtingen rijden. Moet je ook links controleren voordat je rechts afslaat?",
+    "nlOptions": [
+      "Ja, verleen voorrang aan wettige weggebruikers uit beide richtingen",
+      "Nee, bij rechts afslaan hoef je alleen verkeer van rechts te controleren",
+      "Alleen als er ook een zebrapad is"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 12.3.1.a and 67.4.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q161",
+    "lesson": 19,
+    "text": "You pass the B11 sign ending a priority road. At the next junction there are no lights, officer or priority signs, and the side roads are ordinary public carriageways. A car approaches from your right. What applies?",
+    "options": [
+      "Keep priority because the previous road was a priority road",
+      "Give way to the car from the right",
+      "Give way to every driver from both left and right automatically"
+    ],
+    "answer": 1,
+    "explanation": "The priority-road status has ended. At this ordinary uncontrolled junction, priority from the right applies. B11 does not itself impose a give-way obligation to all directions.",
+    "nl": "Je passeert bord B11, dat een voorrangsweg beëindigt. Op het volgende kruispunt zijn geen lichten, agent of voorrangsborden en de zijwegen zijn gewone openbare rijbanen. Er komt een auto van rechts. Wat geldt?",
+    "nlOptions": [
+      "Behoud voorrang omdat de vorige weg een voorrangsweg was",
+      "Verleen voorrang aan de auto van rechts",
+      "Verleen automatisch voorrang aan elke bestuurder van links én rechts"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 67.3 B11 and 12.3.1",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q162",
+    "lesson": 20,
+    "text": "At an equal junction, a car on your right briefly stops to look for traffic. Its driver has not signalled that you may go. Does that brief stop automatically remove its priority?",
+    "options": [
+      "Yes, stopping automatically transfers priority to the other road",
+      "Yes, if your road is wider",
+      "No, you still have to give way to the driver from the right"
+    ],
+    "answer": 2,
+    "explanation": "The old rule that a driver from the right lost priority by stopping was repealed. A brief stop to assess traffic does not automatically transfer priority. Do not infer an invitation from stopping alone.",
+    "nl": "Op een gelijkwaardig kruispunt stopt een auto rechts van je even om naar het verkeer te kijken. De bestuurder heeft niet aangegeven dat je mag doorrijden. Verliest die auto door dat korte stoppen automatisch zijn voorrang?",
+    "nlOptions": [
+      "Ja, stoppen draagt de voorrang automatisch over aan de andere weg",
+      "Ja, als jouw weg breder is",
+      "Nee, je moet nog steeds voorrang verlenen aan de bestuurder van rechts"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 12.3.1; Article 12.3.2 repealed",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q163",
+    "lesson": 20,
+    "text": "A dirt road meets a paved public carriageway. Only the last ten metres of the dirt road are asphalted at the connection. You come from the dirt road on the other car's right. Who gives way?",
+    "options": [
+      "You, because the short paved connection does not remove its dirt-road status",
+      "The other car, because you approach from its right",
+      "Whichever vehicle is farther from the junction"
+    ],
+    "answer": 0,
+    "explanation": "A dirt road remains a dirt road even if only its connection looks like a carriageway. A driver emerging from a dirt road onto a public road with a carriageway must give way to drivers on that road.",
+    "nl": "Een aardeweg komt uit op een verharde openbare rijbaan. Alleen de laatste tien meter van de aardeweg is aan de aansluiting geasfalteerd. Jij komt uit de aardeweg rechts van de andere auto. Wie verleent voorrang?",
+    "nlOptions": [
+      "Jij, omdat de korte verharde aansluiting de aardeweg niet van aard verandert",
+      "De andere auto, omdat je van diens rechterkant komt",
+      "Het voertuig dat verder van het kruispunt staat"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 2.6 and 12.3.1.b",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q164",
+    "lesson": 20,
+    "text": "At an uncontrolled junction, a car approaches from your right but is coming out of a one-way street against a no-entry sign. Does priority from the right protect that unlawful approach?",
+    "options": [
+      "Yes, approaching from the right always gives priority",
+      "No, the right-priority exception applies, but you must still avoid danger",
+      "Yes, if that car is closer to the junction than yours"
+    ],
+    "answer": 1,
+    "explanation": "Priority from the right does not apply to a driver coming from a prohibited direction. This never authorises forcing a collision: slow or stop when necessary to avoid danger.",
+    "nl": "Aan een ongeregeld kruispunt nadert een auto van rechts, maar die komt uit een eenrichtingsstraat tegen een verboden-inrijbord in. Geldt voorrang van rechts voor die verboden rijrichting?",
+    "nlOptions": [
+      "Ja, van rechts komen geeft altijd voorrang",
+      "Nee, de uitzondering op voorrang van rechts geldt, maar je moet gevaar blijven vermijden",
+      "Ja, als die auto dichter bij het kruispunt is dan jij"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Articles 12.3.1 and 7.2",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  },
+  {
+    "id": "q165",
+    "lesson": 20,
+    "text": "You leave an angled parking bay and cross the carriageway to join traffic. A cyclist approaches from your left. Does being on the cyclist's right give you priority?",
+    "options": [
+      "Yes, priority from the right applies to every movement from a parking place",
+      "Yes, if your car has already begun moving",
+      "No, leaving the parking bay is a manoeuvre and you must give way"
+    ],
+    "answer": 2,
+    "explanation": "Leaving a parking place and crossing the carriageway are manoeuvres. The manoeuvring driver gives way to other road users, including cyclists approaching from the left.",
+    "nl": "Je verlaat een schuin parkeervak en kruist de rijbaan om het verkeer te vervoegen. Er nadert een fietser van links. Heb je voorrang omdat je rechts van de fietser staat?",
+    "nlOptions": [
+      "Ja, voorrang van rechts geldt bij elke beweging uit een parkeerplaats",
+      "Ja, als je auto al is beginnen rijden",
+      "Nee, een parkeerplaats verlaten is een manoeuvre en je moet voorrang verlenen"
+    ],
+    "major": false,
+    "image": null,
+    "kind": "scenario",
+    "ruleReference": "Article 12.4",
+    "sourceUrl": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "checkedOn": "2026-10-11",
+    "severityReason": "Ordinary one-point practice question; no maximum-speed or third/fourth-degree offence classification"
+  }
+]

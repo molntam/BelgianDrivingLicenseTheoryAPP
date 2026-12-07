@@ -51,6 +51,14 @@ The official page also announces that from 1 January 2027 a Flemish practical ex
 
 This is a dated study snapshot. Recheck the code, exam operator and regional requirements before using it after an announced change. Do not apply future June 2027 rules to today's questions or merge future administrative eligibility with current road conduct.
 
+## Practice-bank expansion — 11 October 2026
+
+The Windows speech version now contains 195 original bilingual questions: the 105 existing IDs plus 90 contextual traffic scenarios. The additions cover every lesson and use explicit circumstances (region, signs, road layout, visibility and manoeuvres) to keep one defensible answer. Wrong choices use common rule confusions. They remain original authored examples, not a reproduction of the official question bank or its difficulty distribution.
+
+New scenario metadata includes the rule reference, current primary-source URL, checked date and one- or five-point reason. Road conduct and offence degrees were checked against the consolidated 1975 road code and the 30 September 2005 offence-degree decree listed above. Separate vehicle/licence or safety sources are used where the road code does not establish a technical or scientific claim. The future June 2027 code is excluded.
+
+Every presented question shuffles paired English/Dutch options once. Narration, scoring and mistake review use that same order, while the canonical question IDs remain stable for saved progress. Source links appear only in explanations or review. An external [Mijn rijbewijs B study link](https://www.mijnrijbewijsb.be/studeren/) lets learners try an independent set of questions before judging exam readiness.
+
 ## Five-point classification used in the practice bank
 
 Question metadata records the source article. Added five-point topics include turning across crossing users (19.4/19.5), zebra-crossing priority (40.4.2), overtaking at an unsignalised crossing (17.2.5), child restraints/active frontal airbags (35.1.1), meeting traffic with an obstacle (15.2), cyclist clearance (40ter), accelerating while being overtaken (16.7), blind-bend overtaking of a car (17.2.3), authorised instructions (4.1), emergency passage (38), left-turn priority (19.3.3), red railway signals (20.3), motorway reversing (21.4), no-entry C1 (5/68.3), continuous white lines (72.2), red lights (61.1.1) and unsecured screen devices (8.4). Maximum-speed questions receive five-point weighting independently of the offence-degree list, as specified by the Flemish exam source. Other questions retain one-point weighting; the simulator does not claim to reproduce the official question distribution.

@@ -1,0 +1,1339 @@
+[
+  {
+    "id": "wv-71-f11",
+    "title": "End of a motor road",
+    "titleNl": "Einde van een autoweg",
+    "explanation": "This marks the end of a motor road (autoweg). The sign is placed on the right and may also be repeated on the left.",
+    "explanationNl": "F11. Einde van een autoweg.\nDit verkeersbord wordt rechts geplaatst en mag links herhaald worden.",
+    "remember": "The motor-road designation ends at this sign.",
+    "rememberNl": "De aanduiding autoweg eindigt bij dit bord.",
+    "lessonIds": [
+      5
+    ],
+    "keywords": [
+      "F11",
+      "motor road",
+      "end",
+      "autoweg"
+    ]
+  },
+  {
+    "id": "wv-71-f15",
+    "title": "Directions assigned to the lanes",
+    "titleNl": "Richtingen per rijstrook",
+    "explanation": "This sign prescribes which direction to choose. Vertical arrows pointing up or down indicate through directions; diagonal arrows indicate turning directions. The number of arrows represents the number of lanes.",
+    "explanationNl": "F15. Verkeersbord dat de keuze van een richting voorschrijft.\n- neerwaarts of opwaarts gerichte pijlen hebben betrekking op doorgaande richtingen;\n- schuin opwaarts of neerwaarts gerichte pijlen hebben betrekking op afslaande richtingen;\n- het aantal pijlen vertegenwoordigt het aantal rijstroken.",
+    "remember": "Match your lane to the arrow for your intended direction.",
+    "rememberNl": "Kies de rijstrook met de pijl voor jouw richting.",
+    "lessonIds": [
+      2,
+      21
+    ],
+    "keywords": [
+      "F15",
+      "lane selection",
+      "arrows",
+      "turning",
+      "direction"
+    ]
+  },
+  {
+    "id": "wv-71-f21",
+    "title": "Pass on either side",
+    "titleNl": "Langs beide kanten voorbijrijden",
+    "explanation": "You may pass the indicated obstruction on either its right or its left side.",
+    "explanationNl": "F21. Rechts of links voorbijrijden toegelaten.",
+    "remember": "The two arrows allow passing on either side of the obstruction.",
+    "rememberNl": "De twee pijlen laten toe de hindernis langs beide kanten voorbij te rijden.",
+    "lessonIds": [
+      2,
+      14
+    ],
+    "keywords": [
+      "F21",
+      "obstruction",
+      "either side"
+    ]
+  },
+  {
+    "id": "wv-71-f23a",
+    "title": "Ordinary road number",
+    "titleNl": "Nummer van een gewone weg",
+    "explanation": "This identifies the number of an ordinary road.",
+    "explanationNl": "F23a. Nummer van een gewone weg.",
+    "remember": "Use the road number to recognise your route.",
+    "rememberNl": "Gebruik het wegnummer om je route te herkennen.",
+    "lessonIds": [
+      5
+    ],
+    "keywords": [
+      "F23a",
+      "road number",
+      "ordinary road"
+    ]
+  },
+  {
+    "id": "wv-71-f23b",
+    "title": "Motorway number",
+    "titleNl": "Nummer van een autosnelweg",
+    "explanation": "This identifies the number of a motorway.",
+    "explanationNl": "F23b. Nummer van een autosnelweg.",
+    "remember": "The number identifies the motorway on your route.",
+    "rememberNl": "Het nummer identificeert de autosnelweg op je route.",
+    "lessonIds": [
+      4
+    ],
+    "keywords": [
+      "F23b",
+      "motorway number"
+    ]
+  },
+  {
+    "id": "wv-71-f23c",
+    "title": "International road number",
+    "titleNl": "Nummer van een internationale weg",
+    "explanation": "This identifies the number of an international road.",
+    "explanationNl": "F23c. Nummer van een internationale weg.",
+    "remember": "An E-number identifies an international route.",
+    "rememberNl": "Een E-nummer duidt een internationale route aan.",
+    "lessonIds": [
+      5
+    ],
+    "keywords": [
+      "F23c",
+      "international road",
+      "E-road"
+    ]
+  },
+  {
+    "id": "wv-71-f23d",
+    "title": "Ring road number",
+    "titleNl": "Nummer van een ring",
+    "explanation": "This identifies the number of a ring road.",
+    "explanationNl": "F23d. Nummer van een ring.",
+    "remember": "An R-number identifies a ring road.",
+    "rememberNl": "Een R-nummer duidt een ringweg aan.",
+    "lessonIds": [
+      5
+    ],
+    "keywords": [
+      "F23d",
+      "ring road",
+      "R-road"
+    ]
+  },
+  {
+    "id": "wv-71-f25",
+    "title": "Advance directions: junction diagram",
+    "titleNl": "Voorwegwijzer met kruispuntschema",
+    "explanation": "This advance direction sign shows the destinations and route choices before a junction. Read the junction diagram and arrows to prepare for your direction.",
+    "explanationNl": "F25. Voorwegwijzer.",
+    "remember": "Read the junction layout before choosing your direction.",
+    "rememberNl": "Lees het kruispuntschema vóór je jouw richting kiest.",
+    "lessonIds": [
+      21
+    ],
+    "keywords": [
+      "F25",
+      "advance direction",
+      "junction diagram"
+    ]
+  },
+  {
+    "id": "wv-71-f27",
+    "title": "Advance directions: destination list",
+    "titleNl": "Voorwegwijzer met bestemmingslijst",
+    "explanation": "This advance direction sign shows the destinations and their arrows before the direction choice. Read the list to prepare for the correct turn or through route.",
+    "explanationNl": "F27. Voorwegwijzer.",
+    "remember": "Follow the arrow next to your destination.",
+    "rememberNl": "Volg de pijl naast jouw bestemming.",
+    "lessonIds": [
+      21
+    ],
+    "keywords": [
+      "F27",
+      "advance direction",
+      "destination list"
+    ]
+  },
+  {
+    "id": "wv-71-f29",
+    "title": "Direction sign",
+    "titleNl": "Wegwijzer",
+    "explanation": "This direction sign points towards the named destination. It may also show the distance in kilometres.",
+    "explanationNl": "F29. Wegwijzer.\nDe afstand in km kan op de wegwijzer aangeduid zijn.",
+    "remember": "Read both the destination and any distance shown.",
+    "rememberNl": "Lees de bestemming en de eventueel vermelde afstand.",
+    "lessonIds": [
+      21
+    ],
+    "keywords": [
+      "F29",
+      "direction sign",
+      "destination",
+      "distance"
+    ]
+  },
+  {
+    "id": "wv-71-f31",
+    "title": "Directions via a motorway",
+    "titleNl": "Wegwijzer via een autosnelweg",
+    "explanation": "This direction sign indicates a route via a motorway. It may also show the distance in kilometres.",
+    "explanationNl": "F31. Wegwijzer.\nReisweg over een autosnelweg.\nDe afstand in km kan op de wegwijzer aangeduid zijn",
+    "remember": "This route reaches the destination via a motorway.",
+    "rememberNl": "Deze route leidt via een autosnelweg naar de bestemming.",
+    "lessonIds": [
+      4,
+      21
+    ],
+    "keywords": [
+      "F31",
+      "motorway route",
+      "destination",
+      "distance"
+    ]
+  },
+  {
+    "id": "wv-71-f33a",
+    "title": "Advance directions to facilities and districts",
+    "titleNl": "Bewegwijzering op afstand naar voorzieningen en wijken",
+    "explanation": "This sign gives directions from a distance to an airport, university centre, clinic or hospital, fair or exhibition hall, port, district, ring road, business, industrial park or shopping centre. It may show the distance in kilometres and may include the hospital symbol F53 or symbols S.1–S.5.",
+    "explanationNl": "F33a. Bewegwijzeringsbord op afstand: luchthaven, universitair centrum, kliniek en ziekenhuis, beurs- of tentoonstellingshal, haven, wijk, ring, bedrijf, industriepark en commercieel centrum.\nDe afstand in km kan op de wegwijzer aangeduid zijn.\nHet verkeersbord mag aangevuld worden met het symbool van het verkeersbord F53 en met de volgende symbolen :",
+    "remember": "The name and symbol identify the destination; a distance may be shown.",
+    "rememberNl": "De naam en het symbool duiden de bestemming aan; er kan een afstand staan.",
+    "lessonIds": [
+      6,
+      21
+    ],
+    "keywords": [
+      "F33a",
+      "airport",
+      "hospital",
+      "port",
+      "industrial park",
+      "shopping centre",
+      "S.1",
+      "S.5"
+    ]
+  },
+  {
+    "id": "wv-71-45d833a984",
+    "title": "Symbols for airports, ports and businesses",
+    "titleNl": "Symbolen voor luchthavens, havens en bedrijven",
+    "explanation": "These destination symbols may be added to direction signs: S.1 airport; S.2 fair or exhibition hall (example); S.3 port; S.4 car ferry; S.5 business or industrial park.",
+    "explanationNl": "S.1. Luchthaven\nS.2. Beurs- of tentoonstellingshal (voorbeeld)\nS.3. Haven\nS.4. Car-Ferry\nS.5. Bedrijf en industriepark",
+    "remember": "Match each pictogram to the type of destination.",
+    "rememberNl": "Koppel elk pictogram aan het soort bestemming.",
+    "lessonIds": [
+      6,
+      21
+    ],
+    "keywords": [
+      "S.1",
+      "S.2",
+      "S.3",
+      "S.4",
+      "S.5",
+      "airport",
+      "exhibition",
+      "port",
+      "car ferry",
+      "industrial park"
+    ]
+  },
+  {
+    "id": "wv-71-f33b",
+    "title": "Advance directions to a tourist valley or river",
+    "titleNl": "Bewegwijzering op afstand naar een toeristische vallei of waterloop",
+    "explanation": "This sign gives directions from a distance to a valley or waterway of tourist interest. It may show the distance in kilometres.",
+    "explanationNl": "F33b. Bewegwijzeringsbord op afstand: vallei of waterloop van toeristische aard.\nDe afstand in km kan op de wegwijzer aangeduid zijn.",
+    "remember": "The named valley or waterway is a tourist destination.",
+    "rememberNl": "De vermelde vallei of waterloop is een toeristische bestemming.",
+    "lessonIds": [
+      6,
+      21
+    ],
+    "keywords": [
+      "F33b",
+      "valley",
+      "river",
+      "waterway",
+      "tourist destination"
+    ]
+  },
+  {
+    "id": "wv-71-f33c",
+    "title": "Advance directions to recreation and attractions",
+    "titleNl": "Bewegwijzering op afstand naar ontspanning en bezienswaardigheden",
+    "explanation": "This sign gives directions from a distance to a sports centre, a place of tourist or recreational interest, a recreation or amusement park, a cultural park, a monument or an outstanding landscape. Symbols S.30–S.36 may be added.",
+    "explanationNl": "F33c. Bewegwijzeringsbord op afstand: sportcentrum, plaats met een toeristisch of ontspannend karakter, recreatie- of pretpark, cultureel park, monument, merkwaardig landschap.\nHet verkeersbord mag aangevuld worden met de symbolen van het type S. 30. tot S. 36.",
+    "remember": "Use the destination name and attraction symbol to find your route.",
+    "rememberNl": "Gebruik de bestemmingsnaam en het symbool om je route te vinden.",
+    "lessonIds": [
+      6,
+      21
+    ],
+    "keywords": [
+      "F33c",
+      "sports centre",
+      "tourism",
+      "recreation",
+      "monument",
+      "landscape",
+      "S.30",
+      "S.36"
+    ]
+  },
+  {
+    "id": "wv-71-f34a",
+    "title": "Nearby public facilities and services",
+    "titleNl": "Nabije openbare voorzieningen en diensten",
+    "explanation": "This sign gives directions near public or general-interest facilities. Examples include an airport, library, post or telephone office, fire brigade, civil protection, cultural or community centre, public social welfare centre (OCMW), cemetery, clinic or hospital, police, school, public transport station, television broadcaster, place of worship, museum, courthouse, parking area, port, first-aid post, tax assessment office, theatre, business, industrial park or shopping centre. It may include the F33a destination symbols, F53 hospital, F55 first aid, F59 parking, F61 telephone, or symbols S.10–S.21.",
+    "explanationNl": "F34a. Bewegwijzeringsbord in de nabijheid van inrichtingen en etablissementen die openbaar zijn of van algemeen belang, en in 't bijzonder: luchthaven, bibliotheek, post- en telefoonkantoor, brandweer en civiele bescherming, cultureel centrum of complex, animatiecentrum, openbaar centrum voor maatschappelijk welzijn (O.C.M.W.), begraafplaats, kliniek en ziekenhuis, politiediensten, onderwijsinstelling, station van de diensten voor het gemeenschappelijk vervoer, televisieomroep, plaats voor eredienst, museum, gerechtsgebouw, parking, haven, hulppost, taxatiekantoor, schouwburg, bedrijf, industriepark en commercieel centrum.\nHet verkeersbord mag aangevuld worden met het symbool van de verkeersborden F33a, F53, F55, F59 en F61 alsook met de volgende symbolen :",
+    "remember": "This sign points to a nearby named facility; symbols show its type.",
+    "rememberNl": "Dit bord wijst naar een nabije voorziening; symbolen tonen het soort voorziening.",
+    "lessonIds": [
+      6,
+      21
+    ],
+    "keywords": [
+      "F34a",
+      "public facilities",
+      "services",
+      "OCMW",
+      "police",
+      "station",
+      "parking",
+      "S.10",
+      "S.21"
+    ]
+  },
+  {
+    "id": "wv-71-2c412e8ee6",
+    "title": "Symbols for public services and transport",
+    "titleNl": "Symbolen voor openbare diensten en vervoer",
+    "explanation": "These destination symbols may be added to direction signs: S.10 police; S.11 fire brigade; S.12 civil protection; S.13 cemetery; S.14 bus station; S.15 railway station; S.16 road freight terminal; S.17 town or municipal hall (example); S.18 place of worship; S.19 courthouse; S.20 motorail (car-carrying sleeper train); S.21 post office.",
+    "explanationNl": "S.10. Politiediensten\nS.11. Brandweer\nS.12. Civiele bescherming\nS.13. Begraafplaats\nS.14. Busstation\nS.15. Treinstation\nS.16. Wegstation\nS.17. Stadhuis of gemeentehuis (voorbeeld)\nS.18. Plaats voor eredienst\nS.19. Gerechtsgebouw\nS.20. Auto-slaaptrein\nS.21. Postkantoor",
+    "remember": "The pictogram identifies the service or transport facility.",
+    "rememberNl": "Het pictogram identificeert de dienst of vervoersvoorziening.",
+    "lessonIds": [
+      6,
+      22
+    ],
+    "keywords": [
+      "S.10",
+      "S.11",
+      "S.12",
+      "S.13",
+      "S.14",
+      "S.15",
+      "S.16",
+      "S.17",
+      "S.18",
+      "S.19",
+      "S.20",
+      "S.21",
+      "public services",
+      "freight terminal",
+      "motorail"
+    ]
+  },
+  {
+    "id": "wv-71-f34b-1-f34b-2",
+    "title": "Recommended route for the users shown",
+    "titleNl": "Aanbevolen route voor de aangeduide weggebruikers",
+    "explanation": "These direction signs indicate a recommended route for particular categories of road users. Symbols from C11 (cycles), C15 (horse riders) or C19 (pedestrians) identify the intended users. Distances may be given in kilometres or fractions of a kilometre. On F34b.2, the destination name and arrow are optional.",
+    "explanationNl": "F34b.1 en F34b.2. Wegwijzer: aanbevolen reisweg voor bepaalde categorieën van weggebruikers.\nHet verkeersbord wordt aangevuld met het (de) symbool(olen) van de verkeersborden C11, C15 en C19.\nDe afstand in km en fracties van km kan op de wegwijzer aangeduid zijn.\nOp het verkeersbord F34b.2, zijn de vermelding van de bestemming en de pijl facultatief.",
+    "remember": "The user symbols show who the recommended route is for.",
+    "rememberNl": "De gebruikerssymbolen tonen voor wie de aanbevolen route bedoeld is.",
+    "lessonIds": [
+      3,
+      7,
+      21
+    ],
+    "keywords": [
+      "F34b.1 / F34b.2",
+      "recommended route",
+      "cycles",
+      "pedestrians",
+      "horse riders",
+      "C11",
+      "C15",
+      "C19"
+    ]
+  },
+  {
+    "id": "wv-71-f34c-1-f34c-2",
+    "title": "Recommended tourist route for the users shown",
+    "titleNl": "Aanbevolen toeristische route voor de aangeduide weggebruikers",
+    "explanation": "These direction signs indicate a recommended route to a tourist destination for particular categories of road users. Symbols from C11 (cycles), C15 (horse riders) or C19 (pedestrians) identify the intended users. Distances may be given in kilometres or fractions of a kilometre. On F34c.2, the destination name and arrow are optional.",
+    "explanationNl": "F34c.1 en F34c.2. Wegwijzer: aanbevolen reisweg naar een toeristische bestemming voor bepaalde categorieën van weggebruikers.\nHet verkeersbord wordt aangevuld met het (de) symbool(olen) van de verkeersborden C11, C15 en C19.\nDe afstand in km en gedeelten van km kan op de wegwijzer aangeduid zijn.\nOp het verkeersbord F34c2, zijn de vermelding van de bestemming en de pijl facultatief.",
+    "remember": "Read the user symbol as well as the tourist destination.",
+    "rememberNl": "Lees naast de toeristische bestemming ook het gebruikerssymbool.",
+    "lessonIds": [
+      3,
+      7,
+      21
+    ],
+    "keywords": [
+      "F34c.1 / F34c.2",
+      "tourist route",
+      "recommended route",
+      "cycles",
+      "pedestrians",
+      "horse riders",
+      "C11",
+      "C15",
+      "C19"
+    ]
+  },
+  {
+    "id": "wv-71-f35",
+    "title": "Directions to recreation and tourist attractions",
+    "titleNl": "Wegwijzer naar ontspanning en bezienswaardigheden",
+    "explanation": "This direction sign points to a sports centre, a place of tourist or recreational interest, a recreation or amusement park, a cultural park, a monument, an outstanding landscape or a tourist information organisation. It may include the F77 tourist information symbol or symbols S.30–S.36.",
+    "explanationNl": "F35. Wegwijzer: sportcentrum, plaats met een toeristisch of ontspannend karakter, recreatie- of pretpark, cultureel park, monument, merkwaardig landschap, vereniging tot bevordering van het vreemdelingenverkeer.\nHet verkeersbord mag aangevuld worden met het symbool van het verkeersbord F77 en met de volgende symbolen :",
+    "remember": "The pictogram describes the attraction named on the sign.",
+    "rememberNl": "Het pictogram beschrijft de bezienswaardigheid op het bord.",
+    "lessonIds": [
+      6,
+      21
+    ],
+    "keywords": [
+      "F35",
+      "tourist attraction",
+      "recreation",
+      "sports centre",
+      "tourist information",
+      "S.30",
+      "S.36"
+    ]
+  },
+  {
+    "id": "wv-71-57930b65d7",
+    "title": "Symbols for sports, heritage and nature",
+    "titleNl": "Symbolen voor sport, erfgoed en natuur",
+    "explanation": "These symbols identify attractions: S.30 sports centre, stadium or multi-sport hall; the transport minister determines the special symbols allowed for particular sports. S.31 castle; S.32 ruins; S.33 monastery or abbey; S.34 cultural, recreation or amusement park, for which a specific black symbol on white may be used; S.35 monument or outstanding landscape represented by its own specific image (example); S.36 nature park.",
+    "explanationNl": "S.30. Sportcentrum, stadion, omnisporthal.\nDe Minister van Verkeerswezen bepaalt de bijzondere symbolen die mogen gebruikt worden voor het aanduiden van bepaalde sporttakken.\nS.31. Kasteel\nS.32. Ruïnes\nS.33. Klooster, abdij\nS.34. Cultureel park, recreatie- of pretpark.\nEen specifiek symbool in 't zwart op witte achtergrond kan evenwel worden gebruikt.\nS.35. Monument en merkwaardig landschap die op specifieke wijze afgebeeld worden. (voorbeeld)\nS.36. Natuurpark",
+    "remember": "Recognise the attraction from its symbol; some attractions use a specific image.",
+    "rememberNl": "Herken de bezienswaardigheid aan het symbool; sommige gebruiken een eigen afbeelding.",
+    "lessonIds": [
+      6,
+      21
+    ],
+    "keywords": [
+      "S.30",
+      "S.31",
+      "S.32",
+      "S.33",
+      "S.34",
+      "S.35",
+      "S.36",
+      "sports",
+      "castle",
+      "ruins",
+      "abbey",
+      "nature park"
+    ]
+  },
+  {
+    "id": "wv-71-f37",
+    "title": "Directions to accommodation and food",
+    "titleNl": "Wegwijzer naar verblijf en horeca",
+    "explanation": "This direction sign points to a youth hostel, overnight accommodation, a camping or caravan site, a restaurant or a holiday village. Symbols F65 (hotel or motel), F67 (restaurant), F71 (camping), F73 (caravan site) and F75 (youth hostel) may be added.",
+    "explanationNl": "F37. Wegwijzer: jeugdherberg, overnachtingsgelegenheden, kampeer- en caravanterrein, restaurant en vakantiedorp.\nHet verkeersbord mag aangevuld worden met de symbolen van de verkeersborden F65, F67, F71, F73 en F75",
+    "remember": "Read the accommodation or food symbol beside the destination.",
+    "rememberNl": "Lees het verblijfs- of horecasymbool bij de bestemming.",
+    "lessonIds": [
+      6,
+      21
+    ],
+    "keywords": [
+      "F37",
+      "accommodation",
+      "restaurant",
+      "camping",
+      "caravan site",
+      "holiday village",
+      "hostel"
+    ]
+  },
+  {
+    "id": "wv-71-f39",
+    "title": "Diversion ahead",
+    "titleNl": "Aankondiging van een omleiding",
+    "explanation": "This advance direction sign announces a diversion ahead.",
+    "explanationNl": "F39. Voorwegwijzer die een omlegging aankondigt.",
+    "remember": "Prepare to follow the indicated diversion route.",
+    "rememberNl": "Bereid je voor om de aangeduide omleiding te volgen.",
+    "lessonIds": [
+      2,
+      21
+    ],
+    "keywords": [
+      "F39",
+      "diversion ahead",
+      "detour"
+    ]
+  },
+  {
+    "id": "wv-71-f41",
+    "title": "Diversion route",
+    "titleNl": "Omleidingsroute",
+    "explanation": "This direction sign marks the route of a diversion.",
+    "explanationNl": "F41. Wegwijzer, omleggingsweg.",
+    "remember": "Follow the diversion arrows along the temporary route.",
+    "rememberNl": "Volg de omleidingspijlen langs de tijdelijke route.",
+    "lessonIds": [
+      2,
+      21
+    ],
+    "keywords": [
+      "F41",
+      "diversion route",
+      "detour"
+    ]
+  },
+  {
+    "id": "wv-71-f43",
+    "title": "Place name",
+    "titleNl": "Plaatsnaam",
+    "explanation": "This sign identifies the name of a place.",
+    "explanationNl": "F43. Plaatsnaambord.",
+    "remember": "Use the place name to recognise your location.",
+    "rememberNl": "Gebruik de plaatsnaam om je locatie te herkennen.",
+    "lessonIds": [
+      5
+    ],
+    "keywords": [
+      "F43",
+      "place name",
+      "locality"
+    ]
+  },
+  {
+    "id": "wv-71-f45",
+    "title": "Dead-end road",
+    "titleNl": "Doodlopende weg",
+    "explanation": "This sign indicates a dead-end road.",
+    "explanationNl": "F45. Doodlopende weg.",
+    "remember": "The road has no through route for vehicles.",
+    "rememberNl": "De weg biedt voertuigen geen doorgaande route.",
+    "lessonIds": [
+      1,
+      5
+    ],
+    "keywords": [
+      "F45",
+      "dead end",
+      "no through road"
+    ]
+  },
+  {
+    "id": "wv-71-f47",
+    "title": "End of roadworks",
+    "titleNl": "Einde van de werken",
+    "explanation": "This sign marks the end of the roadworks.",
+    "explanationNl": "F47. Einde van de werken.",
+    "remember": "This marks the end of the works section.",
+    "rememberNl": "Dit duidt het einde van het werkvak aan.",
+    "lessonIds": [
+      2
+    ],
+    "keywords": [
+      "F47",
+      "roadworks",
+      "end of works"
+    ]
+  },
+  {
+    "id": "wv-71-f50bis",
+    "title": "Watch for crossing users when turning",
+    "titleNl": "Let bij het afslaan op kruisende weggebruikers",
+    "explanation": "This sign alerts drivers who are changing direction to cyclists and riders of two-wheeled mopeds following the same public road. The pictured A25 cyclist warning may be replaced by A21 to point out a pedestrian crossing.",
+    "explanationNl": "F50bis. Verkeersbord dat de bestuurders die van richting veranderen wijst op fietsers en bestuurders van tweewielige bromfietsen die dezelfde openbare weg volgen.\nDe reproduktie van het verkeersbord A25 kan vervangen worden door de reproduktie van het verkeersbord A21 om op een oversteekplaats voor voetgangers te wijzen.",
+    "remember": "Check for the users shown before making your turn.",
+    "rememberNl": "Controleer vóór het afslaan of de aangeduide weggebruikers naderen.",
+    "lessonIds": [
+      3,
+      7,
+      21
+    ],
+    "keywords": [
+      "F50bis",
+      "turning",
+      "cyclists",
+      "mopeds",
+      "pedestrian crossing",
+      "A25",
+      "A21"
+    ]
+  },
+  {
+    "id": "wv-71-f51",
+    "title": "Pedestrian underpass or overpass",
+    "titleNl": "Ondergrondse of bovengrondse voetgangersoversteek",
+    "explanation": "This sign indicates an underground or above-ground crossing for pedestrians.",
+    "explanationNl": "F51. Ondergrondse of bovengrondse oversteekplaats voor voetgangers.",
+    "remember": "It identifies a pedestrian crossing above or below the road.",
+    "rememberNl": "Het duidt een voetgangersoversteek boven of onder de weg aan.",
+    "lessonIds": [
+      7
+    ],
+    "keywords": [
+      "F51",
+      "pedestrian underpass",
+      "footbridge",
+      "overpass"
+    ]
+  },
+  {
+    "id": "wv-71-f52",
+    "title": "Tunnel emergency exit ahead",
+    "titleNl": "Aankondiging van een nooduitgang in een tunnel",
+    "explanation": "This sign announces an emergency exit in a tunnel.",
+    "explanationNl": "F52. Aankondiging van een nooduitgang in tunnels.",
+    "remember": "Remember the location of the tunnel emergency exit.",
+    "rememberNl": "Onthoud waar de nooduitgang van de tunnel is.",
+    "lessonIds": [
+      6,
+      29
+    ],
+    "keywords": [
+      "F52",
+      "tunnel",
+      "emergency exit"
+    ]
+  },
+  {
+    "id": "wv-71-f53",
+    "title": "Hospital or healthcare facility",
+    "titleNl": "Verplegingsinrichting",
+    "explanation": "This sign identifies a healthcare or nursing facility.",
+    "explanationNl": "F53. Verplegingsinrichting.",
+    "remember": "The cross symbol points to a healthcare facility.",
+    "rememberNl": "Het kruissymbool duidt een verplegingsinrichting aan.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F53",
+      "hospital",
+      "healthcare",
+      "nursing facility"
+    ]
+  },
+  {
+    "id": "wv-71-f55",
+    "title": "First-aid post",
+    "titleNl": "Hulppost",
+    "explanation": "This sign identifies a first-aid or assistance post.",
+    "explanationNl": "F55. Hulppost.",
+    "remember": "The sign shows where first aid is available.",
+    "rememberNl": "Het bord toont waar een hulppost is.",
+    "lessonIds": [
+      6,
+      29
+    ],
+    "keywords": [
+      "F55",
+      "first aid",
+      "assistance post"
+    ]
+  },
+  {
+    "id": "wv-71-f56",
+    "title": "Fire extinguisher",
+    "titleNl": "Brandblusapparaat",
+    "explanation": "This sign identifies a fire extinguisher.",
+    "explanationNl": "F56. Brandblusapparaat.",
+    "remember": "Recognise the location of firefighting equipment.",
+    "rememberNl": "Herken de plaats van het brandblusapparaat.",
+    "lessonIds": [
+      6,
+      29
+    ],
+    "keywords": [
+      "F56",
+      "fire extinguisher",
+      "firefighting"
+    ]
+  },
+  {
+    "id": "wv-71-f57",
+    "title": "Waterway name",
+    "titleNl": "Waterloop",
+    "explanation": "This sign identifies a waterway.",
+    "explanationNl": "F57. Waterloop.",
+    "remember": "The name refers to the waterway at this location.",
+    "rememberNl": "De naam verwijst naar de waterloop op deze plaats.",
+    "lessonIds": [
+      1,
+      6
+    ],
+    "keywords": [
+      "F57",
+      "waterway",
+      "river",
+      "canal"
+    ]
+  },
+  {
+    "id": "wv-71-f59",
+    "title": "Parking ahead",
+    "titleNl": "Aankondiging van een parking",
+    "explanation": "This sign announces a parking area.",
+    "explanationNl": "F59. Aankondiging van een parking.",
+    "remember": "Use it to locate the announced parking area.",
+    "rememberNl": "Gebruik dit bord om de aangekondigde parking te vinden.",
+    "lessonIds": [
+      25,
+      26
+    ],
+    "keywords": [
+      "F59",
+      "parking ahead",
+      "car park"
+    ]
+  },
+  {
+    "id": "wv-71-f60",
+    "title": "Covered parking ahead",
+    "titleNl": "Aankondiging van een overdekte parking",
+    "explanation": "This sign announces a covered parking area.",
+    "explanationNl": "F60. Aankondiging van een overdekte parking.",
+    "remember": "The roof symbol indicates covered parking.",
+    "rememberNl": "Het daksymbool duidt een overdekte parking aan.",
+    "lessonIds": [
+      25,
+      26
+    ],
+    "keywords": [
+      "F60",
+      "covered parking",
+      "parking garage"
+    ]
+  },
+  {
+    "id": "wv-71-f61",
+    "title": "Telephone",
+    "titleNl": "Telefoon",
+    "explanation": "This sign identifies a telephone.",
+    "explanationNl": "F61. Telefoon.",
+    "remember": "The telephone symbol shows where a telephone is available.",
+    "rememberNl": "Het telefoonsymbool toont waar een telefoon beschikbaar is.",
+    "lessonIds": [
+      6,
+      29
+    ],
+    "keywords": [
+      "F61",
+      "telephone"
+    ]
+  },
+  {
+    "id": "wv-71-f62",
+    "title": "Emergency telephone",
+    "titleNl": "Noodtelefoon",
+    "explanation": "This sign identifies an emergency telephone.",
+    "explanationNl": "F62. Noodtelefoon.",
+    "remember": "Recognise the emergency telephone location.",
+    "rememberNl": "Herken de plaats van de noodtelefoon.",
+    "lessonIds": [
+      6,
+      29
+    ],
+    "keywords": [
+      "F62",
+      "emergency telephone",
+      "SOS"
+    ]
+  },
+  {
+    "id": "wv-71-f63",
+    "title": "Fuel station or charging point",
+    "titleNl": "Tankstation of laadpunt",
+    "explanation": "This sign identifies a fuel station or charging point. The illustrated variants, from left to right, indicate petrol and diesel, LPG (liquefied petroleum gas), CNG (compressed natural gas), LNG (liquefied natural gas), H2 (hydrogen), and electricity.",
+    "explanationNl": "F63. Tankstation.\nRespectievelijk, van links naar rechts, benzine en diesel, LPG, CNG, LNG, H2, elektriciteit.",
+    "remember": "Check the fuel or energy symbol before choosing the station.",
+    "rememberNl": "Controleer het brandstof- of energiesymbool vóór je het station kiest.",
+    "lessonIds": [
+      6,
+      30
+    ],
+    "keywords": [
+      "F63",
+      "fuel",
+      "petrol",
+      "diesel",
+      "LPG",
+      "CNG",
+      "LNG",
+      "hydrogen",
+      "H2",
+      "electricity",
+      "charging"
+    ]
+  },
+  {
+    "id": "wv-71-f65",
+    "title": "Hotel or motel",
+    "titleNl": "Hotel of motel",
+    "explanation": "This sign identifies a hotel or motel.",
+    "explanationNl": "F65. Hotel of motel.",
+    "remember": "The bed symbol identifies hotel or motel accommodation.",
+    "rememberNl": "Het bedsymbool duidt een hotel of motel aan.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F65",
+      "hotel",
+      "motel",
+      "accommodation"
+    ]
+  },
+  {
+    "id": "wv-71-f67",
+    "title": "Restaurant",
+    "titleNl": "Restaurant",
+    "explanation": "This sign identifies a restaurant.",
+    "explanationNl": "F67. Restaurant.",
+    "remember": "The cutlery symbol identifies a restaurant.",
+    "rememberNl": "Het besteksymbool duidt een restaurant aan.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F67",
+      "restaurant",
+      "food"
+    ]
+  },
+  {
+    "id": "wv-71-f69",
+    "title": "Café or refreshments",
+    "titleNl": "Drankgelegenheid",
+    "explanation": "This sign identifies a place serving drinks or refreshments.",
+    "explanationNl": "F69. Drankgelegenheid.",
+    "remember": "The cup symbol identifies a refreshments facility.",
+    "rememberNl": "Het kopjessymbool duidt een drankgelegenheid aan.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F69",
+      "cafe",
+      "refreshments",
+      "drinks"
+    ]
+  },
+  {
+    "id": "wv-71-f71",
+    "title": "Camping site",
+    "titleNl": "Kampeerterrein",
+    "explanation": "This sign identifies a camping site.",
+    "explanationNl": "F71. Kampeerterrein.",
+    "remember": "The tent symbol identifies a camping site.",
+    "rememberNl": "Het tentsymbool duidt een kampeerterrein aan.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F71",
+      "camping",
+      "campsite",
+      "tent"
+    ]
+  },
+  {
+    "id": "wv-71-f73",
+    "title": "Caravan site",
+    "titleNl": "Caravanterrein",
+    "explanation": "This sign identifies a caravan site.",
+    "explanationNl": "F73. Caravanterrein.",
+    "remember": "The caravan symbol identifies a caravan site.",
+    "rememberNl": "Het caravansymbool duidt een caravanterrein aan.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F73",
+      "caravan site"
+    ]
+  },
+  {
+    "id": "wv-71-f75",
+    "title": "Youth hostel",
+    "titleNl": "Jeugdherberg",
+    "explanation": "This sign identifies a youth hostel.",
+    "explanationNl": "F75. Jeugdherberg.",
+    "remember": "Use the hostel symbol to find youth-hostel accommodation.",
+    "rememberNl": "Gebruik het herbergsymbool om een jeugdherberg te vinden.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F75",
+      "youth hostel",
+      "accommodation"
+    ]
+  },
+  {
+    "id": "wv-71-f77",
+    "title": "Tourist information",
+    "titleNl": "Toeristische informatie",
+    "explanation": "This sign identifies a tourist information organisation or a tourist information meeting point.",
+    "explanationNl": "F77. Vereniging tot bevordering van het vreemdelingenverkeer, trefpunt voor toeristische informatie",
+    "remember": "The information symbol identifies tourist information.",
+    "rememberNl": "Het informatiesymbool duidt toeristische informatie aan.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F77",
+      "tourist information",
+      "visitor information"
+    ]
+  },
+  {
+    "id": "wv-71-f79",
+    "title": "Fewer lanes ahead",
+    "titleNl": "Vermindering van het aantal rijstroken",
+    "explanation": "This advance sign announces a reduction in the number of lanes at roadworks. The number of arrows represents the actual number of lanes and the diagram reflects the local layout.",
+    "explanationNl": "F79. Voorwegwijzer die de vermindering van het aantal rijstroken aankondigt.",
+    "remember": "Read which lane ends and prepare for the layout ahead.",
+    "rememberNl": "Lees welke rijstrook eindigt en bereid je voor op de verdere wegindeling.",
+    "lessonIds": [
+      2,
+      21
+    ],
+    "keywords": [
+      "F79",
+      "lane reduction",
+      "roadworks",
+      "merge"
+    ]
+  },
+  {
+    "id": "wv-71-f81",
+    "title": "Lane shift ahead",
+    "titleNl": "Aankondiging van een uitwijking",
+    "explanation": "This advance sign announces a shift in the course of the lanes at roadworks. The arrows show the actual number of lanes and the diagram reflects the local layout.",
+    "explanationNl": "F81. Voorwegwijzer die een uitwijking aankondigt.",
+    "remember": "Follow the shifted lane path shown by the arrows.",
+    "rememberNl": "Volg het verlegde rijstrookverloop dat de pijlen tonen.",
+    "lessonIds": [
+      2,
+      21
+    ],
+    "keywords": [
+      "F81",
+      "lane shift",
+      "roadworks"
+    ]
+  },
+  {
+    "id": "wv-71-f83",
+    "title": "Crossover through the central reservation ahead",
+    "titleNl": "Aankondiging van een doorsteek van de middenberm",
+    "explanation": "This advance sign announces a crossover through the central reservation at roadworks. The arrows show the actual number of lanes and the diagram reflects the local layout.",
+    "explanationNl": "F83. Voorwegwijzer die een doorsteek van de middenberm aankondigt.",
+    "remember": "Prepare for the indicated crossover to the other carriageway.",
+    "rememberNl": "Bereid je voor op de aangeduide doorsteek naar de andere rijbaan.",
+    "lessonIds": [
+      2,
+      4
+    ],
+    "keywords": [
+      "F83",
+      "central reservation",
+      "crossover",
+      "roadworks"
+    ]
+  },
+  {
+    "id": "wv-71-f85",
+    "title": "Temporary two-way traffic on a one-way carriageway",
+    "titleNl": "Tweerichtingsverkeer op een deel van een eenrichtingsrijbaan",
+    "explanation": "This roadworks sign indicates that traffic in both directions is permitted on part of a carriageway normally used for one-way traffic. The arrows and layout correspond to the actual lanes and situation.",
+    "explanationNl": "F85. Verkeer toegelaten in beide richtingen op een deel van de rijbaan met eenrichtingsverkeer.",
+    "remember": "Expect oncoming traffic in the section shown.",
+    "rememberNl": "Verwacht tegenliggers in het aangeduide gedeelte.",
+    "lessonIds": [
+      2,
+      14
+    ],
+    "keywords": [
+      "F85",
+      "two-way traffic",
+      "roadworks",
+      "oncoming traffic"
+    ]
+  },
+  {
+    "id": "wv-71-f89",
+    "title": "Lane-specific danger or rule ahead",
+    "titleNl": "Aankondiging van een gevaar of regel per rijstrook",
+    "explanation": "This advance sign announces a danger or traffic rule applying only to one or more specified lanes on a carriageway with several lanes in the same direction. The F89 panel itself must not be mounted over the carriageway. The danger or rule may instead be shown directly above the lane concerned without an F89 panel.",
+    "explanationNl": "F89. Voorwegwijzer die een gevaar of een verkeersregel aankondigt die slechts van toepassing is op een of meerdere rijstroken van een rijbaan die meerdere rijstroken in dezelfde richting omvat.\nDit verkeersbord mag niet boven de rijbaan geplaatst worden.\nDe aankondiging van een gevaar of een verkeersregel kan boven de rijbaan aangebracht worden, boven de rijstrook waarvoor ze bestemd is, zonder dat het verkeersbord F89 geplaatst wordt.",
+    "remember": "Match the warning or rule to the lane indicated.",
+    "rememberNl": "Koppel het aangekondigde gevaar of de regel aan de aangeduide rijstrook.",
+    "lessonIds": [
+      2,
+      12
+    ],
+    "keywords": [
+      "F89",
+      "lane-specific",
+      "advance warning",
+      "traffic rule",
+      "overhead"
+    ]
+  },
+  {
+    "id": "wv-71-f91",
+    "title": "Lane-specific danger or rule",
+    "titleNl": "Gevaar of regel per rijstrook",
+    "explanation": "This sign indicates a danger or prescribes a traffic rule applying only to one or more specified lanes on a carriageway with several lanes in the same direction. The F91 panel itself must not be mounted over the carriageway. The danger or rule may instead be shown directly above the lane concerned without an F91 panel.",
+    "explanationNl": "F91. Verkeersbord dat een gevaar aanduidt of een verkeersregel voorschrijft die slechts van toepassing is op één of meerdere rijstroken van een rijbaan die meerdere rijstroken in dezelfde richting omvat.\nDit verkeersbord mag niet boven de rijbaan geplaatst worden.\nDe aankondiging van een gevaar of een verkeersregel kan boven de rijbaan aangebracht worden, boven de rijstrook waarvoor ze bestemd is, zonder dat het verkeersbord F91 geplaatst wordt.",
+    "remember": "Apply the displayed rule to the lane or lanes it identifies.",
+    "rememberNl": "Pas de getoonde regel toe op de aangeduide rijstrook of rijstroken.",
+    "lessonIds": [
+      2,
+      12
+    ],
+    "keywords": [
+      "F91",
+      "lane-specific",
+      "danger",
+      "traffic rule",
+      "overhead"
+    ]
+  },
+  {
+    "id": "wv-71-f93",
+    "title": "Traffic information radio station",
+    "titleNl": "Radio-omroep met verkeersinformatie",
+    "explanation": "This sign identifies a radio station broadcasting traffic information.",
+    "explanationNl": "F93. Verkeersbord dat een radio-omroep aanduidt waar verkeersinformatie gegeven wordt.",
+    "remember": "The displayed station or frequency provides traffic information.",
+    "rememberNl": "De vermelde omroep of frequentie geeft verkeersinformatie.",
+    "lessonIds": [
+      8
+    ],
+    "keywords": [
+      "F93",
+      "radio",
+      "traffic information",
+      "frequency"
+    ]
+  },
+  {
+    "id": "wv-71-f95",
+    "title": "Emergency escape lane",
+    "titleNl": "Noodstopstrook",
+    "explanation": "This sign identifies an emergency escape lane. Its diagram may be adapted to show the local layout more clearly.",
+    "explanationNl": "F95. Noodstopstrook.\nHet symbool mag aangepast worden om duidelijker de plaatsgesteldheid weer te geven.",
+    "remember": "Recognise the escape lane provided for an emergency stop.",
+    "rememberNl": "Herken de strook die voor een noodstop is aangelegd.",
+    "lessonIds": [
+      6,
+      29,
+      31
+    ],
+    "keywords": [
+      "F95",
+      "emergency escape lane",
+      "runaway vehicle",
+      "brakes"
+    ]
+  },
+  {
+    "id": "wv-71-f97",
+    "title": "Road narrows by one lane",
+    "titleNl": "Versmalling ter breedte van één rijstrook",
+    "explanation": "This sign indicates a narrowing by the width of one traffic lane. The diagram may be adapted to show the local layout more clearly.",
+    "explanationNl": "F97. Verkeersbord dat een versmalling aanduidt die de omvang van een rijstrook heeft.\nHet symbool mag aangepast worden om duidelijker de plaatsgesteldheid weer te geven.",
+    "remember": "Read the diagram to see where the narrowing occurs.",
+    "rememberNl": "Lees het schema om te zien waar de versmalling ligt.",
+    "lessonIds": [
+      2,
+      14
+    ],
+    "keywords": [
+      "F97",
+      "narrowing",
+      "one lane",
+      "road width"
+    ]
+  },
+  {
+    "id": "wv-71-f98",
+    "title": "Emergency refuge",
+    "titleNl": "Vluchthaven",
+    "explanation": "This sign identifies an emergency refuge or lay-by. A supplementary panel with telephone and extinguisher symbols indicates that the refuge has an emergency telephone and a fire extinguisher.",
+    "explanationNl": "F98. Vluchthaven.\nEen onderbord met volgende symbolen duidt aan dat de vluchthaven uitgerust is met een noodtelefoon en een brandblusser.",
+    "remember": "The extra symbols show the refuge's emergency equipment.",
+    "rememberNl": "De bijkomende symbolen tonen de nooduitrusting van de vluchthaven.",
+    "lessonIds": [
+      6,
+      29
+    ],
+    "keywords": [
+      "F98",
+      "emergency refuge",
+      "lay-by",
+      "emergency telephone",
+      "fire extinguisher"
+    ]
+  },
+  {
+    "id": "wv-71-f99a",
+    "title": "Start of a road reserved for the users shown",
+    "titleNl": "Begin van een weg voor de aangeduide weggebruikers",
+    "explanation": "This marks the start of a road or part of a public road reserved for pedestrians, cyclists, horse riders and speed-pedelec riders. The symbols may be adapted to show the categories admitted to this particular road.",
+    "explanationNl": "F99a. Begin van de weg of deel van de openbare weg voorbehouden voor het verkeer van voetgangers, fietsers, ruiters en bestuurders van speed pedelecs.\nHet verkeersbord mag aangepast worden volgens de categorie(ën) van weggebruiker(s) die tot deze weg is (zijn) toegelaten.",
+    "remember": "Read the symbols to identify the permitted user categories.",
+    "rememberNl": "Lees de symbolen om de toegelaten gebruikerscategorieën te herkennen.",
+    "lessonIds": [
+      3,
+      6,
+      7
+    ],
+    "keywords": [
+      "F99a",
+      "reserved road",
+      "pedestrians",
+      "cyclists",
+      "horse riders",
+      "speed pedelec"
+    ]
+  },
+  {
+    "id": "wv-71-f99b",
+    "title": "Start of a reserved road with separate sections",
+    "titleNl": "Begin van een voorbehouden weg met verdeelde gedeelten",
+    "explanation": "This marks the start of a road or part of a public road reserved for pedestrians, cyclists, horse riders and speed-pedelec riders, with the parts allocated to the different user categories shown on the sign. The symbols may be adapted to the categories admitted to this road.",
+    "explanationNl": "F99b. Begin van de weg of deel van de openbare weg voorbehouden voor het verkeer van voetgangers, fietsers, ruiters en bestuurders van speed pedelecs met aanduiding van het deel van de weg dat bestemd is voor de verschillende categorieën van weggebruikers.\nHet verkeersbord mag aangepast worden volgens de categorie(ën) van weggebruiker(s) die tot deze weg is (zijn) toegelaten.",
+    "remember": "The divided symbol shows which part belongs to each user category.",
+    "rememberNl": "Het verdeelde symbool toont welk gedeelte voor elke gebruikerscategorie bestemd is.",
+    "lessonIds": [
+      3,
+      6,
+      7
+    ],
+    "keywords": [
+      "F99b",
+      "reserved road",
+      "separate sections",
+      "pedestrians",
+      "cyclists",
+      "horse riders",
+      "speed pedelec"
+    ]
+  },
+  {
+    "id": "wv-71-f99c",
+    "title": "Start of a road reserved for agricultural and other users",
+    "titleNl": "Begin van een weg voor landbouwvoertuigen en andere gebruikers",
+    "explanation": "This marks the start of a road reserved for agricultural vehicles, pedestrians, cyclists, horse riders and speed-pedelec riders. The sign may be adapted to the user categories concerned.",
+    "explanationNl": "F99c. Begin van de weg voorbehouden voor het verkeer van landbouwvoertuigen, voetgangers, fietsers, ruiters en bestuurders van speed pedelecs.\nHet verkeersbord mag aangepast worden volgens de categorieën van weggebruikers.",
+    "remember": "Check the symbols: agricultural vehicles may share this reserved road.",
+    "rememberNl": "Controleer de symbolen: landbouwvoertuigen kunnen deze voorbehouden weg delen.",
+    "lessonIds": [
+      3,
+      6,
+      7
+    ],
+    "keywords": [
+      "F99c",
+      "reserved road",
+      "agricultural vehicles",
+      "pedestrians",
+      "cyclists",
+      "horse riders",
+      "speed pedelec"
+    ]
+  },
+  {
+    "id": "wv-71-f101a",
+    "title": "End of a road reserved for the users shown",
+    "titleNl": "Einde van een weg voor de aangeduide weggebruikers",
+    "explanation": "This marks the end of a road or part of a public road reserved for pedestrians, cyclists, horse riders and speed-pedelec riders. The symbols may be adapted to the categories admitted to the road.",
+    "explanationNl": "F101a. Einde van de weg of van het deel van de openbare weg voorbehouden voor het verkeer van voetgangers, fietsers, ruiters en bestuurders van speed pedelecs.\nHet verkeersbord mag aangepast worden volgens de categorie(ën) van weggebruiker(s) die tot deze weg is (zijn) toegelaten.",
+    "remember": "The diagonal line marks the end of the reserved road.",
+    "rememberNl": "De schuine streep duidt het einde van de voorbehouden weg aan.",
+    "lessonIds": [
+      3,
+      6,
+      7
+    ],
+    "keywords": [
+      "F101a",
+      "end",
+      "reserved road",
+      "pedestrians",
+      "cyclists",
+      "horse riders",
+      "speed pedelec"
+    ]
+  },
+  {
+    "id": "wv-71-f101b",
+    "title": "End of a reserved road with separate sections",
+    "titleNl": "Einde van een voorbehouden weg met verdeelde gedeelten",
+    "explanation": "This marks the end of a road or part of a public road reserved for pedestrians, cyclists, horse riders and speed-pedelec riders, with separate parts allocated to the user categories. The symbols may be adapted to the categories admitted to the road.",
+    "explanationNl": "F101b. Einde van de weg of deel van de openbare weg voorbehouden voor het verkeer van voetgangers, fietsers, ruiters en bestuurders van speed pedelecs met aanduiding van het deel van de weg dat bestemd is voor de verschillende categorieën van weggebruikers.\nHet verkeersbord mag aangepast worden volgens de categorie(ën) van weggebruiker(s), die tot deze weg is (zijn) toegelaten.",
+    "remember": "The diagonal line ends the reserved-road arrangement shown.",
+    "rememberNl": "De schuine streep beëindigt de getoonde indeling van de voorbehouden weg.",
+    "lessonIds": [
+      3,
+      6,
+      7
+    ],
+    "keywords": [
+      "F101b",
+      "end",
+      "reserved road",
+      "separate sections",
+      "pedestrians",
+      "cyclists",
+      "horse riders",
+      "speed pedelec"
+    ]
+  },
+  {
+    "id": "wv-71-f101c",
+    "title": "End of a road reserved for agricultural and other users",
+    "titleNl": "Einde van een weg voor landbouwvoertuigen en andere gebruikers",
+    "explanation": "This marks the end of a road reserved for agricultural vehicles, pedestrians, cyclists, horse riders and speed-pedelec riders. The sign may be adapted to the user categories concerned.",
+    "explanationNl": "F101c. Einde van de weg voorbehouden voor het verkeer van landbouwvoertuigen, voetgangers, fietsers, ruiters en bestuurders van speed pedelecs.\nHet verkeersbord mag aangepast worden volgens de categorieën van weggebruikers.",
+    "remember": "The diagonal line ends the reservation for the users shown.",
+    "rememberNl": "De schuine streep beëindigt de voorbehouden weg voor de aangeduide gebruikers.",
+    "lessonIds": [
+      3,
+      6,
+      7
+    ],
+    "keywords": [
+      "F101c",
+      "end",
+      "reserved road",
+      "agricultural vehicles",
+      "pedestrians",
+      "cyclists",
+      "horse riders",
+      "speed pedelec"
+    ]
+  },
+  {
+    "id": "wv-71-f103",
+    "title": "Start of a pedestrian zone",
+    "titleNl": "Begin van een voetgangerszone",
+    "explanation": "This marks the start of a pedestrian zone. It is placed on the right at every entrance to the zone and may also be repeated on the left.",
+    "explanationNl": "F103. Begin van een voetgangerszone.\nDit verkeersbord wordt rechts geplaatst aan elke toegang tot een voetgangerszone; het mag links herhaald worden.",
+    "remember": "This is an entrance to the pedestrian zone.",
+    "rememberNl": "Dit is een toegang tot de voetgangerszone.",
+    "lessonIds": [
+      6,
+      7
+    ],
+    "keywords": [
+      "F103",
+      "pedestrian zone",
+      "entrance"
+    ]
+  },
+  {
+    "id": "wv-71-f105",
+    "title": "End of a pedestrian zone",
+    "titleNl": "Einde van een voetgangerszone",
+    "explanation": "This marks the end of a pedestrian zone. It is placed on the right at every exit from the zone and may also be repeated on the left.",
+    "explanationNl": "F105. Einde van een voetgangerszone.\nDit verkeersbord wordt rechts geplaatst aan elke uitgang van een voetgangerszone; het mag links herhaald worden.",
+    "remember": "This is an exit from the pedestrian zone.",
+    "rememberNl": "Dit is een uitgang van de voetgangerszone.",
+    "lessonIds": [
+      6,
+      7
+    ],
+    "keywords": [
+      "F105",
+      "pedestrian zone",
+      "exit",
+      "end"
+    ]
+  },
+  {
+    "id": "wv-71-f117",
+    "title": "Start of a low-emission zone",
+    "titleNl": "Begin van een lage-emissiezone",
+    "explanation": "This marks the start of a low-emission zone.",
+    "explanationNl": "F117. Begin van een lage emissiezone.",
+    "remember": "Check the zone's vehicle-access requirements before entering.",
+    "rememberNl": "Controleer vóór het binnenrijden de toegangsvoorwaarden voor voertuigen.",
+    "lessonIds": [
+      6,
+      30
+    ],
+    "keywords": [
+      "F117",
+      "low-emission zone",
+      "LEZ",
+      "emissions"
+    ]
+  },
+  {
+    "id": "wv-71-f118",
+    "title": "End of a low-emission zone",
+    "titleNl": "Einde van een lage-emissiezone",
+    "explanation": "This marks the end of a low-emission zone.",
+    "explanationNl": "F118. Einde van een lage emissiezone.",
+    "remember": "The low-emission zone ends at this sign.",
+    "rememberNl": "De lage-emissiezone eindigt bij dit bord.",
+    "lessonIds": [
+      6,
+      30
+    ],
+    "keywords": [
+      "F118",
+      "low-emission zone",
+      "LEZ",
+      "end"
+    ]
+  },
+  {
+    "id": "wv-71-f119",
+    "title": "Start of an airport area",
+    "titleNl": "Begin van een luchthavengebied",
+    "explanation": "This marks the start of an airport area.",
+    "explanationNl": "F119. Begin van een luchthavengebied.",
+    "remember": "Recognise where the airport area begins.",
+    "rememberNl": "Herken waar het luchthavengebied begint.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F119",
+      "airport area",
+      "start"
+    ]
+  },
+  {
+    "id": "wv-71-f120",
+    "title": "End of an airport area",
+    "titleNl": "Einde van een luchthavengebied",
+    "explanation": "This marks the end of an airport area.",
+    "explanationNl": "F120. Einde van een luchthavengebied.",
+    "remember": "Recognise where the airport area ends.",
+    "rememberNl": "Herken waar het luchthavengebied eindigt.",
+    "lessonIds": [
+      6
+    ],
+    "keywords": [
+      "F120",
+      "airport area",
+      "end"
+    ]
+  }
+]
